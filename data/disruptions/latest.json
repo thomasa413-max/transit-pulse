@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1145,
- "actives_suisse": 395,
+ "situations_suisse": 1113,
+ "actives_suisse": 373,
  "lausanne": [
   {
    "id": "ch:1:sstid:100001:107f05c3-0110-4ed6-b826-df6b994a05a0",
@@ -51,6 +51,58 @@
     "St. Gallen",
     "Winterthur",
     "Zürich HB"
+   ],
+   "lignes": []
+  },
+  {
+   "id": "ch:1:sstid:100001:635be450-18d3-4753-8d11-46c6ee26f01a",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-03-12T12:51:02.314+01:00",
+   "titre": "Restriction Ependes VD - Eclépens",
+   "description": "Concerne: lignes R 1, R 2 et SN",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Restriction Ependes VD - Eclépens",
+     "description": "Concerne: lignes R 1, R 2 et SN",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Einschränkung Ependes VD - Eclépens",
+     "description": "Betrifft: Linien R 1, R 2 und SN",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Limitazioni Ependes VD - Eclépens",
+     "description": "Interessate: linee R 1, R 2 e SN",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Limited service: Ependes VD - Eclépens",
+     "description": "Affected: lines R 1, R 2 and SN",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-11-28T23:50:00+01:00",
+     "fin": "2026-11-29T05:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Bavois",
+    "Bex",
+    "Chavornay",
+    "Eclépens",
+    "Ependes VD",
+    "Essert-Pittet",
+    "Grandson",
+    "Lausanne",
+    "St-Maurice"
    ],
    "lignes": []
   },
@@ -162,6 +214,6 @@
    "lignes": []
   }
  ],
- "octets": 147223021,
- "mis_a_jour": "2026-11-28T17:31:56+00:00"
+ "octets": 146939593,
+ "mis_a_jour": "2026-11-28T23:40:17+00:00"
 }
