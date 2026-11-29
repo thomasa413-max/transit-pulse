@@ -1,0 +1,45 @@
+{
+ "date": "2026-11-28",
+ "genere_a": "2026-11-29T13:30:21+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité de 69,5 % à Lausanne, en retrait sur les jours précédents",
+  "paragraphes": [
+   "Le 28 novembre 2026, 69,5 % des passages mesurés à Lausanne étaient à l'heure, soit avec moins de 3 minutes de retard. Le retard moyen s'établit à 3,1 minutes, et 9 passages sur 10 ont moins de 8,1 minutes de retard. La veille, la ponctualité était de 71,2 % (écart de -1,7 point). La moyenne des 7 jours précédents est de 74,5 % (écart de -5,0 points).",
+   "Le bus affiche 68,2 % de passages à l'heure, contre 97,7 % pour le métro et 95,4 % pour le train. Parmi les lignes les moins ponctuelles, la N2 (TL) est à 20,2 %, suivie de la ligne 7 à 40,1 % et de la ligne 1 à 48,3 %. Les lignes RR20 (LEB) et R9 (SBB) atteignent 100,0 %, et la ligne 41 (TL) 99,5 %.",
+   "Les heures les plus difficiles sont 18 h (37,9 % à l'heure, retard moyen de 7,2 minutes), 17 h (39,5 %) et 16 h (47,6 %).",
+   "Sur la journée, 483 passages prévus ont été supprimés, soit 0,8 %. La part de suppressions est de 5,3 % pour le métro et de 3,8 % pour le train. Le plus gros retard relevé est de 98,3 minutes, sur la ligne 18 (TL) à l'arrêt Pavement, pour un passage prévu à 19 h 21."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit von 69,5 % in Lausanne, unter dem Niveau der Vortage",
+  "paragraphes": [
+   "[\"Am 28. November 2026 waren 69,5 % der gemessenen Fahrten in Lausanne pünktlich, also mit weniger als 3 Minuten Verspätung. Die durchschnittliche Verspätung beträgt 3,1 Minuten, und 9 von 10 Fahrten haben weniger als 8,1 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 71,2 % (Abweichung von -1,7 Punkten). Der Durchschnitt der 7 vorangehenden Tage beträgt 74,5 % (Abweichung von -5,0 Punkten).\", \"Der Bus verzeichnet 68,2 % pünktliche Fahrten, verglichen mit 97,7 % bei der Métro und 95,4 % beim Zug. Unter den am wenigsten pünktlichen Linien liegt die N2 (TL) bei 20,2 %, gefolgt von der Linie 7 mit 40,1 % und der Linie 1 mit 48,3 %. Die Linien RR20 (LEB) und R9 (SBB) erreichen 100,0 %, die Linie 41 (TL) 99,5 %.\", \"Die schwierigsten Stunden sind 18 Uhr (37,9 % pünktlich, durchschnittliche Verspätung von 7,2 Minuten), 17 Uhr (39,5 %) und 16 Uhr (47,6 %).\", \"Im Tagesverlauf wurden 483 geplante Fahrten gestrichen, das entspricht 0,8 %. Der Anteil der Streichungen beträgt 5,3 % bei der Métro und 3,8 % beim Zug. Die grösste erfasste Verspätung beträgt 98,3 Minuten, auf der Linie 18 (TL) an der Haltestelle Pavement, für eine Fahrt, die für 19 Uhr 21 geplant war.\"]}"
+  ]
+ },
+ "it": {
+  "titre": "Puntualità del 69,5% a Losanna, in calo rispetto ai giorni precedenti",
+  "paragraphes": [
+   "Il 28 novembre 2026, il 69,5% dei passaggi misurati a Losanna era puntuale, cioè con meno di 3 minuti di ritardo. Il ritardo medio si attesta a 3,1 minuti, e 9 passaggi su 10 hanno meno di 8,1 minuti di ritardo. Il giorno prima, la puntualità era del 71,2% (scarto di -1,7 punti). La media dei 7 giorni precedenti è del 74,5% (scarto di -5,0 punti).",
+   "Il bus registra il 68,2% di passaggi puntuali, contro il 97,7% per il metro e il 95,4% per il treno. Tra le linee meno puntuali, la N2 (TL) è al 20,2%, seguita dalla linea 7 al 40,1% e dalla linea 1 al 48,3%. Le linee RR20 (LEB) e R9 (SBB) raggiungono il 100,0%, e la linea 41 (TL) il 99,5%.",
+   "Le ore più difficili sono le ore 18 (37,9% puntuali, ritardo medio di 7,2 minuti), le ore 17 (39,5%) e le ore 16 (47,6%).",
+   "Nell'arco della giornata, 483 passaggi previsti sono stati soppressi, pari allo 0,8%. La quota di soppressioni è del 5,3% per il metro e del 3,8% per il treno. Il ritardo più grande rilevato è di 98,3 minuti, sulla linea 18 (TL) alla fermata Pavement, per un passaggio previsto alle ore 19:21."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality of 69.5% in Lausanne, down on previous days",
+  "paragraphes": [
+   "[\"On 28 November 2026, 69.5% of the measured departures in Lausanne were on time, meaning with less than 3 minutes of delay. The average delay stands at 3.1 minutes, and 9 out of 10 departures are less than 8.1 minutes late. The day before, punctuality was 71.2% (a difference of -1.7 points). The average for the previous 7 days is 74.5% (a difference of -5.0 points).\", \"Buses show 68.2% of departures on time, compared with 97.7% for the metro and 95.4% for the train. Among the least punctual lines, the N2 (TL) is at 20.2%, followed by line 7 at 40.1% and line 1 at 48.3%. The lines RR20 (LEB) and R9 (SBB) reach 100.0%, and line 41 (TL) 99.5%.\", \"The most difficult hours are 18:00 (37.9% on time, average delay of 7.2 minutes), 17:00 (39.5%) and 16:00 (47.6%).\", \"Over the day, 483 planned departures were cancelled, or 0.8%. The share of cancellations is 5.3% for the metro and 3.8% for the train. The largest delay recorded is 98.3 minutes, on line 18 (TL) at the Pavement stop, for a departure planned at 19:21.\"]}"
+  ]
+ },
+ "statut": "publie"
+}
