@@ -1,7 +1,72 @@
 {
- "situations_suisse": 1032,
- "actives_suisse": 349,
+ "situations_suisse": 1045,
+ "actives_suisse": 350,
  "lausanne": [
+  {
+   "id": "ch:1:sstid:100001:e2bce611-c406-44bd-9fd6-0776bc1674ec",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-06-23T13:07:22.436+02:00",
+   "titre": "Interruption Aesch BL - Laufen",
+   "description": "Concerne: lignes S 3, IC 51 et IR 56",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Interruption Aesch BL - Laufen",
+     "description": "Concerne: lignes S 3, IC 51 et IR 56",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Unterbruch Aesch BL - Laufen",
+     "description": "Betrifft: Linien S 3, IC 51 und IR 56",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Interruzione Aesch BL - Laufen",
+     "description": "Interessate: linee S 3, IC 51 e IR 56",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Interrupted service: Aesch BL - Laufen",
+     "description": "Affected: lines S 3, IC 51 and IR 56",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-11-30T21:20:00+01:00",
+     "fin": "2026-12-01T04:40:00+01:00"
+    },
+    {
+     "debut": "2026-12-01T21:20:00+01:00",
+     "fin": "2026-12-02T04:40:00+01:00"
+    },
+    {
+     "debut": "2026-12-02T21:20:00+01:00",
+     "fin": "2026-12-03T04:40:00+01:00"
+    },
+    {
+     "debut": "2026-12-03T21:20:00+01:00",
+     "fin": "2026-12-04T04:40:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Aesch BL",
+    "Basel SBB",
+    "Biel/Bienne",
+    "Delémont",
+    "Duggingen",
+    "Grellingen",
+    "Laufen",
+    "Lausanne",
+    "Olten",
+    "Zwingen"
+   ],
+   "lignes": []
+  },
   {
    "id": "ch:1:sstid:1:1b8aa96b-8f67-522f-aac1-c2087724b1b4",
    "progres": "published",
@@ -47,6 +112,77 @@
    "lignes": [
     "m2"
    ]
+  },
+  {
+   "id": "ch:1:sstid:100001:949b5c9c-7ec0-4911-bcee-88d626864ebf",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-04-23T09:35:05.718+02:00",
+   "titre": "Restriction Bern - Fribourg/Freiburg",
+   "description": "Concerne: lignes IC 1 et IR 15",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Restriction Bern - Fribourg/Freiburg",
+     "description": "Concerne: lignes IC 1 et IR 15",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Einschränkung Bern - Fribourg/Freiburg",
+     "description": "Betrifft: Linien IC 1 und IR 15",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Limitazioni Bern - Fribourg/Freiburg",
+     "description": "Interessate: linee IC 1 e IR 15",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Limited service: Bern - Fribourg/Freiburg",
+     "description": "Affected: lines IC 1 and IR 15",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-11-29T22:00:00+01:00",
+     "fin": "2026-11-30T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-11-30T22:00:00+01:00",
+     "fin": "2026-12-01T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-01T22:00:00+01:00",
+     "fin": "2026-12-02T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-02T22:00:00+01:00",
+     "fin": "2026-12-03T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-03T22:00:00+01:00",
+     "fin": "2026-12-04T05:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Bern",
+    "Bern Bümpliz Süd",
+    "Bern Europaplatz",
+    "Düdingen",
+    "Flamatt",
+    "Fribourg/Freiburg",
+    "Fribourg/Freiburg Poya",
+    "Genève-Aéroport",
+    "Lausanne",
+    "Luzern",
+    "Niederwangen",
+    "Oberwangen"
+   ],
+   "lignes": []
   },
   {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
@@ -101,6 +237,6 @@
    "lignes": []
   }
  ],
- "octets": 144893520,
- "mis_a_jour": "2026-11-30T08:23:28+00:00"
+ "octets": 154568642,
+ "mis_a_jour": "2026-11-30T22:33:29+00:00"
 }
