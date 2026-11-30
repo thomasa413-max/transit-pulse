@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1084,
- "actives_suisse": 370,
+ "situations_suisse": 1041,
+ "actives_suisse": 354,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:1b8aa96b-8f67-522f-aac1-c2087724b1b4",
@@ -47,6 +47,172 @@
    "lignes": [
     "m2"
    ]
+  },
+  {
+   "id": "ch:1:sstid:100001:949b5c9c-7ec0-4911-bcee-88d626864ebf",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-04-23T09:35:05.718+02:00",
+   "titre": "Restriction Bern - Fribourg/Freiburg",
+   "description": "Concerne: lignes IC 1 et IR 15",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Restriction Bern - Fribourg/Freiburg",
+     "description": "Concerne: lignes IC 1 et IR 15",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Einschränkung Bern - Fribourg/Freiburg",
+     "description": "Betrifft: Linien IC 1 und IR 15",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Limitazioni Bern - Fribourg/Freiburg",
+     "description": "Interessate: linee IC 1 e IR 15",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Limited service: Bern - Fribourg/Freiburg",
+     "description": "Affected: lines IC 1 and IR 15",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-11-29T22:00:00+01:00",
+     "fin": "2026-11-30T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-11-30T22:00:00+01:00",
+     "fin": "2026-12-01T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-01T22:00:00+01:00",
+     "fin": "2026-12-02T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-02T22:00:00+01:00",
+     "fin": "2026-12-03T05:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-03T22:00:00+01:00",
+     "fin": "2026-12-04T05:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Bern",
+    "Bern Bümpliz Süd",
+    "Bern Europaplatz",
+    "Düdingen",
+    "Flamatt",
+    "Fribourg/Freiburg",
+    "Fribourg/Freiburg Poya",
+    "Genève-Aéroport",
+    "Lausanne",
+    "Luzern",
+    "Niederwangen",
+    "Oberwangen"
+   ],
+   "lignes": []
+  },
+  {
+   "id": "ch:1:sstid:100001:aa0cdcad-363a-4f4a-a523-43e87b49d993",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2025-09-22T11:27:05.913+02:00",
+   "titre": "Restriction Bern - Olten",
+   "description": "",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Restriction Bern - Olten",
+     "description": "",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Einschränkung Bern - Olten",
+     "description": "",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Limitazioni Bern - Olten",
+     "description": "",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Limited service: Bern - Olten",
+     "description": "",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-09-20T22:30:00+02:00",
+     "fin": "2026-09-21T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-21T22:30:00+02:00",
+     "fin": "2026-09-22T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-22T22:30:00+02:00",
+     "fin": "2026-09-23T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-23T22:30:00+02:00",
+     "fin": "2026-09-24T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-24T22:30:00+02:00",
+     "fin": "2026-09-25T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-27T22:30:00+02:00",
+     "fin": "2026-09-28T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-28T22:30:00+02:00",
+     "fin": "2026-09-29T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-29T22:30:00+02:00",
+     "fin": "2026-09-30T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-09-30T22:30:00+02:00",
+     "fin": "2026-10-01T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-10-01T22:30:00+02:00",
+     "fin": "2026-10-02T05:55:00+02:00"
+    },
+    {
+     "debut": "2026-11-29T22:30:00+01:00",
+     "fin": "2026-11-30T05:55:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Basel SBB",
+    "Berlin Hbf (Tief)",
+    "Bern",
+    "Bern Wankdorf",
+    "Brig",
+    "Interlaken Ost",
+    "Lausanne",
+    "Olten",
+    "Romanshorn",
+    "Rothrist",
+    "St. Gallen",
+    "Zürich Flughafen"
+   ],
+   "lignes": []
   },
   {
    "id": "ch:1:sstid:100001:107f05c3-0110-4ed6-b826-df6b994a05a0",
@@ -208,6 +374,6 @@
    "lignes": []
   }
  ],
- "octets": 146686260,
- "mis_a_jour": "2026-11-29T17:50:16+00:00"
+ "octets": 145848577,
+ "mis_a_jour": "2026-11-30T00:13:14+00:00"
 }
