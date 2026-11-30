@@ -1,0 +1,51 @@
+{
+ "date": "2026-11-29",
+ "genere_a": "2026-11-30T15:40:27+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 86,1 % des passages à l'heure, en nette hausse",
+  "paragraphes": [
+   "Le 29 novembre 2026, 86,1 % des passages étaient à l'heure (moins de 3 minutes de retard) à Lausanne, sur 54'375 passages mesurés pour 54'789 prévus. Le retard moyen est de 1,4 minute ; 9 passages sur 10 ont moins de 3,5 minutes de retard. La veille, le taux était de 69,5 %, soit 16,6 points de moins. La moyenne des 7 jours précédents est de 73,9 %, soit 12,2 points de moins.",
+   "Le métro affiche 98,4 % de passages à l'heure et le train 95,0 %, contre 85,6 % pour le bus. Parmi les lignes les moins ponctuelles sur la journée entière : la N2 (47,6 %), la 21 (74,3 %) et la 7 (76,0 %).",
+   "Les heures les moins ponctuelles sont 1 h (75,5 %, pour 62 passages prévus) et 17 h (76,4 %, pour 3'133 passages prévus). Sur la ligne 20 des TL, deux retards de 51,3 et 51,1 minutes ont été mesurés à Mont-Blanc (18 h 54 prévu) et à Casernes (18 h 55 prévu).",
+   "Au total, 243 passages ont été supprimés (0,4 %). Le train est le plus touché, avec 38 passages supprimés (3,8 %)."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 86.1 % der Fahrten pünktlich, deutliche Verbesserung",
+  "paragraphes": [
+   "Am 29. November 2026 waren 86,1 % der Fahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung). Gemessen wurden 54'375 Fahrten von 54'789 geplanten. Die durchschnittliche Verspätung beträgt 1,4 Minuten; 9 von 10 Fahrten hatten weniger als 3,5 Minuten Verspätung. Am Vortag lag der Anteil bei 69,5 %, also 16,6 Prozentpunkte tiefer. Der Durchschnitt der 7 vorangegangenen Tage liegt bei 73,9 %, also 12,2 Prozentpunkte tiefer.",
+   "Die Metro erreicht 98,4 % pünktliche Fahrten und der Zug 95,0 %, gegenüber 85,6 % beim Bus. Zu den über den ganzen Tag unpünktlichsten Linien gehören die N2 (47,6 %), die 21 (74,3 %) und die 7 (76,0 %).",
+   "Die unpünktlichsten Stunden sind 1 Uhr (75,5 %, bei 62 geplanten Fahrten) und 17 Uhr (76,4 %, bei 3'133 geplanten Fahrten). Auf der Linie 20 der TL wurden zwei Verspätungen von 51,3 und 51,1 Minuten gemessen, an der Haltestelle Mont-Blanc (planmässig 18:54 Uhr) und an der Haltestelle Casernes (planmässig 18:55 Uhr).",
+   "Insgesamt wurden 243 Fahrten gestrichen (0,4 %). Am stärksten betroffen ist der Zug, mit 38 gestrichenen Fahrten (3,8 %)."
+  ]
+ },
+ "it": {
+  "titre": "Lausanne: 86,1% delle corse puntuali, in netto aumento",
+  "paragraphes": [
+   "Il 29 novembre 2026, l'86,1% delle corse era puntuale (con meno di 3 minuti di ritardo) a Losanna, su 54'375 corse misurate per 54'789 previste. Il ritardo medio è di 1,4 minuti; 9 corse su 10 hanno meno di 3,5 minuti di ritardo. Il giorno prima, il tasso era del 69,5%, vale a dire 16,6 punti in meno. La media dei 7 giorni precedenti è del 73,9%, vale a dire 12,2 punti in meno.",
+   "Il metro registra il 98,4% di corse puntuali e il treno il 95,0%, contro l'85,6% del bus. Tra le linee meno puntuali nell'arco dell'intera giornata: la N2 (47,6%), la 21 (74,3%) e la 7 (76,0%).",
+   "Le ore meno puntuali sono le ore 1 (75,5%, per 62 corse previste) e le ore 17 (76,4%, per 3'133 corse previste). Sulla linea 20 dei TL sono stati misurati due ritardi di 51,3 e 51,1 minuti a Mont-Blanc (previsto alle ore 18:54) e a Casernes (previsto alle ore 18:55).",
+   "In totale, 243 corse sono state soppresse (0,4%). Il treno è quello più colpito, con 38 corse soppresse (3,8%)."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 86.1% of trips on time, a marked increase",
+  "paragraphes": [
+   "On 29 November 2026, 86.1% of trips were on time (less than 3 minutes late) in Lausanne, out of 54'375 trips measured for 54'789 scheduled. The average delay is 1.4 minutes; 9 trips out of 10 are less than 3.5 minutes late. The day before, the rate was 69.5%, or 16.6 points lower. The average of the previous 7 days is 73.9%, or 12.2 points lower.",
+   "The metro shows 98.4% of trips on time and the train 95.0%, compared with 85.6% for the bus. Among the least punctual lines over the whole day: the N2 (47.6%), the 21 (74.3%) and the 7 (76.0%).",
+   "The least punctual hours are 1:00 (75.5%, for 62 scheduled trips) and 17:00 (76.4%, for 3'133 scheduled trips). On TL line 20, two delays of 51.3 and 51.1 minutes were measured at Mont-Blanc (scheduled at 18:54) and at Casernes (scheduled at 18:55).",
+   "In total, 243 trips were cancelled (0.4%). The train is the most affected, with 38 cancelled trips (3.8%)."
+  ]
+ },
+ "statut": "publie"
+}
