@@ -1,0 +1,51 @@
+{
+ "date": "2026-11-30",
+ "genere_a": "2026-12-01T22:48:28+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 2,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 81,8 % des passages à l'heure, 17 h est l'heure la plus difficile",
+  "paragraphes": [
+   "Le 30 novembre 2026, 81,8 % des passages ont été à l'heure (moins de 3 minutes de retard) à Lausanne, pour un retard moyen de 1,7 minutes. 9 passages sur 10 ont moins de 4,1 minutes de retard. La veille, le taux était de 86,1 % ; la moyenne des 7 jours précédents s'élevait à 74,4 %, soit 7,4 points de moins que ce jour.",
+   "Le métro m1 affiche 98,5 % de passages à l'heure, le train 93,0 % et le bus 81,2 %. Parmi les lignes les moins ponctuelles figurent la ligne 64 des TL (63,5 %, retard moyen de 3,3 minutes), la ligne 7 des TL (65,0 %) et la ligne 435 de PAG (70,4 %). À l'arrêt Molliettes, 56,6 % des passages ont été à l'heure.",
+   "C'est à 17 h que la ponctualité a été la plus basse : 62,3 % de passages à l'heure et un retard moyen de 2,9 minutes. Viennent ensuite 16 h (71,1 %) puis 18 h (73,8 %).",
+   "Sur 67'908 passages prévus, 585 ont été supprimés (0,9 %). Le plus gros retard mesuré est de 44,7 minutes, sur la ligne 8 des TL à l'arrêt Lausanne, Tunnel, pour un passage prévu à 16 h 26."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 81,8 % der Fahrten pünktlich, 17 Uhr ist die schwierigste Stunde",
+  "paragraphes": [
+   "Am 30. November 2026 kamen 81,8 % der Fahrten in Lausanne pünktlich an (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 1,7 Minuten. 9 von 10 Fahrten hatten weniger als 4,1 Minuten Verspätung. Am Vortag lag der Anteil bei 86,1 %; der Durchschnitt der 7 vorangegangenen Tage betrug 74,4 %, also 7,4 Prozentpunkte weniger als an diesem Tag.",
+   "Die Metro m1 erreicht 98,5 % pünktliche Fahrten, der Zug 93,0 % und der Bus 81,2 %. Zu den unpünktlichsten Linien gehören die Linie 64 der TL (63,5 %, durchschnittliche Verspätung von 3,3 Minuten), die Linie 7 der TL (65,0 %) und die Linie 435 der PAG (70,4 %). An der Haltestelle Molliettes kamen 56,6 % der Fahrten pünktlich an.",
+   "Am pünktlichsten war es um 17 Uhr: Nur 62,3 % der Fahrten kamen pünktlich an, bei einer durchschnittlichen Verspätung von 2,9 Minuten. Es folgen 16 Uhr (71,1 %) und 18 Uhr (73,8 %).",
+   "Von 67'908 geplanten Fahrten wurden 585 gestrichen (0,9 %). Die größte gemessene Verspätung beträgt 44,7 Minuten, auf der Linie 8 der TL an der Haltestelle Lausanne, Tunnel, bei einer planmässigen Abfahrt um 16 Uhr 26."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 81,8 % delle corse in orario, le ore 17 sono le più critiche",
+  "paragraphes": [
+   "Il 30 novembre 2026, a Losanna l'81,8 % delle corse è stato in orario (con meno di 3 minuti di ritardo), con un ritardo medio di 1,7 minuti. 9 corse su 10 hanno un ritardo inferiore a 4,1 minuti. Il giorno prima la quota era dell'86,1 %; la media dei 7 giorni precedenti si attestava al 74,4 %, ovvero 7,4 punti in meno rispetto a questo giorno.",
+   "La metro m1 registra il 98,5 % di corse in orario, il treno il 93,0 % e il bus l'81,2 %. Tra le linee meno puntuali figurano la linea 64 dei TL (63,5 %, ritardo medio di 3,3 minuti), la linea 7 dei TL (65,0 %) e la linea 435 di PAG (70,4 %). Alla fermata Molliettes, il 56,6 % delle corse è stato in orario.",
+   "La puntualità più bassa si è registrata alle ore 17: il 62,3 % delle corse è stato in orario, con un ritardo medio di 2,9 minuti. Seguono le ore 16 (71,1 %) e poi le ore 18 (73,8 %).",
+   "Su 67'908 corse previste, 585 sono state soppresse (0,9 %). Il ritardo più grave rilevato è di 44,7 minuti, sulla linea 8 dei TL alla fermata Lausanne, Tunnel, per una corsa prevista alle ore 16:26."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 81.8% of departures on time, 17:00 is the most difficult hour",
+  "paragraphes": [
+   "On 30 November 2026, 81.8% of departures were on time (less than 3 minutes late) in Lausanne, with an average delay of 1.7 minutes. 9 departures out of 10 were less than 4.1 minutes late. The day before, the rate was 86.1%; the average of the previous 7 days stood at 74.4%, that is 7.4 points less than on this day.",
+   "The m1 metro shows 98.5% of departures on time, the train 93.0% and the bus 81.2%. Among the least punctual lines are TL line 64 (63.5%, average delay of 3.3 minutes), TL line 7 (65.0%) and PAG line 435 (70.4%). At the Molliettes stop, 56.6% of departures were on time.",
+   "The lowest punctuality was recorded at 17:00: 62.3% of departures were on time and the average delay was 2.9 minutes. Next come 16:00 (71.1%) and then 18:00 (73.8%).",
+   "Out of 67'908 scheduled departures, 585 were cancelled (0.9%). The largest delay measured was 44.7 minutes, on TL line 8 at the Lausanne, Tunnel stop, for a departure scheduled at 16:26."
+  ]
+ },
+ "statut": "publie"
+}
