@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-01",
+ "genere_a": "2026-12-02T05:56:10+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 2,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité à 75,2 % à Lausanne, en recul par rapport à la veille",
+  "paragraphes": [
+   "Le 1er décembre 2026, 75,2 % des passages étaient à l'heure (moins de 3 minutes de retard), contre 81,8 % la veille. La moyenne des 7 jours précédents est de 74,7 %. Le retard moyen s'établit à 2,2 minutes : 9 passages sur 10 ont moins de 5,4 minutes de retard. Sur 67'933 passages prévus, 551 ont été supprimés (0,8 %).",
+   "Le métro affiche 96,7 % de passages à l'heure et le train 93,1 %, contre 74,3 % pour le bus. Parmi les lignes, la ligne 1 des TL est la moins ponctuelle (55,5 %, 189 suppressions), suivie de la ligne 7 (61,0 %). La ligne de bus 41 atteint 97,4 %.",
+   "L'heure la plus difficile est 18 h, avec 43,8 % de passages à l'heure et 5,2 minutes de retard moyen. Viennent ensuite 17 h (52,5 %) et 19 h (62,8 %). Aux arrêts, Dapples et Oiseaux sont les moins ponctuels, tous deux à 50,4 %.",
+   "Le plus gros retard mesuré est celui d'un TGV SBB à Lausanne, prévu à 15 h 39 : 59,6 minutes."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit bei 75,2 % in Lausanne, Rückgang gegenüber dem Vortag",
+  "paragraphes": [
+   "Am 1. Dezember 2026 waren 75,2 % der Fahrten pünktlich (weniger als 3 Minuten Verspätung), gegenüber 81,8 % am Vortag. Der Durchschnitt der vorangehenden 7 Tage liegt bei 74,7 %. Die durchschnittliche Verspätung beträgt 2,2 Minuten: 9 von 10 Fahrten haben weniger als 5,4 Minuten Verspätung. Von 67'933 geplanten Fahrten wurden 551 gestrichen (0,8 %).",
+   "Die Metro erreicht 96,7 % pünktliche Fahrten und der Zug 93,1 %, gegenüber 74,3 % beim Bus. Unter den Linien ist die Linie 1 der tl am wenigsten pünktlich (55,5 %, 189 Streichungen), gefolgt von der Linie 7 (61,0 %). Die Buslinie 41 erreicht 97,4 %.",
+   "Die schwierigste Stunde ist 18 Uhr, mit 43,8 % pünktlichen Fahrten und einer durchschnittlichen Verspätung von 5,2 Minuten. Danach folgen 17 Uhr (52,5 %) und 19 Uhr (62,8 %). An den Haltestellen sind Dapples und Oiseaux am wenigsten pünktlich, beide mit 50,4 %.",
+   "Die grösste gemessene Verspätung betrifft einen TGV der SBB in Lausanne, planmässig um 15:39 Uhr: 59,6 Minuten."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità al 75,2% a Losanna, in calo rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 1° dicembre 2026, il 75,2% dei passaggi era in orario (con meno di 3 minuti di ritardo), contro l'81,8% del giorno precedente. La media dei 7 giorni precedenti è del 74,7%. Il ritardo medio si attesta a 2,2 minuti: 9 passaggi su 10 hanno meno di 5,4 minuti di ritardo. Su 67'933 passaggi previsti, 551 sono stati soppressi (0,8%).",
+   "La metropolitana registra il 96,7% di passaggi in orario e il treno il 93,1%, contro il 74,3% per il bus. Tra le linee, la linea 1 dei TL è la meno puntuale (55,5%, 189 soppressioni), seguita dalla linea 7 (61,0%). La linea di bus 41 raggiunge il 97,4%.",
+   "L'ora più difficile è ore 18, con il 43,8% di passaggi in orario e 5,2 minuti di ritardo medio. Seguono le ore 17 (52,5%) e le ore 19 (62,8%). Alle fermate, Dapples e Oiseaux sono le meno puntuali, entrambe al 50,4%.",
+   "Il ritardo più grave rilevato riguarda un TGV SBB a Losanna, previsto alle ore 15:39: 59,6 minuti."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality at 75.2% in Lausanne, down from the previous day",
+  "paragraphes": [
+   "[\"On 1 December 2026, 75.2% of trips were on time (less than 3 minutes late), compared with 81.8% the previous day. The average for the previous 7 days is 74.7%. The average delay is 2.2 minutes: 9 trips out of 10 are less than 5.4 minutes late. Out of 67'933 scheduled trips, 551 were cancelled (0.8%).\", \"The metro records 96.7% of trips on time and the train 93.1%, compared with 74.3% for the bus. Among the lines, TL line 1 is the least punctual (55.5%, 189 cancellations), followed by line 7 (61.0%). Bus line 41 reaches 97.4%.\", \"The most difficult hour is 18:00, with 43.8% of trips on time and an average delay of 5.2 minutes. Next come 17:00 (52.5%) and 19:00 (62.8%). At stops, Dapples and Oiseaux are the least punctual, both at 50.4%.\", \"The largest recorded delay is that of an SBB TGV in Lausanne, scheduled for 15:39: 59.6 minutes.\"]}"
+  ]
+ },
+ "statut": "publie"
+}
