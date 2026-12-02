@@ -1,7 +1,53 @@
 {
- "situations_suisse": 1072,
- "actives_suisse": 334,
+ "situations_suisse": 1087,
+ "actives_suisse": 335,
  "lausanne": [
+  {
+   "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "normal",
+   "cause": "constructionWork",
+   "source": "ski-ems-out-sx_prod",
+   "cree": "2026-11-25T09:47:32Z",
+   "titre": "Arrêt Lausanne, Lac Sauvabelin non desservi",
+   "description": "Concerne: ligne 16",
+   "consequence": "Déviée entre Chocolatière et Cascades dans les deux sens, en raison de travaux. Arrêts Lac Sauvabelin non desservis",
+   "textes": {
+    "fr": {
+     "titre": "Arrêt Lausanne, Lac Sauvabelin non desservi",
+     "description": "Concerne: ligne 16",
+     "consequence": "Déviée entre Chocolatière et Cascades dans les deux sens, en raison de travaux. Arrêts Lac Sauvabelin non desservis"
+    },
+    "de": {
+     "titre": "Haltestelle Lausanne, Lac Sauvabelin nicht bedient",
+     "description": "Betroffen: Linie 16",
+     "consequence": "Wegen Bauarbeiten wird der Verkehr in beide Richtungen zwischen Chocolatière und Cascades umgeleitet. Die Haltestelle Lac Sauvabelin wird nicht angefahren"
+    },
+    "it": {
+     "titre": "Fermata Lausanne, Lac Sauvabelin non servita",
+     "description": "Interessata: la linea 16",
+     "consequence": "Deviazione tra Chocolatière e Cascades in entrambe le direzioni, a causa di lavori. Le fermate di Lac Sauvabelin non vengono servite"
+    },
+    "en": {
+     "titre": "Lausanne, Lac Sauvabelin stop is closed",
+     "description": "Affected: line 16",
+     "consequence": "Traffic is being diverted between Chocolatière and Cascades in both directions due to roadworks. The Lac Sauvabelin stops are not being served"
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-02T03:00:00Z",
+     "fin": "2027-02-26T22:59:28Z"
+    }
+   ],
+   "lieux": [
+    "Lausanne, Lac Sauvabelin"
+   ],
+   "lignes": [
+    "16"
+   ]
+  },
   {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
    "progres": "published",
@@ -55,6 +101,6 @@
    "lignes": []
   }
  ],
- "octets": 155030419,
- "mis_a_jour": "2026-12-01T16:03:35+00:00"
+ "octets": 162190934,
+ "mis_a_jour": "2026-12-02T15:07:29+00:00"
 }
