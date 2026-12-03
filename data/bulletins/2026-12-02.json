@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-02",
+ "genere_a": "2026-12-03T03:57:09+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité en baisse à Lausanne : 69,3 % des passages à l'heure",
+  "paragraphes": [
+   "Le 2 décembre 2026, 69,3 % des passages étaient à l'heure (moins de 3 minutes de retard), avec un retard moyen de 3,1 minutes. 9 passages sur 10 ont moins de 7,5 minutes de retard. La veille, 75,2 % des passages étaient à l'heure, soit un écart de -5,9 points. La moyenne des 7 jours précédents est de 75,1 %.",
+   "Le métro affiche 94,9 % de passages à l'heure et le train 91,0 %, contre 68,1 % pour le bus. Sur 66'636 passages prévus, 941 ont été supprimés (1,4 %), dont 937 en bus. La ligne TL 21 est en tête des lignes les moins ponctuelles (45,8 %), devant la ligne 1 (55,9 %, 405 passages supprimés) et la ligne 7 (57,0 %). La ligne TL 41 est la plus ponctuelle (98,7 %).",
+   "Le créneau de 18 h est le plus difficile : 38,1 % des passages à l'heure et 8,3 minutes de retard moyen. Viennent ensuite 17 h (46,6 %) et 19 h (48,3 %).",
+   "Le plus gros retard mesuré, de 65,5 minutes, concerne la ligne TL 20 à Stade Olympique (heure prévue : 20 h 13). La même ligne a ensuite cumulé 65,4 minutes à Parc Vélodrome (20 h 14) et 65,3 minutes à Bois-Gentil (20 h 15)."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit in Lausanne sinkt: 69,3 % der Fahrten pünktlich",
+  "paragraphes": [
+   "Am 2. Dezember 2026 waren 69,3 % der Fahrten pünktlich (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 3,1 Minuten. 9 von 10 Fahrten haben weniger als 7,5 Minuten Verspätung. Am Vortag waren 75,2 % der Fahrten pünktlich, was einer Abweichung von -5,9 Prozentpunkten entspricht. Der Durchschnitt der 7 vorangegangenen Tage liegt bei 75,1 %.",
+   "Die Metro erreicht 94,9 % pünktliche Fahrten und der Zug 91,0 %, gegenüber 68,1 % beim Bus. Von 66'636 geplanten Fahrten wurden 941 gestrichen (1,4 %), davon 937 im Bus. Die Linie TL 21 steht mit 45,8 % an der Spitze der unpünktlichsten Linien, vor der Linie 1 (55,9 %, 405 gestrichene Fahrten) und der Linie 7 (57,0 %). Die Linie TL 41 ist die pünktlichste (98,7 %).",
+   "Das Zeitfenster um 18 Uhr ist am schwierigsten: 38,1 % der Fahrten sind pünktlich, und die durchschnittliche Verspätung beträgt 8,3 Minuten. Es folgen 17 Uhr (46,6 %) und 19 Uhr (48,3 %).",
+   "Die grösste gemessene Verspätung von 65,5 Minuten betrifft die Linie TL 20 an der Station Stade Olympique (geplante Zeit: 20:13 Uhr). Dieselbe Linie hat danach 65,4 Minuten an Parc Vélodrome (20:14 Uhr) und 65,3 Minuten an Bois-Gentil (20:15 Uhr) angesammelt."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità in calo a Losanna: il 69,3% dei passaggi è in orario",
+  "paragraphes": [
+   "Il 2 dicembre 2026, il 69,3% dei passaggi era in orario (con meno di 3 minuti di ritardo), con un ritardo medio di 3,1 minuti. 9 passaggi su 10 hanno meno di 7,5 minuti di ritardo. Il giorno prima, il 75,2% dei passaggi era in orario, con uno scarto di -5,9 punti. La media dei 7 giorni precedenti è del 75,1%.",
+   "La metropolitana registra il 94,9% di passaggi in orario e il treno il 91,0%, contro il 68,1% dell'autobus. Su 66'636 passaggi previsti, 941 sono stati soppressi (1,4%), di cui 937 in autobus. La linea TL 21 è in testa alle linee meno puntuali (45,8%), davanti alla linea 1 (55,9%, 405 passaggi soppressi) e alla linea 7 (57,0%). La linea TL 41 è la più puntuale (98,7%).",
+   "La fascia delle ore 18 è la più difficile: il 38,1% dei passaggi è in orario e il ritardo medio è di 8,3 minuti. Seguono le ore 17 (46,6%) e le ore 19 (48,3%).",
+   "Il ritardo più grave rilevato, di 65,5 minuti, riguarda la linea TL 20 a Stade Olympique (orario previsto: ore 20:13). La stessa linea ha poi accumulato 65,4 minuti a Parc Vélodrome (ore 20:14) e 65,3 minuti a Bois-Gentil (ore 20:15)."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality declining in Lausanne: 69.3% of departures on time",
+  "paragraphes": [
+   "On 2 December 2026, 69.3% of departures were on time (less than 3 minutes late), with an average delay of 3.1 minutes. 9 departures out of 10 were less than 7.5 minutes late. The day before, 75.2% of departures were on time, a difference of -5.9 points. The average for the previous 7 days is 75.1%.",
+   "The metro recorded 94.9% of departures on time and the train 91.0%, compared with 68.1% for the bus. Out of 66'636 scheduled departures, 941 were cancelled (1.4%), including 937 by bus. Line TL 21 has the lowest punctuality (45.8%), ahead of line 1 (55.9%, 405 departures cancelled) and line 7 (57.0%). Line TL 41 is the most punctual (98.7%).",
+   "The 18:00 time slot is the most difficult: 38.1% of departures were on time and the average delay was 8.3 minutes. Next come 17:00 (46.6%) and 19:00 (48.3%).",
+   "The largest measured delay, 65.5 minutes, concerns line TL 20 at Stade Olympique (scheduled time: 20:13). The same line then accumulated 65.4 minutes at Parc Vélodrome (20:14) and 65.3 minutes at Bois-Gentil (20:15)."
+  ]
+ },
+ "statut": "publie"
+}

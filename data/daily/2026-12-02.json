@@ -1,0 +1,3649 @@
+{
+ "date": "2026-12-02",
+ "zone": "Lausanne",
+ "perimetre": "communes : Lausanne",
+ "regle_ponctualite": "à l'heure = moins de 3 minutes de retard",
+ "lignes_source_lues": 66636,
+ "total": {
+  "passages": 66636,
+  "mesures": 64384,
+  "suppressions": 941,
+  "ponctualite_pct": 69.3,
+  "retard_moyen_min": 3.1,
+  "suppressions_pct": 1.4,
+  "retard_p90_min": 7.5
+ },
+ "par_mode": [
+  {
+   "mode": "Bus",
+   "passages": 63538,
+   "mesures": 61337,
+   "suppressions": 937,
+   "ponctualite_pct": 68.1,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 7.8
+  },
+  {
+   "mode": "Métro",
+   "passages": 1914,
+   "mesures": 1908,
+   "suppressions": 0,
+   "ponctualite_pct": 94.9,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.5
+  },
+  {
+   "mode": "Train",
+   "passages": 1184,
+   "mesures": 1139,
+   "suppressions": 4,
+   "ponctualite_pct": 91.0,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.3,
+   "retard_p90_min": 2.8
+  }
+ ],
+ "par_heure": [
+  {
+   "heure": 0,
+   "passages": 1808,
+   "mesures": 1795,
+   "suppressions": 0,
+   "ponctualite_pct": 93.0,
+   "retard_moyen_min": 0.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.6
+  },
+  {
+   "heure": 1,
+   "passages": 64,
+   "mesures": 64,
+   "suppressions": 0,
+   "ponctualite_pct": 98.4,
+   "retard_moyen_min": 0.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.3
+  },
+  {
+   "heure": 3,
+   "passages": 1,
+   "mesures": 1,
+   "suppressions": 0,
+   "ponctualite_pct": 100.0,
+   "retard_moyen_min": 0.7,
+   "suppressions_pct": 0.0
+  },
+  {
+   "heure": 4,
+   "passages": 110,
+   "mesures": 110,
+   "suppressions": 0,
+   "ponctualite_pct": 84.5,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.8
+  },
+  {
+   "heure": 5,
+   "passages": 1917,
+   "mesures": 1817,
+   "suppressions": 70,
+   "ponctualite_pct": 91.7,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 3.7,
+   "retard_p90_min": 2.7
+  },
+  {
+   "heure": 6,
+   "passages": 3413,
+   "mesures": 3263,
+   "suppressions": 97,
+   "ponctualite_pct": 84.9,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 2.8,
+   "retard_p90_min": 3.7
+  },
+  {
+   "heure": 7,
+   "passages": 4035,
+   "mesures": 3858,
+   "suppressions": 109,
+   "ponctualite_pct": 84.5,
+   "retard_moyen_min": 1.5,
+   "suppressions_pct": 2.7,
+   "retard_p90_min": 3.8
+  },
+  {
+   "heure": 8,
+   "passages": 3934,
+   "mesures": 3819,
+   "suppressions": 69,
+   "ponctualite_pct": 80.1,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 1.8,
+   "retard_p90_min": 4.2
+  },
+  {
+   "heure": 9,
+   "passages": 3856,
+   "mesures": 3724,
+   "suppressions": 80,
+   "ponctualite_pct": 83.0,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 2.1,
+   "retard_p90_min": 3.9
+  },
+  {
+   "heure": 10,
+   "passages": 3638,
+   "mesures": 3562,
+   "suppressions": 36,
+   "ponctualite_pct": 80.8,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 1.0,
+   "retard_p90_min": 4.3
+  },
+  {
+   "heure": 11,
+   "passages": 3658,
+   "mesures": 3631,
+   "suppressions": 0,
+   "ponctualite_pct": 81.2,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.1
+  },
+  {
+   "heure": 12,
+   "passages": 3675,
+   "mesures": 3618,
+   "suppressions": 0,
+   "ponctualite_pct": 66.6,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.6
+  },
+  {
+   "heure": 13,
+   "passages": 3677,
+   "mesures": 3623,
+   "suppressions": 18,
+   "ponctualite_pct": 66.2,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.5,
+   "retard_p90_min": 6.3
+  },
+  {
+   "heure": 14,
+   "passages": 3674,
+   "mesures": 3632,
+   "suppressions": 7,
+   "ponctualite_pct": 62.7,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 0.2,
+   "retard_p90_min": 6.9
+  },
+  {
+   "heure": 15,
+   "passages": 3867,
+   "mesures": 3777,
+   "suppressions": 47,
+   "ponctualite_pct": 62.2,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 7.0
+  },
+  {
+   "heure": 16,
+   "passages": 3880,
+   "mesures": 3807,
+   "suppressions": 25,
+   "ponctualite_pct": 54.7,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 9.5
+  },
+  {
+   "heure": 17,
+   "passages": 3705,
+   "mesures": 3614,
+   "suppressions": 25,
+   "ponctualite_pct": 46.6,
+   "retard_moyen_min": 5.3,
+   "suppressions_pct": 0.7,
+   "retard_p90_min": 13.5
+  },
+  {
+   "heure": 18,
+   "passages": 3900,
+   "mesures": 3705,
+   "suppressions": 46,
+   "ponctualite_pct": 38.1,
+   "retard_moyen_min": 8.3,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 21.0
+  },
+  {
+   "heure": 19,
+   "passages": 3657,
+   "mesures": 3369,
+   "suppressions": 150,
+   "ponctualite_pct": 48.3,
+   "retard_moyen_min": 6.2,
+   "suppressions_pct": 4.1,
+   "retard_p90_min": 18.5
+  },
+  {
+   "heure": 20,
+   "passages": 3067,
+   "mesures": 2859,
+   "suppressions": 72,
+   "ponctualite_pct": 66.2,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 2.3,
+   "retard_p90_min": 10.7
+  },
+  {
+   "heure": 21,
+   "passages": 2649,
+   "mesures": 2417,
+   "suppressions": 48,
+   "ponctualite_pct": 69.0,
+   "retard_moyen_min": 3.7,
+   "suppressions_pct": 1.8,
+   "retard_p90_min": 10.9
+  },
+  {
+   "heure": 22,
+   "passages": 2217,
+   "mesures": 2122,
+   "suppressions": 42,
+   "ponctualite_pct": 66.7,
+   "retard_moyen_min": 3.0,
+   "suppressions_pct": 1.9,
+   "retard_p90_min": 7.9
+  },
+  {
+   "heure": 23,
+   "passages": 2234,
+   "mesures": 2197,
+   "suppressions": 0,
+   "ponctualite_pct": 86.5,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.5
+  }
+ ],
+ "lignes_moins_ponctuelles": [
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "21",
+   "passages": 4716,
+   "mesures": 4574,
+   "suppressions": 39,
+   "ponctualite_pct": 45.8,
+   "retard_moyen_min": 5.1,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 10.6
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "1",
+   "passages": 6821,
+   "mesures": 6345,
+   "suppressions": 405,
+   "ponctualite_pct": 55.9,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 5.9,
+   "retard_p90_min": 10.6
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "7",
+   "passages": 4027,
+   "mesures": 3914,
+   "suppressions": 112,
+   "ponctualite_pct": 57.0,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 2.8,
+   "retard_p90_min": 10.6
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "PAG",
+   "ligne": "435",
+   "passages": 168,
+   "mesures": 168,
+   "suppressions": 0,
+   "ponctualite_pct": 57.7,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.1
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "64",
+   "passages": 1824,
+   "mesures": 1810,
+   "suppressions": 0,
+   "ponctualite_pct": 58.5,
+   "retard_moyen_min": 3.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.6
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "9",
+   "passages": 3186,
+   "mesures": 3154,
+   "suppressions": 13,
+   "ponctualite_pct": 61.3,
+   "retard_moyen_min": 4.0,
+   "suppressions_pct": 0.4,
+   "retard_p90_min": 10.8
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "8",
+   "passages": 4009,
+   "mesures": 3972,
+   "suppressions": 31,
+   "ponctualite_pct": 66.0,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 6.5
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "6",
+   "passages": 5184,
+   "mesures": 4921,
+   "suppressions": 76,
+   "ponctualite_pct": 66.8,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 8.8
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "4",
+   "passages": 3027,
+   "mesures": 2964,
+   "suppressions": 25,
+   "ponctualite_pct": 68.1,
+   "retard_moyen_min": 4.5,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 15.8
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "S41",
+   "passages": 41,
+   "mesures": 41,
+   "suppressions": 0,
+   "ponctualite_pct": 68.3,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.5
+  }
+ ],
+ "lignes_plus_ponctuelles": [
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "41",
+   "passages": 1417,
+   "mesures": 1004,
+   "suppressions": 0,
+   "ponctualite_pct": 98.7,
+   "retard_moyen_min": 0.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.5
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "24",
+   "passages": 1572,
+   "mesures": 1546,
+   "suppressions": 24,
+   "ponctualite_pct": 97.9,
+   "retard_moyen_min": 0.9,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 2.0
+  },
+  {
+   "mode": "Train",
+   "exploitant": "LEB",
+   "ligne": "RR20",
+   "passages": 536,
+   "mesures": 500,
+   "suppressions": 0,
+   "ponctualite_pct": 97.2,
+   "retard_moyen_min": 1.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.2
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "TL",
+   "ligne": "45",
+   "passages": 765,
+   "mesures": 707,
+   "suppressions": 0,
+   "ponctualite_pct": 96.5,
+   "retard_moyen_min": 1.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.2
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R1",
+   "passages": 42,
+   "mesures": 42,
+   "suppressions": 0,
+   "ponctualite_pct": 95.2,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.7
+  }
+ ],
+ "arrets_moins_ponctuels": [
+  {
+   "arret": "Grattapaille",
+   "passages": 241,
+   "mesures": 233,
+   "suppressions": 2,
+   "ponctualite_pct": 44.6,
+   "retard_moyen_min": 5.4,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 10.7
+  },
+  {
+   "arret": "Denantou",
+   "passages": 225,
+   "mesures": 217,
+   "suppressions": 1,
+   "ponctualite_pct": 44.7,
+   "retard_moyen_min": 4.6,
+   "suppressions_pct": 0.4,
+   "retard_p90_min": 9.9
+  },
+  {
+   "arret": "Lausanne, Druey",
+   "passages": 136,
+   "mesures": 127,
+   "suppressions": 7,
+   "ponctualite_pct": 44.9,
+   "retard_moyen_min": 4.8,
+   "suppressions_pct": 5.1,
+   "retard_p90_min": 11.4
+  },
+  {
+   "arret": "Beau-Site",
+   "passages": 241,
+   "mesures": 233,
+   "suppressions": 2,
+   "ponctualite_pct": 46.4,
+   "retard_moyen_min": 5.5,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 11.2
+  },
+  {
+   "arret": "Hôp. ophtalmique",
+   "passages": 85,
+   "mesures": 84,
+   "suppressions": 1,
+   "ponctualite_pct": 47.6,
+   "retard_moyen_min": 4.8,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 12.0
+  },
+  {
+   "arret": "Lausanne, Boisy",
+   "passages": 343,
+   "mesures": 333,
+   "suppressions": 2,
+   "ponctualite_pct": 48.6,
+   "retard_moyen_min": 4.9,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 10.2
+  },
+  {
+   "arret": "Vulliemin",
+   "passages": 75,
+   "mesures": 73,
+   "suppressions": 1,
+   "ponctualite_pct": 49.3,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 9.0
+  },
+  {
+   "arret": "César-Roux",
+   "passages": 345,
+   "mesures": 327,
+   "suppressions": 16,
+   "ponctualite_pct": 49.5,
+   "retard_moyen_min": 5.8,
+   "suppressions_pct": 4.6,
+   "retard_p90_min": 17.5
+  },
+  {
+   "arret": "Lausanne, Cécil",
+   "passages": 749,
+   "mesures": 719,
+   "suppressions": 9,
+   "ponctualite_pct": 50.1,
+   "retard_moyen_min": 5.0,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 11.2
+  },
+  {
+   "arret": "Oiseaux",
+   "passages": 168,
+   "mesures": 154,
+   "suppressions": 8,
+   "ponctualite_pct": 50.6,
+   "retard_moyen_min": 5.3,
+   "suppressions_pct": 4.8,
+   "retard_p90_min": 15.2
+  }
+ ],
+ "plus_gros_retards": [
+  {
+   "retard_min": 65.5,
+   "ligne": "20",
+   "mode": "Bus",
+   "exploitant": "TL",
+   "arret": "Stade Olympique",
+   "heure_prevue": "20:13"
+  },
+  {
+   "retard_min": 65.4,
+   "ligne": "20",
+   "mode": "Bus",
+   "exploitant": "TL",
+   "arret": "Parc Vélodrome",
+   "heure_prevue": "20:14"
+  },
+  {
+   "retard_min": 65.3,
+   "ligne": "20",
+   "mode": "Bus",
+   "exploitant": "TL",
+   "arret": "Bois-Gentil",
+   "heure_prevue": "20:15"
+  },
+  {
+   "retard_min": 64.7,
+   "ligne": "20",
+   "mode": "Bus",
+   "exploitant": "TL",
+   "arret": "Casernes",
+   "heure_prevue": "20:13"
+  },
+  {
+   "retard_min": 64.7,
+   "ligne": "20",
+   "mode": "Bus",
+   "exploitant": "TL",
+   "arret": "Blécherette",
+   "heure_prevue": "20:17"
+  }
+ ],
+ "arrets": [
+  {
+   "arret": "Abeilles",
+   "numero": "8591977",
+   "lignes": [
+    "41"
+   ],
+   "passages": 228,
+   "mesures": 161,
+   "suppressions": 0,
+   "ponctualite_pct": 99.4,
+   "retard_moyen_min": 0.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.6
+  },
+  {
+   "arret": "Allières/CHUV",
+   "numero": "8591978",
+   "lignes": [
+    "6"
+   ],
+   "passages": 207,
+   "mesures": 197,
+   "suppressions": 3,
+   "ponctualite_pct": 61.4,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.5
+  },
+  {
+   "arret": "Aubépines",
+   "numero": "8591980",
+   "lignes": [
+    "4"
+   ],
+   "passages": 85,
+   "mesures": 84,
+   "suppressions": 1,
+   "ponctualite_pct": 59.5,
+   "retard_moyen_min": 4.5,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 12.8
+  },
+  {
+   "arret": "Avenue du Léman",
+   "numero": "8591981",
+   "lignes": [
+    "9",
+    "4"
+   ],
+   "passages": 463,
+   "mesures": 460,
+   "suppressions": 1,
+   "ponctualite_pct": 61.3,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 0.2,
+   "retard_p90_min": 11.6
+  },
+  {
+   "arret": "Batelière",
+   "numero": "8591983",
+   "lignes": [
+    "1",
+    "25"
+   ],
+   "passages": 557,
+   "mesures": 537,
+   "suppressions": 16,
+   "ponctualite_pct": 69.6,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 2.9,
+   "retard_p90_min": 8.0
+  },
+  {
+   "arret": "Beau-Rivage",
+   "numero": "8591986",
+   "lignes": [
+    "2"
+   ],
+   "passages": 202,
+   "mesures": 200,
+   "suppressions": 0,
+   "ponctualite_pct": 71.0,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.2
+  },
+  {
+   "arret": "Beau-Site",
+   "numero": "8591987",
+   "lignes": [
+    "21"
+   ],
+   "passages": 241,
+   "mesures": 233,
+   "suppressions": 2,
+   "ponctualite_pct": 46.4,
+   "retard_moyen_min": 5.5,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 11.2
+  },
+  {
+   "arret": "Beaulieu",
+   "numero": "8591984",
+   "lignes": [
+    "21",
+    "2"
+   ],
+   "passages": 419,
+   "mesures": 410,
+   "suppressions": 2,
+   "ponctualite_pct": 54.9,
+   "retard_moyen_min": 4.2,
+   "suppressions_pct": 0.5,
+   "retard_p90_min": 9.3
+  },
+  {
+   "arret": "Beaulieu-Jomini",
+   "numero": "8592060",
+   "lignes": [
+    "21",
+    "2",
+    "3",
+    "20"
+   ],
+   "passages": 749,
+   "mesures": 723,
+   "suppressions": 6,
+   "ponctualite_pct": 65.6,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 6.9
+  },
+  {
+   "arret": "Bel-Air",
+   "numero": "8591988",
+   "lignes": [
+    "9",
+    "4",
+    "6",
+    "1",
+    "7",
+    "8",
+    "18",
+    "2"
+   ],
+   "passages": 2400,
+   "mesures": 2343,
+   "suppressions": 34,
+   "ponctualite_pct": 61.8,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.1
+  },
+  {
+   "arret": "Bel-Air LEB",
+   "numero": "8501170",
+   "lignes": [
+    "RR20",
+    "R20"
+   ],
+   "passages": 138,
+   "mesures": 136,
+   "suppressions": 0,
+   "ponctualite_pct": 96.3,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.3
+  },
+  {
+   "arret": "Bellerive",
+   "numero": "8591989",
+   "lignes": [
+    "2",
+    "24"
+   ],
+   "passages": 333,
+   "mesures": 329,
+   "suppressions": 2,
+   "ponctualite_pct": 86.0,
+   "retard_moyen_min": 1.6,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 3.9
+  },
+  {
+   "arret": "Bellevaux",
+   "numero": "8587357",
+   "lignes": [
+    "8",
+    "18",
+    "3",
+    "60"
+   ],
+   "passages": 775,
+   "mesures": 745,
+   "suppressions": 9,
+   "ponctualite_pct": 76.4,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 5.3
+  },
+  {
+   "arret": "Belvédère",
+   "numero": "8591990",
+   "lignes": [
+    "16"
+   ],
+   "passages": 150,
+   "mesures": 147,
+   "suppressions": 2,
+   "ponctualite_pct": 78.2,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 5.3
+  },
+  {
+   "arret": "Benj.  Constant",
+   "numero": "8591991",
+   "lignes": [
+    "13"
+   ],
+   "passages": 136,
+   "mesures": 130,
+   "suppressions": 5,
+   "ponctualite_pct": 78.5,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 3.7,
+   "retard_p90_min": 3.6
+  },
+  {
+   "arret": "Bergières",
+   "numero": "8591992",
+   "lignes": [
+    "21",
+    "2"
+   ],
+   "passages": 445,
+   "mesures": 435,
+   "suppressions": 2,
+   "ponctualite_pct": 57.9,
+   "retard_moyen_min": 4.2,
+   "suppressions_pct": 0.4,
+   "retard_p90_min": 9.4
+  },
+  {
+   "arret": "Bessières",
+   "numero": "8589523",
+   "lignes": [
+    "6",
+    "1",
+    "8",
+    "21",
+    "2"
+   ],
+   "passages": 264,
+   "mesures": 249,
+   "suppressions": 7,
+   "ponctualite_pct": 53.8,
+   "retard_moyen_min": 5.4,
+   "suppressions_pct": 2.7,
+   "retard_p90_min": 16.9
+  },
+  {
+   "arret": "Blécherette",
+   "numero": "8591994",
+   "lignes": [
+    "1",
+    "21",
+    "20"
+   ],
+   "passages": 679,
+   "mesures": 651,
+   "suppressions": 17,
+   "ponctualite_pct": 62.1,
+   "retard_moyen_min": 4.4,
+   "suppressions_pct": 2.5,
+   "retard_p90_min": 9.6
+  },
+  {
+   "arret": "Bois de Vaux",
+   "numero": "8591995",
+   "lignes": [
+    "25",
+    "1"
+   ],
+   "passages": 492,
+   "mesures": 482,
+   "suppressions": 8,
+   "ponctualite_pct": 65.6,
+   "retard_moyen_min": 3.0,
+   "suppressions_pct": 1.6,
+   "retard_p90_min": 7.6
+  },
+  {
+   "arret": "Bois-Gentil",
+   "numero": "8591996",
+   "lignes": [
+    "1",
+    "20"
+   ],
+   "passages": 438,
+   "mesures": 420,
+   "suppressions": 15,
+   "ponctualite_pct": 60.2,
+   "retard_moyen_min": 5.1,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 10.9
+  },
+  {
+   "arret": "Boissonnet",
+   "numero": "8591997",
+   "lignes": [
+    "41"
+   ],
+   "passages": 228,
+   "mesures": 161,
+   "suppressions": 0,
+   "ponctualite_pct": 98.8,
+   "retard_moyen_min": 0.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.8
+  },
+  {
+   "arret": "Bonne-Espérance",
+   "numero": "8591999",
+   "lignes": [
+    "9",
+    "4"
+   ],
+   "passages": 379,
+   "mesures": 376,
+   "suppressions": 1,
+   "ponctualite_pct": 59.0,
+   "retard_moyen_min": 4.6,
+   "suppressions_pct": 0.3,
+   "retard_p90_min": 11.4
+  },
+  {
+   "arret": "Bossons",
+   "numero": "8592000",
+   "lignes": [
+    "21"
+   ],
+   "passages": 241,
+   "mesures": 233,
+   "suppressions": 2,
+   "ponctualite_pct": 51.5,
+   "retard_moyen_min": 4.8,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 10.0
+  },
+  {
+   "arret": "Bourdonnette",
+   "numero": "8501210",
+   "lignes": [
+    "m1",
+    "1",
+    "24"
+   ],
+   "passages": 668,
+   "mesures": 655,
+   "suppressions": 10,
+   "ponctualite_pct": 82.9,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 4.3
+  },
+  {
+   "arret": "Bourdonnette N.",
+   "numero": "8595521",
+   "lignes": [
+    "25"
+   ],
+   "passages": 276,
+   "mesures": 276,
+   "suppressions": 0,
+   "ponctualite_pct": 76.1,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.8
+  },
+  {
+   "arret": "Boveresses",
+   "numero": "8592002",
+   "lignes": [
+    "6",
+    "41"
+   ],
+   "passages": 218,
+   "mesures": 203,
+   "suppressions": 3,
+   "ponctualite_pct": 68.5,
+   "retard_moyen_min": 3.4,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.6
+  },
+  {
+   "arret": "Béthanie",
+   "numero": "8591993",
+   "lignes": [
+    "4"
+   ],
+   "passages": 214,
+   "mesures": 208,
+   "suppressions": 2,
+   "ponctualite_pct": 68.3,
+   "retard_moyen_min": 4.6,
+   "suppressions_pct": 0.9,
+   "retard_p90_min": 16.2
+  },
+  {
+   "arret": "Béthusy",
+   "numero": "8588431",
+   "lignes": [
+    "7",
+    "6"
+   ],
+   "passages": 476,
+   "mesures": 458,
+   "suppressions": 11,
+   "ponctualite_pct": 64.6,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 2.3,
+   "retard_p90_min": 9.5
+  },
+  {
+   "arret": "Cascades",
+   "numero": "8592137",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 82.4,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 4.3
+  },
+  {
+   "arret": "Casernes",
+   "numero": "8592003",
+   "lignes": [
+    "1",
+    "3",
+    "20"
+   ],
+   "passages": 641,
+   "mesures": 602,
+   "suppressions": 18,
+   "ponctualite_pct": 66.1,
+   "retard_moyen_min": 3.9,
+   "suppressions_pct": 2.8,
+   "retard_p90_min": 7.8
+  },
+  {
+   "arret": "Chailly-Village",
+   "numero": "8588432",
+   "lignes": [
+    "7"
+   ],
+   "passages": 267,
+   "mesures": 259,
+   "suppressions": 8,
+   "ponctualite_pct": 59.8,
+   "retard_moyen_min": 4.1,
+   "suppressions_pct": 3.0,
+   "retard_p90_min": 10.5
+  },
+  {
+   "arret": "Chalet à Matthey",
+   "numero": "8587547",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 195,
+   "suppressions": 0,
+   "ponctualite_pct": 53.8,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.6
+  },
+  {
+   "arret": "Chalet-Enfants",
+   "numero": "8511583",
+   "lignes": [
+    "54"
+   ],
+   "passages": 64,
+   "mesures": 64,
+   "suppressions": 0,
+   "ponctualite_pct": 75.0,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.3
+  },
+  {
+   "arret": "Chalet-à-Go/Jora",
+   "numero": "8509491",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 194,
+   "suppressions": 0,
+   "ponctualite_pct": 62.4,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.4
+  },
+  {
+   "arret": "Chalet-à-Gobet",
+   "numero": "8587929",
+   "lignes": [
+    "64",
+    "45"
+   ],
+   "passages": 349,
+   "mesures": 331,
+   "suppressions": 0,
+   "ponctualite_pct": 82.5,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Champ-Rond",
+   "numero": "8592008",
+   "lignes": [
+    "42"
+   ],
+   "passages": 146,
+   "mesures": 142,
+   "suppressions": 2,
+   "ponctualite_pct": 89.4,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 3.1
+  },
+  {
+   "arret": "Chandolin",
+   "numero": "8592009",
+   "lignes": [
+    "13"
+   ],
+   "passages": 146,
+   "mesures": 137,
+   "suppressions": 5,
+   "ponctualite_pct": 91.2,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 3.0
+  },
+  {
+   "arret": "Chauderon",
+   "numero": "8592010",
+   "lignes": [
+    "7",
+    "9",
+    "19",
+    "18",
+    "6",
+    "16",
+    "21",
+    "4"
+   ],
+   "passages": 1754,
+   "mesures": 1713,
+   "suppressions": 24,
+   "ponctualite_pct": 69.5,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 7.8
+  },
+  {
+   "arret": "Chauderon-Ale",
+   "numero": "8592011",
+   "lignes": [
+    "4",
+    "19"
+   ],
+   "passages": 191,
+   "mesures": 186,
+   "suppressions": 2,
+   "ponctualite_pct": 75.8,
+   "retard_moyen_min": 3.9,
+   "suppressions_pct": 1.0,
+   "retard_p90_min": 13.3
+  },
+  {
+   "arret": "Chemin du Cap",
+   "numero": "8592012",
+   "lignes": [
+    "4"
+   ],
+   "passages": 103,
+   "mesures": 101,
+   "suppressions": 1,
+   "ponctualite_pct": 79.2,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 1.0,
+   "retard_p90_min": 12.6
+  },
+  {
+   "arret": "Chevreuils",
+   "numero": "8592015",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 195,
+   "suppressions": 0,
+   "ponctualite_pct": 56.4,
+   "retard_moyen_min": 3.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 8.1
+  },
+  {
+   "arret": "Chocolatière",
+   "numero": "8592016",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 77.0,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.0
+  },
+  {
+   "arret": "Clochatte",
+   "numero": "8592019",
+   "lignes": [
+    "18"
+   ],
+   "passages": 220,
+   "mesures": 214,
+   "suppressions": 4,
+   "ponctualite_pct": 80.4,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 1.8,
+   "retard_p90_min": 5.3
+  },
+  {
+   "arret": "Closelet",
+   "numero": "8592020",
+   "lignes": [
+    "2"
+   ],
+   "passages": 202,
+   "mesures": 200,
+   "suppressions": 0,
+   "ponctualite_pct": 75.5,
+   "retard_moyen_min": 2.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.8
+  },
+  {
+   "arret": "Cojonnex/EHL",
+   "numero": "8592037",
+   "lignes": [
+    "45",
+    "64"
+   ],
+   "passages": 165,
+   "mesures": 154,
+   "suppressions": 0,
+   "ponctualite_pct": 90.9,
+   "retard_moyen_min": 1.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.9
+  },
+  {
+   "arret": "Cottages",
+   "numero": "8592021",
+   "lignes": [
+    "16"
+   ],
+   "passages": 150,
+   "mesures": 147,
+   "suppressions": 2,
+   "ponctualite_pct": 72.1,
+   "retard_moyen_min": 2.5,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.2
+  },
+  {
+   "arret": "Couchirard",
+   "numero": "8592022",
+   "lignes": [
+    "17"
+   ],
+   "passages": 243,
+   "mesures": 243,
+   "suppressions": 0,
+   "ponctualite_pct": 77.4,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.2
+  },
+  {
+   "arret": "Coudrette",
+   "numero": "8592023",
+   "lignes": [
+    "7"
+   ],
+   "passages": 267,
+   "mesures": 259,
+   "suppressions": 8,
+   "ponctualite_pct": 59.8,
+   "retard_moyen_min": 4.1,
+   "suppressions_pct": 3.0,
+   "retard_p90_min": 10.5
+  },
+  {
+   "arret": "Craivavers",
+   "numero": "8592025",
+   "lignes": [
+    "42"
+   ],
+   "passages": 146,
+   "mesures": 142,
+   "suppressions": 2,
+   "ponctualite_pct": 85.2,
+   "retard_moyen_min": 2.5,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 3.5
+  },
+  {
+   "arret": "Croix d'Ouchy",
+   "numero": "8592026",
+   "lignes": [
+    "2"
+   ],
+   "passages": 202,
+   "mesures": 200,
+   "suppressions": 0,
+   "ponctualite_pct": 74.0,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.6
+  },
+  {
+   "arret": "César-Roux",
+   "numero": "8510575",
+   "lignes": [
+    "7",
+    "1",
+    "8",
+    "6",
+    "21",
+    "2"
+   ],
+   "passages": 345,
+   "mesures": 327,
+   "suppressions": 16,
+   "ponctualite_pct": 49.5,
+   "retard_moyen_min": 5.8,
+   "suppressions_pct": 4.6,
+   "retard_p90_min": 17.5
+  },
+  {
+   "arret": "Dapples",
+   "numero": "8592027",
+   "lignes": [
+    "1"
+   ],
+   "passages": 268,
+   "mesures": 250,
+   "suppressions": 16,
+   "ponctualite_pct": 54.4,
+   "retard_moyen_min": 4.2,
+   "suppressions_pct": 6.0,
+   "retard_p90_min": 10.5
+  },
+  {
+   "arret": "Denantou",
+   "numero": "8592029",
+   "lignes": [
+    "21"
+   ],
+   "passages": 225,
+   "mesures": 217,
+   "suppressions": 1,
+   "ponctualite_pct": 44.7,
+   "retard_moyen_min": 4.6,
+   "suppressions_pct": 0.4,
+   "retard_p90_min": 9.9
+  },
+  {
+   "arret": "Druey-Collège",
+   "numero": "8592034",
+   "lignes": [
+    "1",
+    "20",
+    "3"
+   ],
+   "passages": 282,
+   "mesures": 259,
+   "suppressions": 15,
+   "ponctualite_pct": 56.0,
+   "retard_moyen_min": 4.8,
+   "suppressions_pct": 5.3,
+   "retard_p90_min": 11.4
+  },
+  {
+   "arret": "Délices",
+   "numero": "8592028",
+   "lignes": [
+    "25"
+   ],
+   "passages": 271,
+   "mesures": 271,
+   "suppressions": 0,
+   "ponctualite_pct": 76.8,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Ecole Métiers",
+   "numero": "8592036",
+   "lignes": [
+    "17"
+   ],
+   "passages": 243,
+   "mesures": 243,
+   "suppressions": 0,
+   "ponctualite_pct": 82.7,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.8
+  },
+  {
+   "arret": "Eglantine",
+   "numero": "8592038",
+   "lignes": [
+    "9",
+    "4"
+   ],
+   "passages": 438,
+   "mesures": 435,
+   "suppressions": 1,
+   "ponctualite_pct": 59.5,
+   "retard_moyen_min": 4.4,
+   "suppressions_pct": 0.2,
+   "retard_p90_min": 11.4
+  },
+  {
+   "arret": "Entre-Bois",
+   "numero": "8595004",
+   "lignes": [
+    "3"
+   ],
+   "passages": 216,
+   "mesures": 195,
+   "suppressions": 3,
+   "ponctualite_pct": 80.0,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 4.9
+  },
+  {
+   "arret": "Epinettes",
+   "numero": "8592040",
+   "lignes": [
+    "1"
+   ],
+   "passages": 269,
+   "mesures": 251,
+   "suppressions": 16,
+   "ponctualite_pct": 57.4,
+   "retard_moyen_min": 4.1,
+   "suppressions_pct": 5.9,
+   "retard_p90_min": 10.2
+  },
+  {
+   "arret": "Eugène-Rambert",
+   "numero": "8510574",
+   "lignes": [
+    "4"
+   ],
+   "passages": 84,
+   "mesures": 84,
+   "suppressions": 0,
+   "ponctualite_pct": 60.7,
+   "retard_moyen_min": 4.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 12.8
+  },
+  {
+   "arret": "Fauconnières",
+   "numero": "8592042",
+   "lignes": [
+    "7"
+   ],
+   "passages": 269,
+   "mesures": 261,
+   "suppressions": 8,
+   "ponctualite_pct": 64.0,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 3.0,
+   "retard_p90_min": 10.5
+  },
+  {
+   "arret": "Faverges",
+   "numero": "8592043",
+   "lignes": [
+    "4"
+   ],
+   "passages": 206,
+   "mesures": 201,
+   "suppressions": 1,
+   "ponctualite_pct": 73.1,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 0.5,
+   "retard_p90_min": 14.3
+  },
+  {
+   "arret": "Figuiers",
+   "numero": "8592044",
+   "lignes": [
+    "25",
+    "6"
+   ],
+   "passages": 469,
+   "mesures": 460,
+   "suppressions": 3,
+   "ponctualite_pct": 66.5,
+   "retard_moyen_min": 3.1,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 6.6
+  },
+  {
+   "arret": "Floreyres",
+   "numero": "8592045",
+   "lignes": [
+    "13"
+   ],
+   "passages": 146,
+   "mesures": 141,
+   "suppressions": 5,
+   "ponctualite_pct": 92.2,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 2.9
+  },
+  {
+   "arret": "Fontenay",
+   "numero": "8592046",
+   "lignes": [
+    "6"
+   ],
+   "passages": 202,
+   "mesures": 193,
+   "suppressions": 3,
+   "ponctualite_pct": 71.0,
+   "retard_moyen_min": 3.3,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 9.7
+  },
+  {
+   "arret": "Georgette",
+   "numero": "8592051",
+   "lignes": [
+    "1",
+    "8",
+    "9",
+    "4",
+    "2",
+    "21",
+    "13",
+    "25"
+   ],
+   "passages": 1211,
+   "mesures": 1178,
+   "suppressions": 23,
+   "ponctualite_pct": 59.6,
+   "retard_moyen_min": 4.1,
+   "suppressions_pct": 1.9,
+   "retard_p90_min": 10.4
+  },
+  {
+   "arret": "Grand Vennes",
+   "numero": "8592054",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 89.9,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 3.3
+  },
+  {
+   "arret": "Grande-Borde",
+   "numero": "8592053",
+   "lignes": [
+    "8",
+    "18",
+    "16",
+    "9",
+    "20",
+    "3",
+    "4",
+    "1"
+   ],
+   "passages": 619,
+   "mesures": 604,
+   "suppressions": 8,
+   "ponctualite_pct": 71.9,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.2
+  },
+  {
+   "arret": "Grangette",
+   "numero": "8592055",
+   "lignes": [
+    "8"
+   ],
+   "passages": 248,
+   "mesures": 245,
+   "suppressions": 2,
+   "ponctualite_pct": 66.5,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 6.7
+  },
+  {
+   "arret": "Grattapaille",
+   "numero": "8592056",
+   "lignes": [
+    "21"
+   ],
+   "passages": 241,
+   "mesures": 233,
+   "suppressions": 2,
+   "ponctualite_pct": 44.6,
+   "retard_moyen_min": 5.4,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 10.7
+  },
+  {
+   "arret": "Gymnase Beaulieu",
+   "numero": "8592035",
+   "lignes": [
+    "4"
+   ],
+   "passages": 107,
+   "mesures": 104,
+   "suppressions": 1,
+   "ponctualite_pct": 80.8,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 0.9,
+   "retard_p90_min": 14.8
+  },
+  {
+   "arret": "Halle Sébeillon",
+   "numero": "8592103",
+   "lignes": [
+    "7",
+    "17",
+    "18",
+    "19",
+    "8",
+    "21",
+    "2",
+    "6"
+   ],
+   "passages": 977,
+   "mesures": 957,
+   "suppressions": 16,
+   "ponctualite_pct": 69.4,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 1.6,
+   "retard_p90_min": 7.0
+  },
+  {
+   "arret": "Haute Combe",
+   "numero": "8592058",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 195,
+   "suppressions": 0,
+   "ponctualite_pct": 62.1,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.3
+  },
+  {
+   "arret": "Hermitage",
+   "numero": "8592059",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 80.4,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 5.7
+  },
+  {
+   "arret": "Hôp. ophtalmique",
+   "numero": "8511845",
+   "lignes": [
+    "4"
+   ],
+   "passages": 85,
+   "mesures": 84,
+   "suppressions": 1,
+   "ponctualite_pct": 47.6,
+   "retard_moyen_min": 4.8,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 12.0
+  },
+  {
+   "arret": "Jardin botanique",
+   "numero": "8591985",
+   "lignes": [
+    "1",
+    "25"
+   ],
+   "passages": 282,
+   "mesures": 272,
+   "suppressions": 9,
+   "ponctualite_pct": 65.8,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 3.2,
+   "retard_p90_min": 6.0
+  },
+  {
+   "arret": "Jordils",
+   "numero": "8592061",
+   "lignes": [
+    "2"
+   ],
+   "passages": 202,
+   "mesures": 200,
+   "suppressions": 0,
+   "ponctualite_pct": 75.5,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.8
+  },
+  {
+   "arret": "Jurigoz",
+   "numero": "8592062",
+   "lignes": [
+    "8",
+    "21",
+    "25"
+   ],
+   "passages": 465,
+   "mesures": 457,
+   "suppressions": 3,
+   "ponctualite_pct": 54.5,
+   "retard_moyen_min": 3.9,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 8.6
+  },
+  {
+   "arret": "Lac Sauvabelin",
+   "numero": "8592063",
+   "lignes": [
+    "16"
+   ],
+   "passages": 2,
+   "mesures": 0,
+   "suppressions": 2,
+   "ponctualite_pct": null,
+   "retard_moyen_min": null,
+   "suppressions_pct": 100.0
+  },
+  {
+   "arret": "Languedoc",
+   "numero": "8592064",
+   "lignes": [
+    "6"
+   ],
+   "passages": 202,
+   "mesures": 193,
+   "suppressions": 3,
+   "ponctualite_pct": 65.8,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 10.8
+  },
+  {
+   "arret": "Lausanne",
+   "numero": "8501120",
+   "lignes": [
+    "RE33",
+    "R1",
+    "R9",
+    "R2",
+    "S41",
+    "R3",
+    "R4",
+    "R8"
+   ],
+   "passages": 648,
+   "mesures": 639,
+   "suppressions": 4,
+   "ponctualite_pct": 86.1,
+   "retard_moyen_min": 1.6,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 3.7
+  },
+  {
+   "arret": "Lausanne, Alpes",
+   "numero": "8591979",
+   "lignes": [
+    "8",
+    "21",
+    "25"
+   ],
+   "passages": 465,
+   "mesures": 457,
+   "suppressions": 3,
+   "ponctualite_pct": 57.8,
+   "retard_moyen_min": 3.7,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 8.4
+  },
+  {
+   "arret": "Lausanne, Barre",
+   "numero": "8591982",
+   "lignes": [
+    "16"
+   ],
+   "passages": 75,
+   "mesures": 73,
+   "suppressions": 1,
+   "ponctualite_pct": 52.1,
+   "retard_moyen_min": 3.7,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 9.1
+  },
+  {
+   "arret": "Lausanne, Boisy",
+   "numero": "8591998",
+   "lignes": [
+    "21",
+    "2"
+   ],
+   "passages": 343,
+   "mesures": 333,
+   "suppressions": 2,
+   "ponctualite_pct": 48.6,
+   "retard_moyen_min": 4.9,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 10.2
+  },
+  {
+   "arret": "Lausanne, Boston",
+   "numero": "8592001",
+   "lignes": [
+    "7",
+    "9",
+    "18",
+    "19",
+    "8",
+    "21",
+    "2",
+    "6"
+   ],
+   "passages": 974,
+   "mesures": 954,
+   "suppressions": 16,
+   "ponctualite_pct": 65.6,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 1.6,
+   "retard_p90_min": 7.9
+  },
+  {
+   "arret": "Lausanne, Bourdonnette",
+   "numero": "8501210",
+   "lignes": [
+    "701"
+   ],
+   "passages": 212,
+   "mesures": 212,
+   "suppressions": 0,
+   "ponctualite_pct": 78.8,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.5
+  },
+  {
+   "arret": "Lausanne, Chalet-Fontaine",
+   "numero": "8592006",
+   "lignes": [
+    "362",
+    "435",
+    "360"
+   ],
+   "passages": 145,
+   "mesures": 145,
+   "suppressions": 0,
+   "ponctualite_pct": 61.4,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Lausanne, Chalet-à-Gobet",
+   "numero": "8587929",
+   "lignes": [
+    "362",
+    "435",
+    "360"
+   ],
+   "passages": 145,
+   "mesures": 145,
+   "suppressions": 0,
+   "ponctualite_pct": 60.0,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.0
+  },
+  {
+   "arret": "Lausanne, Cigale",
+   "numero": "8592018",
+   "lignes": [
+    "41"
+   ],
+   "passages": 228,
+   "mesures": 161,
+   "suppressions": 0,
+   "ponctualite_pct": 99.4,
+   "retard_moyen_min": 0.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.7
+  },
+  {
+   "arret": "Lausanne, Cour",
+   "numero": "8592024",
+   "lignes": [
+    "1"
+   ],
+   "passages": 134,
+   "mesures": 125,
+   "suppressions": 9,
+   "ponctualite_pct": 68.8,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 6.7,
+   "retard_p90_min": 7.0
+  },
+  {
+   "arret": "Lausanne, Cèdres",
+   "numero": "8592005",
+   "lignes": [
+    "1",
+    "25"
+   ],
+   "passages": 557,
+   "mesures": 538,
+   "suppressions": 16,
+   "ponctualite_pct": 59.9,
+   "retard_moyen_min": 3.4,
+   "suppressions_pct": 2.9,
+   "retard_p90_min": 8.4
+  },
+  {
+   "arret": "Lausanne, Cécil",
+   "numero": "8592004",
+   "lignes": [
+    "6",
+    "21",
+    "3",
+    "20",
+    "4",
+    "9",
+    "1"
+   ],
+   "passages": 749,
+   "mesures": 719,
+   "suppressions": 9,
+   "ponctualite_pct": 50.1,
+   "retard_moyen_min": 5.0,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 11.2
+  },
+  {
+   "arret": "Lausanne, Devin",
+   "numero": "8592031",
+   "lignes": [
+    "42"
+   ],
+   "passages": 146,
+   "mesures": 142,
+   "suppressions": 2,
+   "ponctualite_pct": 90.1,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 3.1
+  },
+  {
+   "arret": "Lausanne, Dranse",
+   "numero": "8592032",
+   "lignes": [
+    "4"
+   ],
+   "passages": 192,
+   "mesures": 188,
+   "suppressions": 2,
+   "ponctualite_pct": 75.5,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 1.0,
+   "retard_p90_min": 12.8
+  },
+  {
+   "arret": "Lausanne, Druey",
+   "numero": "8592033",
+   "lignes": [
+    "1",
+    "20"
+   ],
+   "passages": 136,
+   "mesures": 127,
+   "suppressions": 7,
+   "ponctualite_pct": 44.9,
+   "retard_moyen_min": 4.8,
+   "suppressions_pct": 5.1,
+   "retard_p90_min": 11.4
+  },
+  {
+   "arret": "Lausanne, Désert",
+   "numero": "8592030",
+   "lignes": [
+    "2"
+   ],
+   "passages": 204,
+   "mesures": 200,
+   "suppressions": 0,
+   "ponctualite_pct": 78.5,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.5
+  },
+  {
+   "arret": "Lausanne, EPSIC",
+   "numero": "8592041",
+   "lignes": [
+    "17"
+   ],
+   "passages": 243,
+   "mesures": 243,
+   "suppressions": 0,
+   "ponctualite_pct": 84.0,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.2
+  },
+  {
+   "arret": "Lausanne, Elysée",
+   "numero": "8592039",
+   "lignes": [
+    "25"
+   ],
+   "passages": 271,
+   "mesures": 271,
+   "suppressions": 0,
+   "ponctualite_pct": 73.4,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.4
+  },
+  {
+   "arret": "Lausanne, En Marin",
+   "numero": "8504171",
+   "lignes": [
+    "45",
+    "362",
+    "54",
+    "435",
+    "360"
+   ],
+   "passages": 362,
+   "mesures": 350,
+   "suppressions": 0,
+   "ponctualite_pct": 82.6,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.7
+  },
+  {
+   "arret": "Lausanne, Flon",
+   "numero": "8591818",
+   "lignes": [
+    "m1"
+   ],
+   "passages": 319,
+   "mesures": 318,
+   "suppressions": 0,
+   "ponctualite_pct": 94.7,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.4
+  },
+  {
+   "arret": "Lausanne, Forêt",
+   "numero": "8592047",
+   "lignes": [
+    "8",
+    "18",
+    "3"
+   ],
+   "passages": 684,
+   "mesures": 656,
+   "suppressions": 9,
+   "ponctualite_pct": 70.1,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.3
+  },
+  {
+   "arret": "Lausanne, Foyer",
+   "numero": "8579245",
+   "lignes": [
+    "6",
+    "42",
+    "365",
+    "360",
+    "41"
+   ],
+   "passages": 467,
+   "mesures": 449,
+   "suppressions": 5,
+   "ponctualite_pct": 81.7,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 1.1,
+   "retard_p90_min": 5.3
+  },
+  {
+   "arret": "Lausanne, Grey",
+   "numero": "8592057",
+   "lignes": [
+    "2"
+   ],
+   "passages": 204,
+   "mesures": 202,
+   "suppressions": 0,
+   "ponctualite_pct": 69.8,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.9
+  },
+  {
+   "arret": "Lausanne, Malley",
+   "numero": "8501209",
+   "lignes": [
+    "m1",
+    "32",
+    "33"
+   ],
+   "passages": 653,
+   "mesures": 644,
+   "suppressions": 5,
+   "ponctualite_pct": 89.3,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 3.1
+  },
+  {
+   "arret": "Lausanne, Motte",
+   "numero": "8592082",
+   "lignes": [
+    "8",
+    "18",
+    "3"
+   ],
+   "passages": 684,
+   "mesures": 656,
+   "suppressions": 9,
+   "ponctualite_pct": 73.8,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 5.5
+  },
+  {
+   "arret": "Lausanne, Mémise",
+   "numero": "8592071",
+   "lignes": [
+    "8",
+    "18",
+    "16",
+    "9",
+    "20",
+    "3",
+    "4",
+    "1"
+   ],
+   "passages": 619,
+   "mesures": 604,
+   "suppressions": 8,
+   "ponctualite_pct": 70.2,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.3
+  },
+  {
+   "arret": "Lausanne, Ours",
+   "numero": "8579237",
+   "lignes": [
+    "7",
+    "6"
+   ],
+   "passages": 476,
+   "mesures": 458,
+   "suppressions": 11,
+   "ponctualite_pct": 64.0,
+   "retard_moyen_min": 3.7,
+   "suppressions_pct": 2.3,
+   "retard_p90_min": 9.6
+  },
+  {
+   "arret": "Lausanne, Prélaz",
+   "numero": "8592102",
+   "lignes": [
+    "7",
+    "18",
+    "19",
+    "8",
+    "21",
+    "2",
+    "6",
+    "25"
+   ],
+   "passages": 734,
+   "mesures": 715,
+   "suppressions": 16,
+   "ponctualite_pct": 62.2,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 2.2,
+   "retard_p90_min": 7.5
+  },
+  {
+   "arret": "Lausanne, Rovéréaz",
+   "numero": "8579246",
+   "lignes": [
+    "365",
+    "360"
+   ],
+   "passages": 103,
+   "mesures": 102,
+   "suppressions": 0,
+   "ponctualite_pct": 85.3,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.5
+  },
+  {
+   "arret": "Lausanne, Sallaz",
+   "numero": "8579238",
+   "lignes": [
+    "41",
+    "6",
+    "42",
+    "365",
+    "360"
+   ],
+   "passages": 684,
+   "mesures": 600,
+   "suppressions": 5,
+   "ponctualite_pct": 84.2,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 0.7,
+   "retard_p90_min": 4.0
+  },
+  {
+   "arret": "Lausanne, Signal",
+   "numero": "8592115",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 73.0,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.6
+  },
+  {
+   "arret": "Lausanne, Ste-Catherine",
+   "numero": "8592117",
+   "lignes": [
+    "362",
+    "360"
+   ],
+   "passages": 103,
+   "mesures": 103,
+   "suppressions": 0,
+   "ponctualite_pct": 70.9,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.9
+  },
+  {
+   "arret": "Lausanne, Tivoli",
+   "numero": "8592122",
+   "lignes": [
+    "16",
+    "17"
+   ],
+   "passages": 272,
+   "mesures": 269,
+   "suppressions": 2,
+   "ponctualite_pct": 72.5,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.7,
+   "retard_p90_min": 5.5
+  },
+  {
+   "arret": "Lausanne, Tunnel",
+   "numero": "8504176",
+   "lignes": [
+    "7",
+    "8",
+    "18",
+    "16",
+    "60",
+    "1",
+    "9",
+    "6"
+   ],
+   "passages": 1055,
+   "mesures": 1022,
+   "suppressions": 24,
+   "ponctualite_pct": 63.6,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 2.3,
+   "retard_p90_min": 8.9
+  },
+  {
+   "arret": "Lausanne, Vert-Bois/EHL",
+   "numero": "8592130",
+   "lignes": [
+    "362",
+    "435",
+    "360",
+    "361"
+   ],
+   "passages": 169,
+   "mesures": 169,
+   "suppressions": 0,
+   "ponctualite_pct": 62.1,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.1
+  },
+  {
+   "arret": "Lausanne, Vigie",
+   "numero": "8592133",
+   "lignes": [
+    "m1",
+    "17"
+   ],
+   "passages": 562,
+   "mesures": 559,
+   "suppressions": 0,
+   "ponctualite_pct": 92.1,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.6
+  },
+  {
+   "arret": "Lausanne, Vinet",
+   "numero": "8592135",
+   "lignes": [
+    "2",
+    "21"
+   ],
+   "passages": 211,
+   "mesures": 207,
+   "suppressions": 1,
+   "ponctualite_pct": 62.8,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 0.5,
+   "retard_p90_min": 8.0
+  },
+  {
+   "arret": "Lausanne, gare",
+   "numero": "8592050",
+   "lignes": [
+    "21",
+    "1",
+    "3",
+    "20",
+    "4",
+    "9"
+   ],
+   "passages": 1029,
+   "mesures": 988,
+   "suppressions": 25,
+   "ponctualite_pct": 56.8,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 2.4,
+   "retard_p90_min": 10.8
+  },
+  {
+   "arret": "Lausanne-Chauderon",
+   "numero": "8501160",
+   "lignes": [
+    "RR20",
+    "R20"
+   ],
+   "passages": 138,
+   "mesures": 135,
+   "suppressions": 0,
+   "ponctualite_pct": 98.5,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.8
+  },
+  {
+   "arret": "Lausanne-Flon",
+   "numero": "8501181",
+   "lignes": [
+    "RR20",
+    "R20"
+   ],
+   "passages": 138,
+   "mesures": 109,
+   "suppressions": 0,
+   "ponctualite_pct": 100.0,
+   "retard_moyen_min": 0.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.0
+  },
+  {
+   "arret": "Les Chavannes",
+   "numero": "8592065",
+   "lignes": [
+    "42"
+   ],
+   "passages": 146,
+   "mesures": 141,
+   "suppressions": 2,
+   "ponctualite_pct": 83.7,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 3.5
+  },
+  {
+   "arret": "Libellules",
+   "numero": "8592066",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 83.8,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 3.8
+  },
+  {
+   "arret": "Lisière",
+   "numero": "8592067",
+   "lignes": [
+    "16"
+   ],
+   "passages": 151,
+   "mesures": 148,
+   "suppressions": 2,
+   "ponctualite_pct": 72.3,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.8
+  },
+  {
+   "arret": "Maladière",
+   "numero": "8592068",
+   "lignes": [
+    "1",
+    "6"
+   ],
+   "passages": 484,
+   "mesures": 456,
+   "suppressions": 19,
+   "ponctualite_pct": 68.9,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 3.9,
+   "retard_p90_min": 9.1
+  },
+  {
+   "arret": "Maladière-Figuiers",
+   "numero": "8593837",
+   "lignes": [
+    "25"
+   ],
+   "passages": 271,
+   "mesures": 271,
+   "suppressions": 0,
+   "ponctualite_pct": 73.4,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.0
+  },
+  {
+   "arret": "Maladière-Lac",
+   "numero": "8593838",
+   "lignes": [
+    "2"
+   ],
+   "passages": 201,
+   "mesures": 199,
+   "suppressions": 0,
+   "ponctualite_pct": 77.9,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.5
+  },
+  {
+   "arret": "Mauvernay",
+   "numero": "8592070",
+   "lignes": [
+    "45",
+    "64"
+   ],
+   "passages": 165,
+   "mesures": 154,
+   "suppressions": 0,
+   "ponctualite_pct": 91.6,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.7
+  },
+  {
+   "arret": "Mirabeau",
+   "numero": "8592072",
+   "lignes": [
+    "1",
+    "21",
+    "2",
+    "9",
+    "4"
+   ],
+   "passages": 361,
+   "mesures": 348,
+   "suppressions": 10,
+   "ponctualite_pct": 60.3,
+   "retard_moyen_min": 4.2,
+   "suppressions_pct": 2.8,
+   "retard_p90_min": 11.3
+  },
+  {
+   "arret": "Molliettes",
+   "numero": "8592073",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 195,
+   "suppressions": 0,
+   "ponctualite_pct": 50.8,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 8.0
+  },
+  {
+   "arret": "Mon Repos",
+   "numero": "8592074",
+   "lignes": [
+    "13"
+   ],
+   "passages": 142,
+   "mesures": 137,
+   "suppressions": 5,
+   "ponctualite_pct": 93.4,
+   "retard_moyen_min": 1.1,
+   "suppressions_pct": 3.5,
+   "retard_p90_min": 2.7
+  },
+  {
+   "arret": "Mont d'Or",
+   "numero": "8592075",
+   "lignes": [
+    "6"
+   ],
+   "passages": 198,
+   "mesures": 189,
+   "suppressions": 3,
+   "ponctualite_pct": 68.8,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 9.3
+  },
+  {
+   "arret": "Mont-Blanc",
+   "numero": "8592076",
+   "lignes": [
+    "3",
+    "20"
+   ],
+   "passages": 313,
+   "mesures": 297,
+   "suppressions": 3,
+   "ponctualite_pct": 71.7,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 1.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "arret": "Mont-Fleuri",
+   "numero": "8592079",
+   "lignes": [
+    "2"
+   ],
+   "passages": 202,
+   "mesures": 200,
+   "suppressions": 0,
+   "ponctualite_pct": 69.0,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.6
+  },
+  {
+   "arret": "Montbenon",
+   "numero": "8579253",
+   "lignes": [
+    "13"
+   ],
+   "passages": 136,
+   "mesures": 130,
+   "suppressions": 5,
+   "ponctualite_pct": 90.0,
+   "retard_moyen_min": 0.9,
+   "suppressions_pct": 3.7,
+   "retard_p90_min": 3.2
+  },
+  {
+   "arret": "Montblesson, Centenaire",
+   "numero": "8579247",
+   "lignes": [
+    "365",
+    "360"
+   ],
+   "passages": 103,
+   "mesures": 102,
+   "suppressions": 0,
+   "ponctualite_pct": 85.3,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.5
+  },
+  {
+   "arret": "Montchoisi",
+   "numero": "8592077",
+   "lignes": [
+    "25",
+    "8",
+    "21"
+   ],
+   "passages": 767,
+   "mesures": 757,
+   "suppressions": 3,
+   "ponctualite_pct": 69.6,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.4,
+   "retard_p90_min": 7.2
+  },
+  {
+   "arret": "Montelly",
+   "numero": "8501207",
+   "lignes": [
+    "m1",
+    "16"
+   ],
+   "passages": 469,
+   "mesures": 465,
+   "suppressions": 2,
+   "ponctualite_pct": 88.4,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.4,
+   "retard_p90_min": 3.5
+  },
+  {
+   "arret": "Montoie",
+   "numero": "8592080",
+   "lignes": [
+    "1",
+    "6"
+   ],
+   "passages": 484,
+   "mesures": 456,
+   "suppressions": 19,
+   "ponctualite_pct": 65.4,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 3.9,
+   "retard_p90_min": 9.5
+  },
+  {
+   "arret": "Montolieu",
+   "numero": "8592081",
+   "lignes": [
+    "41"
+   ],
+   "passages": 228,
+   "mesures": 160,
+   "suppressions": 0,
+   "ponctualite_pct": 99.4,
+   "retard_moyen_min": 0.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 0.6
+  },
+  {
+   "arret": "Montétan",
+   "numero": "8592078",
+   "lignes": [
+    "9"
+   ],
+   "passages": 265,
+   "mesures": 264,
+   "suppressions": 0,
+   "ponctualite_pct": 66.7,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 10.2
+  },
+  {
+   "arret": "Mousquines",
+   "numero": "8592083",
+   "lignes": [
+    "13"
+   ],
+   "passages": 146,
+   "mesures": 141,
+   "suppressions": 5,
+   "ponctualite_pct": 92.9,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 2.7
+  },
+  {
+   "arret": "Musée Olympique",
+   "numero": "8592084",
+   "lignes": [
+    "25",
+    "21"
+   ],
+   "passages": 496,
+   "mesures": 488,
+   "suppressions": 1,
+   "ponctualite_pct": 60.7,
+   "retard_moyen_min": 3.4,
+   "suppressions_pct": 0.2,
+   "retard_p90_min": 8.0
+  },
+  {
+   "arret": "Oiseaux",
+   "numero": "8592085",
+   "lignes": [
+    "1",
+    "3",
+    "20"
+   ],
+   "passages": 168,
+   "mesures": 154,
+   "suppressions": 8,
+   "ponctualite_pct": 50.6,
+   "retard_moyen_min": 5.3,
+   "suppressions_pct": 4.8,
+   "retard_p90_min": 15.2
+  },
+  {
+   "arret": "Ouchy-Olympique",
+   "numero": "8592086",
+   "lignes": [
+    "2",
+    "24"
+   ],
+   "passages": 333,
+   "mesures": 328,
+   "suppressions": 2,
+   "ponctualite_pct": 84.1,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 4.3
+  },
+  {
+   "arret": "Parc Bourget",
+   "numero": "8595939",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 129,
+   "suppressions": 2,
+   "ponctualite_pct": 97.7,
+   "retard_moyen_min": 1.1,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 2.2
+  },
+  {
+   "arret": "Parc Musée Olymp.",
+   "numero": "8595933",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 128,
+   "suppressions": 2,
+   "ponctualite_pct": 99.2,
+   "retard_moyen_min": 0.7,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 1.8
+  },
+  {
+   "arret": "Parc Rivier",
+   "numero": "8592087",
+   "lignes": [
+    "2"
+   ],
+   "passages": 204,
+   "mesures": 201,
+   "suppressions": 0,
+   "ponctualite_pct": 66.2,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.0
+  },
+  {
+   "arret": "Parc Vélodrome",
+   "numero": "8592088",
+   "lignes": [
+    "1",
+    "20"
+   ],
+   "passages": 438,
+   "mesures": 420,
+   "suppressions": 15,
+   "ponctualite_pct": 61.7,
+   "retard_moyen_min": 4.9,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 10.8
+  },
+  {
+   "arret": "Pavement",
+   "numero": "8592089",
+   "lignes": [
+    "18"
+   ],
+   "passages": 220,
+   "mesures": 216,
+   "suppressions": 4,
+   "ponctualite_pct": 72.2,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 1.8,
+   "retard_p90_min": 6.3
+  },
+  {
+   "arret": "Perronnaz",
+   "numero": "8587550",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 195,
+   "suppressions": 0,
+   "ponctualite_pct": 63.1,
+   "retard_moyen_min": 3.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.2
+  },
+  {
+   "arret": "Petit Château",
+   "numero": "8592091",
+   "lignes": [
+    "16"
+   ],
+   "passages": 75,
+   "mesures": 73,
+   "suppressions": 1,
+   "ponctualite_pct": 61.6,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 7.7
+  },
+  {
+   "arret": "Pierrefleur",
+   "numero": "8592094",
+   "lignes": [
+    "2"
+   ],
+   "passages": 204,
+   "mesures": 202,
+   "suppressions": 0,
+   "ponctualite_pct": 68.8,
+   "retard_moyen_min": 2.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 6.9
+  },
+  {
+   "arret": "Piécettes",
+   "numero": "8592092",
+   "lignes": [
+    "18"
+   ],
+   "passages": 220,
+   "mesures": 216,
+   "suppressions": 4,
+   "ponctualite_pct": 71.3,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 1.8,
+   "retard_p90_min": 6.4
+  },
+  {
+   "arret": "Pont Chauderon",
+   "numero": "8592096",
+   "lignes": [
+    "21",
+    "6",
+    "3",
+    "20",
+    "9",
+    "4",
+    "1"
+   ],
+   "passages": 385,
+   "mesures": 369,
+   "suppressions": 4,
+   "ponctualite_pct": 54.7,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 1.0,
+   "retard_p90_min": 10.0
+  },
+  {
+   "arret": "Pont Marc Dufour",
+   "numero": "8592097",
+   "lignes": [
+    "6"
+   ],
+   "passages": 203,
+   "mesures": 193,
+   "suppressions": 3,
+   "ponctualite_pct": 60.1,
+   "retard_moyen_min": 4.4,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 12.0
+  },
+  {
+   "arret": "Pont-de-Chailly",
+   "numero": "8579255",
+   "lignes": [
+    "7",
+    "42"
+   ],
+   "passages": 413,
+   "mesures": 400,
+   "suppressions": 10,
+   "ponctualite_pct": 68.8,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 2.4,
+   "retard_p90_min": 8.3
+  },
+  {
+   "arret": "Port-Franc",
+   "numero": "8592098",
+   "lignes": [
+    "17"
+   ],
+   "passages": 121,
+   "mesures": 118,
+   "suppressions": 0,
+   "ponctualite_pct": 82.2,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.6
+  },
+  {
+   "arret": "Praz-Berthoud",
+   "numero": "8592099",
+   "lignes": [
+    "41"
+   ],
+   "passages": 228,
+   "mesures": 161,
+   "suppressions": 0,
+   "ponctualite_pct": 98.1,
+   "retard_moyen_min": 0.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 1.6
+  },
+  {
+   "arret": "Praz-Collet",
+   "numero": "8592100",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 194,
+   "suppressions": 0,
+   "ponctualite_pct": 55.7,
+   "retard_moyen_min": 3.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.7
+  },
+  {
+   "arret": "Praz-Séchaud",
+   "numero": "8592101",
+   "lignes": [
+    "6",
+    "41"
+   ],
+   "passages": 218,
+   "mesures": 203,
+   "suppressions": 3,
+   "ponctualite_pct": 74.4,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 7.3
+  },
+  {
+   "arret": "Presbytère",
+   "numero": "8592104",
+   "lignes": [
+    "21",
+    "2"
+   ],
+   "passages": 444,
+   "mesures": 435,
+   "suppressions": 2,
+   "ponctualite_pct": 56.1,
+   "retard_moyen_min": 4.3,
+   "suppressions_pct": 0.5,
+   "retard_p90_min": 9.4
+  },
+  {
+   "arret": "Provence",
+   "numero": "8501208",
+   "lignes": [
+    "m1"
+   ],
+   "passages": 319,
+   "mesures": 318,
+   "suppressions": 0,
+   "ponctualite_pct": 95.9,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.3
+  },
+  {
+   "arret": "Provence nord",
+   "numero": "8592105",
+   "lignes": [
+    "16"
+   ],
+   "passages": 150,
+   "mesures": 147,
+   "suppressions": 2,
+   "ponctualite_pct": 81.0,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 5.6
+  },
+  {
+   "arret": "Provence sud",
+   "numero": "8592106",
+   "lignes": [
+    "16"
+   ],
+   "passages": 150,
+   "mesures": 147,
+   "suppressions": 2,
+   "ponctualite_pct": 75.5,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.6
+  },
+  {
+   "arret": "Pêcheurs",
+   "numero": "8592090",
+   "lignes": [
+    "2",
+    "24"
+   ],
+   "passages": 333,
+   "mesures": 329,
+   "suppressions": 2,
+   "ponctualite_pct": 80.5,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Rapille",
+   "numero": "8592107",
+   "lignes": [
+    "4"
+   ],
+   "passages": 214,
+   "mesures": 209,
+   "suppressions": 2,
+   "ponctualite_pct": 66.5,
+   "retard_moyen_min": 4.6,
+   "suppressions_pct": 0.9,
+   "retard_p90_min": 16.4
+  },
+  {
+   "arret": "Recordon",
+   "numero": "8592109",
+   "lignes": [
+    "7",
+    "18",
+    "19",
+    "8",
+    "21",
+    "2",
+    "6",
+    "25"
+   ],
+   "passages": 734,
+   "mesures": 715,
+   "suppressions": 16,
+   "ponctualite_pct": 64.2,
+   "retard_moyen_min": 3.1,
+   "suppressions_pct": 2.2,
+   "retard_p90_min": 7.5
+  },
+  {
+   "arret": "Riant-Cour",
+   "numero": "8592110",
+   "lignes": [
+    "1",
+    "25"
+   ],
+   "passages": 557,
+   "mesures": 538,
+   "suppressions": 16,
+   "ponctualite_pct": 61.0,
+   "retard_moyen_min": 3.4,
+   "suppressions_pct": 2.9,
+   "retard_p90_min": 8.4
+  },
+  {
+   "arret": "Riponne-M.Béjart",
+   "numero": "8590442",
+   "lignes": [
+    "1",
+    "7",
+    "8",
+    "18",
+    "2",
+    "16",
+    "60",
+    "21"
+   ],
+   "passages": 1629,
+   "mesures": 1568,
+   "suppressions": 37,
+   "ponctualite_pct": 60.0,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 2.3,
+   "retard_p90_min": 8.9
+  },
+  {
+   "arret": "Rouvraie",
+   "numero": "8592111",
+   "lignes": [
+    "8",
+    "18",
+    "3"
+   ],
+   "passages": 342,
+   "mesures": 328,
+   "suppressions": 4,
+   "ponctualite_pct": 65.9,
+   "retard_moyen_min": 3.0,
+   "suppressions_pct": 1.2,
+   "retard_p90_min": 7.7
+  },
+  {
+   "arret": "Rozavère",
+   "numero": "8592112",
+   "lignes": [
+    "42"
+   ],
+   "passages": 146,
+   "mesures": 141,
+   "suppressions": 2,
+   "ponctualite_pct": 87.9,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 3.3
+  },
+  {
+   "arret": "Sablons",
+   "numero": "8592114",
+   "lignes": [
+    "25",
+    "1"
+   ],
+   "passages": 492,
+   "mesures": 482,
+   "suppressions": 8,
+   "ponctualite_pct": 69.3,
+   "retard_moyen_min": 2.8,
+   "suppressions_pct": 1.6,
+   "retard_p90_min": 7.6
+  },
+  {
+   "arret": "Siège du CIO",
+   "numero": "8595934",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 129,
+   "suppressions": 2,
+   "ponctualite_pct": 98.4,
+   "retard_moyen_min": 0.7,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 1.8
+  },
+  {
+   "arret": "Sports UNIL-EPFL",
+   "numero": "8595937",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 129,
+   "suppressions": 2,
+   "ponctualite_pct": 98.4,
+   "retard_moyen_min": 0.8,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 1.8
+  },
+  {
+   "arret": "St-Etienne",
+   "numero": "8592118",
+   "lignes": [
+    "6",
+    "41"
+   ],
+   "passages": 212,
+   "mesures": 200,
+   "suppressions": 3,
+   "ponctualite_pct": 71.0,
+   "retard_moyen_min": 3.3,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.7
+  },
+  {
+   "arret": "St-François",
+   "numero": "8579254",
+   "lignes": [
+    "1",
+    "9",
+    "8",
+    "6",
+    "4",
+    "2",
+    "13",
+    "25"
+   ],
+   "passages": 1526,
+   "mesures": 1486,
+   "suppressions": 22,
+   "ponctualite_pct": 67.4,
+   "retard_moyen_min": 3.1,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 7.3
+  },
+  {
+   "arret": "St-Paul",
+   "numero": "8592119",
+   "lignes": [
+    "9"
+   ],
+   "passages": 265,
+   "mesures": 264,
+   "suppressions": 0,
+   "ponctualite_pct": 63.3,
+   "retard_moyen_min": 3.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 10.2
+  },
+  {
+   "arret": "St-Roch",
+   "numero": "8592120",
+   "lignes": [
+    "21",
+    "3",
+    "20",
+    "4"
+   ],
+   "passages": 615,
+   "mesures": 595,
+   "suppressions": 5,
+   "ponctualite_pct": 68.2,
+   "retard_moyen_min": 3.2,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 7.5
+  },
+  {
+   "arret": "Stade Coubertin",
+   "numero": "8595935",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 129,
+   "suppressions": 2,
+   "ponctualite_pct": 96.9,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 2.4
+  },
+  {
+   "arret": "Stade Olympique",
+   "numero": "8592116",
+   "lignes": [
+    "1",
+    "20"
+   ],
+   "passages": 438,
+   "mesures": 420,
+   "suppressions": 15,
+   "ponctualite_pct": 58.1,
+   "retard_moyen_min": 5.2,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 11.0
+  },
+  {
+   "arret": "T. Haldimand-Lac",
+   "numero": "8595936",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 129,
+   "suppressions": 2,
+   "ponctualite_pct": 99.2,
+   "retard_moyen_min": 0.5,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 1.3
+  },
+  {
+   "arret": "Théâtre de Vidy",
+   "numero": "8592121",
+   "lignes": [
+    "2",
+    "24"
+   ],
+   "passages": 332,
+   "mesures": 328,
+   "suppressions": 2,
+   "ponctualite_pct": 83.5,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 4.2
+  },
+  {
+   "arret": "Trabandan",
+   "numero": "8592123",
+   "lignes": [
+    "4"
+   ],
+   "passages": 103,
+   "mesures": 102,
+   "suppressions": 0,
+   "ponctualite_pct": 55.9,
+   "retard_moyen_min": 5.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 17.1
+  },
+  {
+   "arret": "Valency",
+   "numero": "8592124",
+   "lignes": [
+    "9"
+   ],
+   "passages": 265,
+   "mesures": 264,
+   "suppressions": 0,
+   "ponctualite_pct": 62.5,
+   "retard_moyen_min": 4.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 10.7
+  },
+  {
+   "arret": "Valentin",
+   "numero": "8592125",
+   "lignes": [
+    "1",
+    "2",
+    "21",
+    "20",
+    "3"
+   ],
+   "passages": 493,
+   "mesures": 466,
+   "suppressions": 16,
+   "ponctualite_pct": 57.1,
+   "retard_moyen_min": 4.6,
+   "suppressions_pct": 3.2,
+   "retard_p90_min": 10.6
+  },
+  {
+   "arret": "Vallonnette",
+   "numero": "8592126",
+   "lignes": [
+    "6"
+   ],
+   "passages": 207,
+   "mesures": 197,
+   "suppressions": 3,
+   "ponctualite_pct": 60.9,
+   "retard_moyen_min": 3.9,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.9
+  },
+  {
+   "arret": "Vallée Jeunesse",
+   "numero": "8593844",
+   "lignes": [
+    "16"
+   ],
+   "passages": 150,
+   "mesures": 147,
+   "suppressions": 2,
+   "ponctualite_pct": 76.9,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 6.3
+  },
+  {
+   "arret": "Valmont",
+   "numero": "8592127",
+   "lignes": [
+    "6",
+    "41"
+   ],
+   "passages": 218,
+   "mesures": 206,
+   "suppressions": 3,
+   "ponctualite_pct": 66.0,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.5
+  },
+  {
+   "arret": "Verdeil",
+   "numero": "8592129",
+   "lignes": [
+    "13"
+   ],
+   "passages": 146,
+   "mesures": 141,
+   "suppressions": 5,
+   "ponctualite_pct": 96.5,
+   "retard_moyen_min": 0.7,
+   "suppressions_pct": 3.4,
+   "retard_p90_min": 2.1
+  },
+  {
+   "arret": "Vernand-Camarès",
+   "numero": "8501168",
+   "lignes": [
+    "RR20",
+    "R20"
+   ],
+   "passages": 138,
+   "mesures": 136,
+   "suppressions": 0,
+   "ponctualite_pct": 94.9,
+   "retard_moyen_min": 1.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.6
+  },
+  {
+   "arret": "Vers-chez-Blanc",
+   "numero": "8587548",
+   "lignes": [
+    "64"
+   ],
+   "passages": 196,
+   "mesures": 195,
+   "suppressions": 0,
+   "ponctualite_pct": 60.0,
+   "retard_moyen_min": 3.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 7.7
+  },
+  {
+   "arret": "Vert-Bois/EHL",
+   "numero": "8592130",
+   "lignes": [
+    "64"
+   ],
+   "passages": 12,
+   "mesures": 12,
+   "suppressions": 0,
+   "ponctualite_pct": 16.7,
+   "retard_moyen_min": 5.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 10.2
+  },
+  {
+   "arret": "Victor-Ruffy",
+   "numero": "8592131",
+   "lignes": [
+    "6"
+   ],
+   "passages": 207,
+   "mesures": 197,
+   "suppressions": 3,
+   "ponctualite_pct": 66.0,
+   "retard_moyen_min": 3.3,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.2
+  },
+  {
+   "arret": "Vidy-Port",
+   "numero": "8595938",
+   "lignes": [
+    "24"
+   ],
+   "passages": 131,
+   "mesures": 129,
+   "suppressions": 2,
+   "ponctualite_pct": 98.4,
+   "retard_moyen_min": 0.8,
+   "suppressions_pct": 1.5,
+   "retard_p90_min": 1.8
+  },
+  {
+   "arret": "Vieux-Moulin",
+   "numero": "8592132",
+   "lignes": [
+    "8",
+    "18",
+    "3",
+    "16",
+    "9",
+    "20",
+    "4",
+    "1"
+   ],
+   "passages": 713,
+   "mesures": 690,
+   "suppressions": 10,
+   "ponctualite_pct": 77.7,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 5.2
+  },
+  {
+   "arret": "Villard",
+   "numero": "8592134",
+   "lignes": [
+    "21",
+    "3",
+    "20",
+    "4",
+    "9"
+   ],
+   "passages": 275,
+   "mesures": 267,
+   "suppressions": 3,
+   "ponctualite_pct": 69.7,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 1.1,
+   "retard_p90_min": 8.6
+  },
+  {
+   "arret": "Virgile-Rossel",
+   "numero": "8592136",
+   "lignes": [
+    "6"
+   ],
+   "passages": 207,
+   "mesures": 197,
+   "suppressions": 3,
+   "ponctualite_pct": 64.5,
+   "retard_moyen_min": 3.5,
+   "suppressions_pct": 1.4,
+   "retard_p90_min": 8.3
+  },
+  {
+   "arret": "Vulliemin",
+   "numero": "8592138",
+   "lignes": [
+    "16"
+   ],
+   "passages": 75,
+   "mesures": 73,
+   "suppressions": 1,
+   "ponctualite_pct": 49.3,
+   "retard_moyen_min": 3.6,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 9.0
+  },
+  {
+   "arret": "Vulliette",
+   "numero": "8587549",
+   "lignes": [
+    "45",
+    "54",
+    "64"
+   ],
+   "passages": 241,
+   "mesures": 230,
+   "suppressions": 0,
+   "ponctualite_pct": 83.5,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.8
+  },
+  {
+   "arret": "jardin botanique",
+   "numero": "8591985",
+   "lignes": [
+    "1",
+    "25"
+   ],
+   "passages": 275,
+   "mesures": 266,
+   "suppressions": 7,
+   "ponctualite_pct": 70.3,
+   "retard_moyen_min": 3.3,
+   "suppressions_pct": 2.5,
+   "retard_p90_min": 8.9
+  }
+ ],
+ "nb_lignes": 52,
+ "nb_arrets": 200
+}
