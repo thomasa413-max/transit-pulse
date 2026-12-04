@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-03",
+ "genere_a": "2026-12-04T05:19:41+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 76,4 % des passages à l'heure, en hausse sur la veille",
+  "paragraphes": [
+   "Sur la journée, 76,4 % des passages ont été à l'heure (moins de 3 minutes de retard), pour un retard moyen de 2,1 minutes. 9 passages sur 10 ont moins de 5,1 minutes de retard. C'est 7,1 points de plus que la veille (69,3 %) et 1,7 point de plus que la moyenne des 7 jours précédents (74,7 %).",
+   "Le métro affiche 94,4 % de passages à l'heure, le train 81,6 % et le bus 75,8 %. La 24 (96,6 %) et la 41 (96,4 %) sont les lignes les plus ponctuelles. La S41 de SBB est la moins ponctuelle avec 39,0 % (41 passages prévus), devant la ligne 1 des TL avec 53,3 % sur 7'012 passages prévus. À l'arrêt Lausanne, Druey, 40,6 % des passages étaient à l'heure.",
+   "Le moment le plus difficile se situe en fin de journée : 57,9 % à l'heure à 17 h (retard moyen de 3,5 minutes) et 59,5 % à 18 h (3,8 minutes).",
+   "498 passages prévus ont été supprimés (0,7 %). Le plus gros retard mesuré atteint 46,4 minutes, sur la ligne 1 des TL à l'arrêt jardin botanique, pour un passage prévu à 15 h 36."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 76,4 % der Fahrten pünktlich, Verbesserung gegenüber dem Vortag",
+  "paragraphes": [
+   "Über den Tag verteilt waren 76,4 % der Fahrten pünktlich (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 2,1 Minuten. 9 von 10 Fahrten hatten weniger als 5,1 Minuten Verspätung. Das sind 7,1 Prozentpunkte mehr als am Vortag (69,3 %) und 1,7 Prozentpunkte mehr als der Durchschnitt der 7 vorangegangenen Tage (74,7 %).",
+   "Die Metro erreichte 94,4 % pünktliche Fahrten, der Zug 81,6 % und der Bus 75,8 %. Die Linie 24 (96,6 %) und die Linie 41 (96,4 %) waren am pünktlichsten. Die S41 der SBB ist mit 39,0 % die unpünktlichste Linie (41 planmässige Fahrten), vor der Linie 1 der TL mit 53,3 % bei 7'012 planmässigen Fahrten. An der Haltestelle Lausanne, Druey waren 40,6 % der Fahrten pünktlich.",
+   "Am schwierigsten ist das Ende des Tages: Um 17 Uhr waren 57,9 % pünktlich (durchschnittliche Verspätung 3,5 Minuten), um 18 Uhr 59,5 % (3,8 Minuten).",
+   "498 planmässige Fahrten wurden gestrichen (0,7 %). Die grösste gemessene Verspätung betrug 46,4 Minuten auf der Linie 1 der TL an der Haltestelle Jardin botanique, bei einer planmässigen Abfahrt um 15:36 Uhr."
+  ]
+ },
+ "it": {
+  "titre": "Lausanne: 76,4 % delle corse in orario, in aumento rispetto al giorno precedente",
+  "paragraphes": [
+   "Nell'arco della giornata, il 76,4 % delle corse è stato in orario (meno di 3 minuti di ritardo), con un ritardo medio di 2,1 minuti. 9 corse su 10 hanno un ritardo inferiore a 5,1 minuti. Si tratta di 7,1 punti in più rispetto al giorno precedente (69,3 %) e di 1,7 punti in più rispetto alla media dei 7 giorni precedenti (74,7 %).",
+   "La metropolitana registra il 94,4 % di corse in orario, il treno l'81,6 % e il bus il 75,8 %. La linea 24 (96,6 %) e la linea 41 (96,4 %) sono le linee più puntuali. La S41 di SBB è la meno puntuale, con il 39,0 % (41 corse previste), davanti alla linea 1 dei TL, con il 53,3 % su 7'012 corse previste. Alla fermata Lausanne, Druey, il 40,6 % delle corse era in orario.",
+   "Il momento più critico si colloca alla fine della giornata: alle ore 17 il 57,9 % delle corse è in orario (ritardo medio di 3,5 minuti) e alle ore 18 il 59,5 % (3,8 minuti).",
+   "498 corse previste sono state soppresse (0,7 %). Il ritardo maggiore rilevato raggiunge 46,4 minuti, sulla linea 1 dei TL alla fermata Jardin botanique, per una corsa prevista alle ore 15:36."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 76.4% of departures on time, up on the previous day",
+  "paragraphes": [
+   "Over the day, 76.4% of departures were on time (less than 3 minutes late), with an average delay of 2.1 minutes. 9 departures out of 10 were less than 5.1 minutes late. This is 7.1 points more than the previous day (69.3%) and 1.7 points more than the average of the previous 7 days (74.7%).",
+   "The metro recorded 94.4% of departures on time, the train 81.6% and the bus 75.8%. Line 24 (96.6%) and line 41 (96.4%) were the most punctual lines. The S41 of SBB is the least punctual, with 39.0% (41 scheduled departures), ahead of line 1 of the TL with 53.3% out of 7'012 scheduled departures. At the Lausanne, Druey stop, 40.6% of departures were on time.",
+   "The most difficult time is at the end of the day: 57.9% on time at 17:00 (average delay of 3.5 minutes) and 59.5% at 18:00 (3.8 minutes).",
+   "498 scheduled departures were cancelled (0.7%). The largest measured delay reached 46.4 minutes, on line 1 of the TL at the Lausanne, Jardin Botanique stop, for a departure scheduled at 15:36."
+  ]
+ },
+ "statut": "publie"
+}
