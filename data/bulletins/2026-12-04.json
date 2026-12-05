@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-04",
+ "genere_a": "2026-12-05T13:28:34+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité à 74,3 % à Lausanne, creux à 16 h",
+  "paragraphes": [
+   "Le 4 décembre 2026, 74,3 % des passages étaient à l'heure (moins de 3 minutes de retard), avec un retard moyen de 2,2 minutes. 9 passages sur 10 ont moins de 5,2 minutes de retard. La veille, le taux était de 76,4 % (écart de -2,1 points) ; la moyenne des 7 jours précédents est de 75,6 % (écart de -1,3 point).",
+   "Le métro m1 affiche 97,7 % à l'heure et le train 91,0 %, contre 73,3 % pour le bus. Parmi les lignes les moins ponctuelles : la N1 (16,4 %, avec 55 passages mesurés pour 174 prévus), la 21 (56,9 %) et la 25 (58,5 %).",
+   "L'heure la plus difficile est 16 h : 49,4 % à l'heure et 4,0 minutes de retard moyen. Suivent 17 h (60,1 %) et 14 h (67,6 %).",
+   "Sur 68'535 passages prévus, 309 ont été supprimés (0,5 %). La ligne 25 en compte 92 (2,6 %). Ses plus gros retards atteignent 73,9 minutes à Musée Olympique (passage prévu à 12 h 24), 73,5 minutes à Lausanne, Elysée (12 h 25) et 72,8 minutes à Délices (12 h 27)."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit bei 74,3 % in Lausanne, Tiefpunkt um 16 Uhr",
+  "paragraphes": [
+   "Am 4. Dezember 2026 kamen 74,3 % der Fahrten pünktlich an (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 2,2 Minuten. 9 von 10 Fahrten hatten weniger als 5,2 Minuten Verspätung. Am Vortag lag der Wert bei 76,4 % (Abweichung von -2,1 Punkten); der Durchschnitt der 7 vorangehenden Tage beträgt 75,6 % (Abweichung von -1,3 Punkten).",
+   "Die Metro m1 verzeichnet 97,7 % pünktliche Fahrten, der Zug 91,0 %, gegenüber 73,3 % beim Bus. Zu den unpünktlichsten Linien gehören die N1 (16,4 %, mit 55 gemessenen Fahrten von 174 geplanten), die 21 (56,9 %) und die 25 (58,5 %).",
+   "Die schwierigste Stunde ist 16 Uhr: 49,4 % pünktlich und eine durchschnittliche Verspätung von 4,0 Minuten. Es folgen 17 Uhr (60,1 %) und 14 Uhr (67,6 %).",
+   "Von 68'535 geplanten Fahrten wurden 309 gestrichen (0,5 %). Auf die Linie 25 entfallen 92 davon (2,6 %). Ihre größten Verspätungen betragen 73,9 Minuten bei Musée Olympique (planmäßige Abfahrt 12:24 Uhr), 73,5 Minuten bei Lausanne, Elysée (12:25 Uhr) und 72,8 Minuten bei Délices (12:27 Uhr)."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità al 74,3% a Losanna, calo alle ore 16",
+  "paragraphes": [
+   "Il 4 dicembre 2026, il 74,3% dei passaggi era in orario (meno di 3 minuti di ritardo), con un ritardo medio di 2,2 minuti. 9 passaggi su 10 hanno meno di 5,2 minuti di ritardo. Il giorno prima, il tasso era del 76,4% (scarto di -2,1 punti); la media dei 7 giorni precedenti è del 75,6% (scarto di -1,3 punti).",
+   "La metropolitana m1 registra il 97,7% in orario e il treno il 91,0%, contro il 73,3% per il bus. Tra le linee meno puntuali: la N1 (16,4%, con 55 passaggi misurati su 174 previsti), la 21 (56,9%) e la 25 (58,5%).",
+   "L'ora più difficile è quella delle ore 16: il 49,4% in orario e un ritardo medio di 4,0 minuti. Seguono le ore 17 (60,1%) e le ore 14 (67,6%).",
+   "Su 68'535 passaggi previsti, 309 sono stati soppressi (0,5%). La linea 25 ne conta 92 (2,6%). I suoi ritardi maggiori raggiungono 73,9 minuti a Musée Olympique (passaggio previsto alle ore 12:24), 73,5 minuti a Lausanne, Elysée (ore 12:25) e 72,8 minuti a Délices (ore 12:27)."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality at 74.3% in Lausanne, low point at 16:00",
+  "paragraphes": [
+   "On 4 December 2026, 74.3% of departures were on time (less than 3 minutes late), with an average delay of 2.2 minutes. 9 departures out of 10 were less than 5.2 minutes late. The day before, the rate was 76.4% (a difference of -2.1 points); the average of the previous 7 days is 75.6% (a difference of -1.3 point).",
+   "The m1 metro is on time 97.7% of the time and the train 91.0%, compared with 73.3% for the bus. Among the least punctual lines: the N1 (16.4%, with 55 departures measured out of 174 scheduled), the 21 (56.9%) and the 25 (58.5%).",
+   "The most difficult hour is 16:00: 49.4% on time and an average delay of 4.0 minutes. Followed by 17:00 (60.1%) and 14:00 (67.6%).",
+   "Out of 68'535 scheduled departures, 309 were cancelled (0.5%). Line 25 accounts for 92 of them (2.6%). Its largest delays reach 73.9 minutes at Musée Olympique (scheduled departure at 12:24), 73.5 minutes at Lausanne, Elysée (12:25) and 72.8 minutes at Délices (12:27)."
+  ]
+ },
+ "statut": "publie"
+}
