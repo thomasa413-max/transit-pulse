@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1006,
- "actives_suisse": 310,
+ "situations_suisse": 983,
+ "actives_suisse": 298,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -47,6 +47,71 @@
    "lignes": [
     "16"
    ]
+  },
+  {
+   "id": "ch:1:sstid:100001:d2d19a61-44d0-463d-a6d4-32790e5feb7c",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-06-09T06:23:40.191+02:00",
+   "titre": "Interruption Laufen - Delémont",
+   "description": "Concerne: lignes IC 51, IR 56 et S 3",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Interruption Laufen - Delémont",
+     "description": "Concerne: lignes IC 51, IR 56 et S 3",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Unterbruch Laufen - Delémont",
+     "description": "Betrifft: Linien IC 51, IR 56 und S 3",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Interruzione Laufen - Delémont",
+     "description": "Interessate: linee IC 51, IR 56 e S 3",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Interrupted service: Laufen - Delémont",
+     "description": "Affected: lines IC 51, IR 56 and S 3",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-06T21:40:00+01:00",
+     "fin": "2026-12-07T04:30:00+01:00"
+    },
+    {
+     "debut": "2026-12-07T21:40:00+01:00",
+     "fin": "2026-12-08T04:30:00+01:00"
+    },
+    {
+     "debut": "2026-12-08T21:40:00+01:00",
+     "fin": "2026-12-09T04:30:00+01:00"
+    },
+    {
+     "debut": "2026-12-09T21:40:00+01:00",
+     "fin": "2026-12-10T04:30:00+01:00"
+    },
+    {
+     "debut": "2026-12-10T21:40:00+01:00",
+     "fin": "2026-12-11T04:30:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Basel SBB",
+    "Biel/Bienne",
+    "Delémont",
+    "Laufen",
+    "Lausanne",
+    "Olten"
+   ],
+   "lignes": []
   },
   {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
@@ -101,6 +166,6 @@
    "lignes": []
   }
  ],
- "octets": 162463746,
- "mis_a_jour": "2026-12-06T20:30:03+00:00"
+ "octets": 162112569,
+ "mis_a_jour": "2026-12-07T02:32:53+00:00"
 }
