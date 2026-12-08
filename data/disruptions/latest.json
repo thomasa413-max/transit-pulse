@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1001,
- "actives_suisse": 303,
+ "situations_suisse": 994,
+ "actives_suisse": 291,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -47,96 +47,6 @@
    "lignes": [
     "16"
    ]
-  },
-  {
-   "id": "ch:1:sstid:100001:4b0ecdff-bfac-4f8d-ae35-3a01273b32d0",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-07T05:41:02.813+01:00",
-   "titre": "Information",
-   "description": "Comme alternative, nous recommandons aux voyageurs à partir de Renens VD à Yverdon-les-Bains d'utiliser le Regio (R) 24108 en direction de Grandson, départ à 07:16 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Comme alternative, nous recommandons aux voyageurs à partir de Renens VD à Yverdon-les-Bains d'utiliser le Regio (R) 24108 en direction de Grandson, départ à 07:16 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Reisenden ab Renens VD nach Yverdon-les-Bains empfehlen wir als Alternative, den Regio (R) 24108 Richtung Grandson um 07:16 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "In alternativa, si consiglia ai viaggiatori da Renens VD per Yverdon-les-Bains di utilizzare il Regio (R) 24108 nella direzione di Grandson alle ore 07:16.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "Passengers travelling from Renens VD to Yverdon-les-Bains are advised to use the Regio (R) 24108 to Grandson at 07:16.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-07T05:39:00.299+01:00",
-     "fin": "2026-12-08T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Basel SBB",
-    "Lausanne"
-   ],
-   "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:100001:74a4e75a-dfe5-4c87-a493-913097de5d73",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-07T07:25:25.543+01:00",
-   "titre": "Information",
-   "description": "Comme alternative, nous recommandons aux voyageurs à partir de Renens VD à Yverdon-les-Bains d'utiliser le Regio (R) 24120 en direction de Grandson, départ à 10:16 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Comme alternative, nous recommandons aux voyageurs à partir de Renens VD à Yverdon-les-Bains d'utiliser le Regio (R) 24120 en direction de Grandson, départ à 10:16 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Reisenden ab Renens VD nach Yverdon-les-Bains empfehlen wir als Alternative, den Regio (R) 24120 Richtung Grandson um 10:16 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "In alternativa, si consiglia ai viaggiatori da Renens VD per Yverdon-les-Bains di utilizzare il Regio (R) 24120 nella direzione di Grandson alle ore 10:16.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "Passengers travelling from Renens VD to Yverdon-les-Bains are advised to use the Regio (R) 24120 to Grandson at 10:16.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-07T07:23:15.515+01:00",
-     "fin": "2026-12-08T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Rorschach"
-   ],
-   "lignes": []
   },
   {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
@@ -191,6 +101,6 @@
    "lignes": []
   }
  ],
- "octets": 162661653,
- "mis_a_jour": "2026-12-07T13:22:34+00:00"
+ "octets": 162279215,
+ "mis_a_jour": "2026-12-08T04:22:44+00:00"
 }
