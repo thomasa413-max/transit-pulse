@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-07",
+ "genere_a": "2026-12-08T15:39:31+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Métro m1 en difficulté, ponctualité globale à 78,2 %",
+  "paragraphes": [
+   "Le 7 décembre 2026, 78,2 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard), pour un retard moyen de 2,1 minutes. 9 passages sur 10 ont moins de 5,2 minutes de retard. La veille, la ponctualité était de 82,0 %, soit 3,8 points de plus. Elle dépasse de 2,1 points la moyenne des 7 jours précédents (76,1 %).",
+   "Le métro m1 (TL) se distingue : 32,1 % à l'heure, 13,5 minutes de retard moyen et 5,0 % de passages supprimés. Les arrêts Provence (31,7 %) et Lausanne, Flon (34,2 %) sont les moins ponctuels. Le bus atteint 78,9 % et le train 90,9 %. Parmi les bus, la ligne 7 (TL) affiche 52,7 % ; la ligne 41 (TL) est la plus ponctuelle avec 97,8 %.",
+   "Les heures les plus difficiles sont 4 h (61,3 % à l'heure), 16 h (62,3 %) et 17 h (65,0 %).",
+   "Sur la journée, 1'744 passages sur 67'721 prévus ont été supprimés (2,6 %). Les plus gros retards sont de 66,9 minutes pour la ligne 19 (TL) à Lausanne, Prélaz (13 h 13 prévu) et de 66,6 minutes pour le m1 à Bourdonnette (12 h 05 prévu)."
+  ]
+ },
+ "de": {
+  "titre": "Metro m1 mit Schwierigkeiten, Gesamtpünktlichkeit bei 78,2 %",
+  "paragraphes": [
+   "Am 7. Dezember 2026 waren 78,2 % der gemessenen Abfahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 2,1 Minuten. 9 von 10 Abfahrten hatten weniger als 5,2 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 82,0 %, also 3,8 Prozentpunkte mehr. Sie übertrifft den Durchschnitt der 7 vorangegangenen Tage (76,1 %) um 2,1 Prozentpunkte.",
+   "Die Metro m1 (TL) fällt besonders auf: 32,1 % pünktlich, durchschnittlich 13,5 Minuten Verspätung und 5,0 % ausgefallene Abfahrten. Die Haltestellen Provence (31,7 %) und Lausanne, Flon (34,2 %) sind am wenigsten pünktlich. Der Bus erreicht 78,9 %, der Zug 90,9 %. Unter den Bussen weist die Linie 7 (TL) 52,7 % auf; die Linie 41 (TL) ist mit 97,8 % am pünktlichsten.",
+   "Die schwierigsten Stunden sind 4 Uhr (61,3 % pünktlich), 16 Uhr (62,3 %) und 17 Uhr (65,0 %).",
+   "Im Tagesverlauf wurden 1'744 von 67'721 geplanten Abfahrten gestrichen (2,6 %). Die größten Verspätungen betrugen 66,9 Minuten bei der Linie 19 (TL) in Lausanne, Prélaz (planmässig 13:13 Uhr) und 66,6 Minuten bei der m1 in Bourdonnette (planmässig 12:05 Uhr)."
+  ]
+ },
+ "it": {
+  "titre": "Metro m1 in difficoltà, puntualità complessiva al 78,2 %",
+  "paragraphes": [
+   "Il 7 dicembre 2026, il 78,2 % dei passaggi misurati a Losanna era in orario (meno di 3 minuti di ritardo), con un ritardo medio di 2,1 minuti. 9 passaggi su 10 hanno meno di 5,2 minuti di ritardo. Il giorno prima, la puntualità era dell'82,0 %, ossia 3,8 punti in più. Supera di 2,1 punti la media dei 7 giorni precedenti (76,1 %).",
+   "Il metro m1 (TL) si distingue: 32,1 % in orario, 13,5 minuti di ritardo medio e 5,0 % di passaggi soppressi. Le fermate Provence (31,7 %) e Lausanne, Flon (34,2 %) sono le meno puntuali. L'autobus raggiunge il 78,9 % e il treno il 90,9 %. Tra gli autobus, la linea 7 (TL) registra il 52,7 %; la linea 41 (TL) è la più puntuale con il 97,8 %.",
+   "Le ore più difficili sono ore 4 (61,3 % in orario), ore 16 (62,3 %) e ore 17 (65,0 %).",
+   "Nell'arco della giornata, 1'744 passaggi su 67'721 previsti sono stati soppressi (2,6 %). I ritardi maggiori sono di 66,9 minuti per la linea 19 (TL) a Losanna, Prélaz (previsto alle ore 13:13) e di 66,6 minuti per il m1 a Bourdonnette (previsto alle ore 12:05)."
+  ]
+ },
+ "en": {
+  "titre": "Metro m1 in difficulty, overall punctuality at 78.2%",
+  "paragraphes": [
+   "On 7 December 2026, 78.2% of the measured departures in Lausanne were on time (less than 3 minutes late), with an average delay of 2.1 minutes. 9 departures out of 10 were less than 5.2 minutes late. The day before, punctuality was 82.0%, i.e. 3.8 points higher. It exceeds the average of the previous 7 days (76.1%) by 2.1 points.",
+   "The m1 metro (TL) stands out: 32.1% on time, an average delay of 13.5 minutes and 5.0% of departures cancelled. The stops Provence (31.7%) and Lausanne, Flon (34.2%) are the least punctual. Buses reach 78.9% and trains 90.9%. Among buses, line 7 (TL) shows 52.7%; line 41 (TL) is the most punctual with 97.8%.",
+   "The most difficult hours are 04:00 (61.3% on time), 16:00 (62.3%) and 17:00 (65.0%).",
+   "Over the day, 1'744 departures out of 67'721 scheduled were cancelled (2.6%). The largest delays are 66.9 minutes for line 19 (TL) in Lausanne, Prélaz (scheduled at 13:13), and 66.6 minutes for the m1 at Bourdonnette (scheduled at 12:05)."
+  ]
+ },
+ "statut": "publie"
+}
