@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-08",
+ "genere_a": "2026-12-09T18:00:04+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité en recul à Lausanne : 72,5 % des passages à l'heure",
+  "paragraphes": [
+   "Le 8 décembre 2026, 72,5 % des passages ont été à l'heure (moins de 3 minutes de retard), pour un retard moyen de 2,6 minutes. La veille, le taux était de 78,2 % ; la moyenne des 7 jours précédents est de 75,6 %. 9 passages sur 10 ont moins de 6,2 minutes de retard. Sur 67'473 passages prévus, 64'779 ont été mesurés et 885 supprimés (1,3 %).",
+   "Le train affiche 91,9 % de passages à l'heure et le métro 89,8 %, contre 71,7 % pour le bus. Le métro compte 174 passages supprimés sur 1'908 prévus (9,1 %). Parmi les lignes les moins ponctuelles : la ligne 7 des TL (48,5 %), la ligne 435 de PAG (50,6 %) et la ligne 21 des TL (52,0 %). À l'arrêt César-Roux, 43,6 % des passages étaient à l'heure.",
+   "Le moment le plus difficile se situe à 18 h : 46,3 % des passages à l'heure et un retard moyen de 6,9 minutes. À 17 h, le taux est de 50,2 %, puis de 59,4 % à 16 h.",
+   "Le plus gros retard mesuré est de 120,0 minutes, sur la ligne 9 des TL, à l'arrêt Lausanne, Prélaz, pour un passage prévu à 6 h 10."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit in Lausanne rückläufig: 72,5 % der Fahrten pünktlich",
+  "paragraphes": [
+   "Am 8. Dezember 2026 waren 72,5 % der Fahrten pünktlich (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 2,6 Minuten. Am Vortag lag der Anteil bei 78,2 %; der Durchschnitt der vorangegangenen 7 Tage beträgt 75,6 %. 9 von 10 Fahrten hatten weniger als 6,2 Minuten Verspätung. Von 67'473 geplanten Fahrten wurden 64'779 gemessen und 885 gestrichen (1,3 %).",
+   "Der Zug erreichte 91,9 % pünktliche Fahrten und die Metro 89,8 %, gegenüber 71,7 % beim Bus. Die Metro verzeichnete 174 gestrichene Fahrten von 1'908 geplanten (9,1 %). Zu den unpünktlichsten Linien gehörten die Linie 7 der TL (48,5 %), die Linie 435 der PAG (50,6 %) und die Linie 21 der TL (52,0 %). An der Haltestelle César-Roux waren 43,6 % der Fahrten pünktlich.",
+   "Die schwierigste Zeit ist 18 Uhr: 46,3 % der Fahrten waren pünktlich, und die durchschnittliche Verspätung betrug 6,9 Minuten. Um 17 Uhr lag der Anteil bei 50,2 %, um 16 Uhr bei 59,4 %.",
+   "Die grösste gemessene Verspätung betrug 120,0 Minuten auf der Linie 9 der TL an der Haltestelle Lausanne, Prélaz, bei einer geplanten Fahrt um 6 Uhr 10."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità in calo a Losanna: il 72,5% dei passaggi in orario",
+  "paragraphes": [
+   "L'8 dicembre 2026, il 72,5% dei passaggi è stato in orario (con meno di 3 minuti di ritardo), con un ritardo medio di 2,6 minuti. Il giorno precedente la percentuale era del 78,2%; la media dei 7 giorni precedenti è del 75,6%. 9 passaggi su 10 hanno meno di 6,2 minuti di ritardo. Su 67'473 passaggi previsti, 64'779 sono stati misurati e 885 soppressi (1,3%).",
+   "Il treno registra il 91,9% di passaggi in orario e il metro l'89,8%, contro il 71,7% del bus. Il metro conta 174 passaggi soppressi su 1'908 previsti (9,1%). Tra le linee meno puntuali: la linea 7 dei TL (48,5%), la linea 435 di PAG (50,6%) e la linea 21 dei TL (52,0%). Alla fermata César-Roux, il 43,6% dei passaggi era in orario.",
+   "Il momento più difficile si registra alle ore 18: il 46,3% dei passaggi è in orario e il ritardo medio è di 6,9 minuti. Alle ore 17 la percentuale è del 50,2%, mentre alle ore 16 è del 59,4%.",
+   "Il ritardo più lungo misurato è di 120,0 minuti, sulla linea 9 dei TL, alla fermata Lausanne, Prélaz, per un passaggio previsto alle ore 6:10."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality declines in Lausanne: 72.5% of services on time",
+  "paragraphes": [
+   "On 8 December 2026, 72.5% of services were on time (less than 3 minutes late), with an average delay of 2.6 minutes. The day before, the rate was 78.2%; the average for the previous 7 days is 75.6%. 9 services out of 10 are less than 6.2 minutes late. Out of 67'473 scheduled services, 64'779 were measured and 885 were cancelled (1.3%).",
+   "The train shows 91.9% of services on time and the metro 89.8%, compared with 71.7% for the bus. The metro has 174 cancelled services out of 1'908 scheduled (9.1%). Among the least punctual lines: line 7 of the TL (48.5%), line 435 of PAG (50.6%) and line 21 of the TL (52.0%). At the César-Roux stop, 43.6% of services were on time.",
+   "The most difficult time is 18:00: 46.3% of services were on time and the average delay was 6.9 minutes. At 17:00, the rate is 50.2%, then 59.4% at 16:00.",
+   "The largest recorded delay is 120.0 minutes, on line 9 of the TL, at the Lausanne, Prélaz stop, for a service scheduled at 06:10."
+  ]
+ },
+ "statut": "publie"
+}
