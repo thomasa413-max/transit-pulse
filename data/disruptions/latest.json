@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1037,
- "actives_suisse": 302,
+ "situations_suisse": 1018,
+ "actives_suisse": 289,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -99,61 +99,8 @@
     "Vauderens"
    ],
    "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:1:3deb97a4-181d-5e51-9b1b-4eacfaa12767",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "normal",
-   "cause": "specialEvent",
-   "source": "ski-ems-out-sx_prod",
-   "cree": "2026-12-05T18:40:18Z",
-   "titre": "Service restreint entre Lausanne, Chauderon et Lausanne, Riponne-M. Béjart [bus]",
-   "description": "Concerne: lignes 1, 2, 4, 6, 8, 9, 13 et 16",
-   "consequence": "Mardi 8 décembre de 18:20 à 21:00 environ, perturbations et déviations prévues en raison d'une manifestation. Retrouvez les informations détaillées sur l'app et site tl",
-   "textes": {
-    "fr": {
-     "titre": "Service restreint entre Lausanne, Chauderon et Lausanne, Riponne-M. Béjart [bus]",
-     "description": "Concerne: lignes 1, 2, 4, 6, 8, 9, 13 et 16",
-     "consequence": "Mardi 8 décembre de 18:20 à 21:00 environ, perturbations et déviations prévues en raison d'une manifestation. Retrouvez les informations détaillées sur l'app et site tl"
-    },
-    "de": {
-     "titre": "Einschränkung zwischen Lausanne, Chauderon und Lausanne, Riponne-M. Béjart [Bus]",
-     "description": "Betroffen: Linien 1, 2, 4, 6, 8, 9, 13 und 16",
-     "consequence": "Am Dienstag, dem 8. Dezember, von ca. 18:20 bis 21:00 Uhr sind aufgrund einer Demonstration Verkehrsbeeinträchtigungen und Umleitungen zu erwarten. Detaillierte Informationen finden Sie in der App und auf der Website von tl."
-    },
-    "it": {
-     "titre": "Limitazioni tra Lausanne, Chauderon e Lausanne, Riponne-M. Béjart [autobus]",
-     "description": "Interessate: le linee 1, 2, 4, 6, 8, 9, 13 e 16",
-     "consequence": "Martedì 8 dicembre dalle 18:20 alle 21:00 circa, sono previsti disagi e deviazioni a causa di una manifestazione. Trovate le informazioni dettagliate sull'app e sul sito tl"
-    },
-    "en": {
-     "titre": "Limited service between Lausanne, Chauderon and Lausanne, Riponne-M. Béjart [bus]",
-     "description": "Affected: lines 1, 2, 4, 6, 8, 9, 13 and 16",
-     "consequence": "On Tuesday, December 8, from 6:20 p.m. to approximately 9:00 p.m., disruptions and detours are expected due to a protest. Find detailed information on the app and the tl website."
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-08T17:20:18Z",
-     "fin": "2026-12-08T20:00:40Z"
-    }
-   ],
-   "lieux": [
-    "Lausanne, Chauderon"
-   ],
-   "lignes": [
-    "1",
-    "13",
-    "16",
-    "2",
-    "4",
-    "6",
-    "8",
-    "9"
-   ]
   }
  ],
- "octets": 162382176,
- "mis_a_jour": "2026-12-08T18:23:41+00:00"
+ "octets": 162198653,
+ "mis_a_jour": "2026-12-09T05:44:21+00:00"
 }
