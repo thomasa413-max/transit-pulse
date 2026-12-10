@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1059,
- "actives_suisse": 307,
+ "situations_suisse": 1053,
+ "actives_suisse": 304,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -49,202 +49,47 @@
    ]
   },
   {
-   "id": "ch:1:sstid:100001:2280fab8-f899-4a81-8e76-a39d5966bbb0",
+   "id": "ch:1:sstid:100001:c974b991-ee82-4b3a-a83c-2f65128b7b7f",
    "progres": "published",
    "planifie": true,
    "gravite": "",
    "cause": "undefinedAlertCause",
    "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-09T15:53:55.213+01:00",
+   "cree": "2026-12-10T06:03:38.993+01:00",
    "titre": "Information",
-   "description": "Taux d'occupation très élevé prévu Nous vous prions de choisir une autre relation. Conseil : Pour votre voyage, nous vous recommandons d'utiliser l'InterCity (IC) 8, Zürich HB 17:04 - Winterthur 17:29.",
+   "description": "Comme alternative, nous recommandons aux voyageurs à partir de Givisiez à Fribourg/Freiburg d'utiliser le train S20 14216 en direction de Fribourg/Freiburg, départ à 08:07 heures.",
    "consequence": "",
    "textes": {
     "fr": {
      "titre": "Information",
-     "description": "Taux d'occupation très élevé prévu Nous vous prions de choisir une autre relation. Conseil : Pour votre voyage, nous vous recommandons d'utiliser l'InterCity (IC) 8, Zürich HB 17:04 - Winterthur 17:29.",
+     "description": "Comme alternative, nous recommandons aux voyageurs à partir de Givisiez à Fribourg/Freiburg d'utiliser le train S20 14216 en direction de Fribourg/Freiburg, départ à 08:07 heures.",
      "consequence": ""
     },
     "de": {
      "titre": "Information",
-     "description": "Sehr hohe Auslastung erwartet. Bitte wählen Sie eine andere Verbindung. Tipp: Für Ihre Reise empfehlen wir Ihnen den InterCity (IC) 8, Zürich HB 17:04 Uhr - Winterthur 17:29 Uhr zu nutzen.",
+     "description": "Reisenden ab Givisiez nach Fribourg/Freiburg empfehlen wir als Alternative, den Zug S20 14216 Richtung Fribourg/Freiburg um 08:07 Uhr zu benützen.",
      "consequence": ""
     },
     "it": {
      "titre": "Informazione",
-     "description": "Alto tasso di occupazione atteso. Selezionare un altro collegamento. Suggerimento: per il viaggio, si consiglia di utilizzare l'InterCity (IC) 8, Zürich HB 17:04 - Winterthur 17:29.",
+     "description": "In alternativa, si consiglia ai viaggiatori da Givisiez per Fribourg/Freiburg di utilizzare il treno S20 14216 nella direzione di Fribourg/Freiburg alle ore 08:07.",
      "consequence": ""
     },
     "en": {
      "titre": "Information",
-     "description": "Very high passenger numbers expected. Please select another connection. Tip: For your journey, we recommend that you use the InterCity (IC) 8, Zürich HB 17:04 - Winterthur 17:29.",
+     "description": "Passengers travelling from Givisiez to Fribourg/Freiburg are advised to use the train S20 14216 to Fribourg/Freiburg at 08:07.",
      "consequence": ""
     }
    },
    "periodes": [
     {
-     "debut": "2026-12-09T15:52:45.456+01:00",
-     "fin": "2026-12-10T03:00:00+01:00"
+     "debut": "2026-12-10T06:01:52.364+01:00",
+     "fin": "2026-12-11T03:00:00+01:00"
     }
    ],
    "lieux": [
     "Lausanne",
-    "Rorschach"
-   ],
-   "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:100001:e74f1538-12c4-4def-b4b3-5a8acc3b5d7c",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-09T16:59:37.677+01:00",
-   "titre": "Information",
-   "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Aarau à Olten d'utiliser le RER 23 en direction de Langenthal, départ à 18:40 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Aarau à Olten d'utiliser le RER 23 en direction de Langenthal, départ à 18:40 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Dieser Zug wird verkürzt geführt. Reisenden ab Aarau nach Olten empfehlen wir als Alternative, die S-Bahn 23 Richtung Langenthal um 18:40 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "Questo treno circola con una composizione ridotta. In alternativa, si consiglia ai viaggiatori da Aarau per Olten di utilizzare la S-Bahn 23 nella direzione di Langenthal alle ore 18:40.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "This train is operating with fewer coaches than usual. Passengers travelling from Aarau to Olten are advised to use the S-Bahn 23 to Langenthal at 18:40.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-09T16:57:37.927+01:00",
-     "fin": "2026-12-10T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Rorschach"
-   ],
-   "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:100001:42432680-89ed-49aa-aac4-6fa8ede9afcb",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-09T17:01:12.63+01:00",
-   "titre": "Information",
-   "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Olten à Solothurn d'utiliser l'InterRegio (IR) 55 en direction de Biel/Bienne, départ à 19:01 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Olten à Solothurn d'utiliser l'InterRegio (IR) 55 en direction de Biel/Bienne, départ à 19:01 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Dieser Zug wird verkürzt geführt. Reisenden ab Olten nach Solothurn empfehlen wir als Alternative, den InterRegio (IR) 55 Richtung Biel/Bienne um 19:01 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "Questo treno circola con una composizione ridotta. In alternativa, si consiglia ai viaggiatori da Olten per Solothurn di utilizzare l'InterRegio (IR) 55 nella direzione di Biel/Bienne alle ore 19:01.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "This train is operating with fewer coaches than usual. Passengers travelling from Olten to Solothurn are advised to use the InterRegio (IR) 55 to Biel/Bienne at 19:01.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-09T17:00:22.159+01:00",
-     "fin": "2026-12-10T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Rorschach"
-   ],
-   "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:100001:d2d19a61-44d0-463d-a6d4-32790e5feb7c",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "constructionWork",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-06-09T06:23:40.191+02:00",
-   "titre": "Interruption Laufen - Delémont",
-   "description": "Concerne: lignes IC 51, IR 56 et S 3",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Interruption Laufen - Delémont",
-     "description": "Concerne: lignes IC 51, IR 56 et S 3",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Unterbruch Laufen - Delémont",
-     "description": "Betrifft: Linien IC 51, IR 56 und S 3",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Interruzione Laufen - Delémont",
-     "description": "Interessate: linee IC 51, IR 56 e S 3",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Interrupted service: Laufen - Delémont",
-     "description": "Affected: lines IC 51, IR 56 and S 3",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-06T21:40:00+01:00",
-     "fin": "2026-12-07T04:30:00+01:00"
-    },
-    {
-     "debut": "2026-12-07T21:40:00+01:00",
-     "fin": "2026-12-08T04:30:00+01:00"
-    },
-    {
-     "debut": "2026-12-08T21:40:00+01:00",
-     "fin": "2026-12-09T04:30:00+01:00"
-    },
-    {
-     "debut": "2026-12-09T21:40:00+01:00",
-     "fin": "2026-12-10T04:30:00+01:00"
-    },
-    {
-     "debut": "2026-12-10T21:40:00+01:00",
-     "fin": "2026-12-11T04:30:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Basel SBB",
-    "Biel/Bienne",
-    "Delémont",
-    "Laufen",
-    "Lausanne",
-    "Olten"
+    "Yverdon-les-Bains"
    ],
    "lignes": []
   },
@@ -301,6 +146,6 @@
    "lignes": []
   }
  ],
- "octets": 163457767,
- "mis_a_jour": "2026-12-09T20:56:27+00:00"
+ "octets": 163420608,
+ "mis_a_jour": "2026-12-10T09:35:45+00:00"
 }
