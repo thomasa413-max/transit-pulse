@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T14:58:25+00:00",
+ "maj": "2026-12-11T21:00:18+00:00",
  "source": "actual-date-swiss-service-point.csv",
  "canton": "VD",
  "arrets": {
@@ -5660,12 +5660,6 @@
    46.523388,
    "Echichens, Gravelines",
    "Echichens"
-  ],
-  "8570088": [
-   6.410804,
-   46.504225,
-   "Lavigny, hôpital",
-   "Lavigny"
   ],
   "8570106": [
    6.462286,
@@ -16652,6 +16646,12 @@
    46.460832,
    "Vevey, collège du Clos",
    "Vevey"
+  ],
+  "8570088": [
+   6.410188,
+   46.503953,
+   "Lavigny, hôpital",
+   "Lavigny"
   ]
  }
 }
