@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1028,
- "actives_suisse": 290,
+ "situations_suisse": 1064,
+ "actives_suisse": 296,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -49,51 +49,6 @@
    ]
   },
   {
-   "id": "ch:1:sstid:100001:e5a5064d-d9e9-40a0-bbc3-a99aa80dccd4",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-11T05:12:14.317+01:00",
-   "titre": "Information",
-   "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Solothurn à Olten d'utiliser le RER 20 en direction de Olten, départ à 06:50 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Solothurn à Olten d'utiliser le RER 20 en direction de Olten, départ à 06:50 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Dieser Zug wird verkürzt geführt. Reisenden ab Solothurn nach Olten empfehlen wir als Alternative, die S-Bahn 20 Richtung Olten um 06:50 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "Questo treno circola con una composizione ridotta. In alternativa, si consiglia ai viaggiatori da Solothurn per Olten di utilizzare la S-Bahn 20 nella direzione di Olten alle ore 06:50.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "This train is operating with fewer coaches than usual. Passengers travelling from Solothurn to Olten are advised to use the S-Bahn 20 to Olten at 06:50.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-11T05:10:34.255+01:00",
-     "fin": "2026-12-12T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Rorschach"
-   ],
-   "lignes": []
-  },
-  {
    "id": "ch:1:sstid:100001:cc25e169-98db-441b-b958-83698cd2840a",
    "progres": "published",
    "planifie": true,
@@ -129,6 +84,51 @@
    "periodes": [
     {
      "debut": "2026-12-11T05:12:27.526+01:00",
+     "fin": "2026-12-12T03:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Lausanne",
+    "Rorschach"
+   ],
+   "lignes": []
+  },
+  {
+   "id": "ch:1:sstid:100001:e5a5064d-d9e9-40a0-bbc3-a99aa80dccd4",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "undefinedAlertCause",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-12-11T05:12:14.317+01:00",
+   "titre": "Information",
+   "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Solothurn à Olten d'utiliser le RER 20 en direction de Olten, départ à 06:50 heures.",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Information",
+     "description": "Ce train circule avec une composition réduite. Comme alternative, nous recommandons aux voyageurs à partir de Solothurn à Olten d'utiliser le RER 20 en direction de Olten, départ à 06:50 heures.",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Information",
+     "description": "Dieser Zug wird verkürzt geführt. Reisenden ab Solothurn nach Olten empfehlen wir als Alternative, die S-Bahn 20 Richtung Olten um 06:50 Uhr zu benützen.",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Informazione",
+     "description": "Questo treno circola con una composizione ridotta. In alternativa, si consiglia ai viaggiatori da Solothurn per Olten di utilizzare la S-Bahn 20 nella direzione di Olten alle ore 06:50.",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Information",
+     "description": "This train is operating with fewer coaches than usual. Passengers travelling from Solothurn to Olten are advised to use the S-Bahn 20 to Olten at 06:50.",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-11T05:10:34.255+01:00",
      "fin": "2026-12-12T03:00:00+01:00"
     }
    ],
@@ -191,6 +191,6 @@
    "lignes": []
   }
  ],
- "octets": 163337052,
- "mis_a_jour": "2026-12-11T05:52:35+00:00"
+ "octets": 162791409,
+ "mis_a_jour": "2026-12-11T23:28:43+00:00"
 }
