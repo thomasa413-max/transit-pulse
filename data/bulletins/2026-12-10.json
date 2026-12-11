@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-10",
+ "genere_a": "2026-12-11T03:36:36+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité en recul à Lausanne : 70,8 % des passages à l'heure",
+  "paragraphes": [
+   "Le 10 décembre 2026, 70,8 % des passages ont été à l'heure (moins de 3 minutes de retard) à Lausanne. Le retard moyen s'établit à 2,5 minutes, et 9 passages sur 10 ont moins de 6,0 minutes de retard. La veille, le taux était de 77,5 % ; la moyenne des 7 jours précédents est de 76,4 %. Sur 67'707 passages prévus, 65'922 ont été mesurés et 780 supprimés (1,2 %).",
+   "Le métro affiche 89,4 % de passages à l'heure et le train 86,3 %, contre 70,0 % pour le bus. Parmi les lignes les moins ponctuelles figurent la ligne 17 des TL (43,6 %), la S41 des CFF (46,3 %) et la ligne 4 des TL (46,4 %). La ligne 41 des TL est la plus ponctuelle (99,1 %), avec 105 passages supprimés (7,4 %).",
+   "Le moment le plus difficile se situe en fin d'après-midi : 50,9 % de passages à l'heure à 17 h (retard moyen de 4,1 minutes), 53,5 % à 18 h et 62,0 % à 16 h. À l'arrêt Hôp. ophtalmique, seuls 22,2 % des passages de la journée ont été à l'heure.",
+   "Les plus gros retards concernent la ligne 18 des TL : 89,2 minutes à Recordon pour un passage prévu à 18 h 42, puis 88,9 minutes à Lausanne, Boston (18 h 41) et 87,2 minutes à Lausanne, Prélaz (18 h 44)."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit in Lausanne rückläufig: 70,8 % der Fahrten pünktlich",
+  "paragraphes": [
+   "Am 10. Dezember 2026 waren 70,8 % der Fahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 2,5 Minuten, und 9 von 10 Fahrten haben weniger als 6,0 Minuten Verspätung. Am Vortag lag der Anteil bei 77,5 %; der Durchschnitt der 7 vorangehenden Tage beträgt 76,4 %. Von 67'707 geplanten Fahrten wurden 65'922 gemessen und 780 gestrichen (1,2 %).",
+   "Die Metro erreicht 89,4 % pünktliche Fahrten und der Zug 86,3 %, gegenüber 70,0 % beim Bus. Zu den unpünktlichsten Linien gehören die Linie 17 der TL (43,6 %), die S41 der CFF (46,3 %) und die Linie 4 der TL (46,4 %). Die Linie 41 der TL ist am pünktlichsten (99,1 %), wobei 105 Fahrten (7,4 %) gestrichen wurden.",
+   "Der schwierigste Zeitraum liegt am späten Nachmittag: 50,9 % pünktliche Fahrten um 17 Uhr (durchschnittliche Verspätung von 4,1 Minuten), 53,5 % um 18 Uhr und 62,0 % um 16 Uhr. An der Haltestelle Hôp. ophtalmique waren im Tagesverlauf nur 22,2 % der Fahrten pünktlich.",
+   "Die grössten Verspätungen betreffen die Linie 18 der TL: 89,2 Minuten in Recordon bei einer geplanten Abfahrt um 18:42 Uhr, danach 88,9 Minuten in Lausanne, Boston (18:41 Uhr) und 87,2 Minuten in Lausanne, Prélaz (18:44 Uhr)."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità in calo a Losanna: il 70,8% dei passaggi in orario",
+  "paragraphes": [
+   "Il 10 dicembre 2026, il 70,8% dei passaggi è stato in orario (con meno di 3 minuti di ritardo) a Losanna. Il ritardo medio si attesta a 2,5 minuti e 9 passaggi su 10 hanno meno di 6,0 minuti di ritardo. Il giorno prima la percentuale era del 77,5%; la media dei 7 giorni precedenti è del 76,4%. Su 67'707 passaggi previsti, 65'922 sono stati misurati e 780 soppressi (1,2%).",
+   "La metropolitana registra l'89,4% di passaggi in orario e il treno l'86,3%, contro il 70,0% dell'autobus. Tra le linee meno puntuali figurano la linea 17 dei TL (43,6%), la S41 delle FFS (46,3%) e la linea 4 dei TL (46,4%). La linea 41 dei TL è la più puntuale (99,1%), con 105 passaggi soppressi (7,4%).",
+   "Il momento più difficile si colloca nel tardo pomeriggio: il 50,9% dei passaggi è stato in orario alle ore 17 (ritardo medio di 4,1 minuti), il 53,5% alle ore 18 e il 62,0% alle ore 16. Alla fermata Hôp. ophtalmique, solo il 22,2% dei passaggi della giornata è stato in orario.",
+   "I ritardi più consistenti riguardano la linea 18 dei TL: 89,2 minuti a Recordon per un passaggio previsto alle ore 18:42, seguiti da 88,9 minuti a Losanna, Boston (ore 18:41) e 87,2 minuti a Losanna, Prélaz (ore 18:44)."
+  ]
+ },
+ "statut": "publie"
+}
