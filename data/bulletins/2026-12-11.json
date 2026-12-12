@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-11",
+ "genere_a": "2026-12-12T03:28:03+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "72,0 % de passages à l'heure à Lausanne, sous la moyenne de la semaine",
+  "paragraphes": [
+   "Sur 66'862 passages mesurés (68'355 prévus), 72,0 % sont à l'heure, c'est-à-dire avec moins de 3 minutes de retard. Le retard moyen est de 2,5 minutes et 9 passages sur 10 ont moins de 6,1 minutes de retard. La veille, la ponctualité était de 70,8 % (+1,2 point). La moyenne des 7 jours précédents est de 75,6 %, soit un écart de -3,6 points.",
+   "Le métro affiche 93,6 % de passages à l'heure, le train 86,1 % et le bus 71,1 %. Côté bus TL, la ligne 41 (96,1 %) et la ligne 24 (94,8 %) sont les plus ponctuelles. Les moins ponctuelles sont la N1 (22,4 %), la 4 (47,3 %) et la 7 (47,9 %).",
+   "Les heures les plus difficiles sont 2 h (30,6 % à l'heure, 36 passages mesurés pour 174 prévus), 1 h (50,5 %) et 16 h (51,1 %).",
+   "547 passages ont été supprimés (0,8 %), dont 145 sur la ligne 21 (2,9 %). Le plus gros retard atteint 89,9 minutes, sur la ligne 8 à Montchoisi, pour un passage prévu à 7 h 43."
+  ]
+ },
+ "de": {
+  "titre": "72,0 % der Fahrten in Lausanne pünktlich, unter dem Wochendurchschnitt",
+  "paragraphes": [
+   "Von 66'862 gemessenen Fahrten (68'355 geplant) sind 72,0 % pünktlich, das heisst mit weniger als 3 Minuten Verspätung. Die durchschnittliche Verspätung beträgt 2,5 Minuten, und 9 von 10 Fahrten haben weniger als 6,1 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 70,8 % (+1,2 Punkte). Der Durchschnitt der 7 vorangegangenen Tage beträgt 75,6 %, was einer Abweichung von -3,6 Punkten entspricht.",
+   "Die Metro erreicht 93,6 % pünktliche Fahrten, die Bahn 86,1 % und der Bus 71,1 %. Bei den Bussen der tl sind die Linie 41 (96,1 %) und die Linie 24 (94,8 %) am pünktlichsten. Am wenigsten pünktlich sind die N1 (22,4 %), die 4 (47,3 %) und die 7 (47,9 %).",
+   "Die schwierigsten Stunden sind 2 Uhr (30,6 % pünktlich, 36 gemessene Fahrten bei 174 geplanten), 1 Uhr (50,5 %) und 16 Uhr (51,1 %).",
+   "547 Fahrten wurden gestrichen (0,8 %), davon 145 auf der Linie 21 (2,9 %). Die grösste Verspätung beträgt 89,9 Minuten, auf der Linie 8 in Montchoisi, bei einer Fahrt, die für 7:43 Uhr geplant war."
+  ]
+ },
+ "it": {
+  "titre": "72.0% di corse puntuali a Losanna, sotto la media settimanale",
+  "paragraphes": [
+   "Su 66'862 corse misurate (68'355 previste), il 72.0% è puntuale, ossia con meno di 3 minuti di ritardo. Il ritardo medio è di 2.5 minuti e 9 corse su 10 hanno meno di 6.1 minuti di ritardo. Il giorno prima la puntualità era del 70.8% (+1.2 punti). La media dei 7 giorni precedenti è del 75.6%, con uno scarto di -3.6 punti.",
+   "La metropolitana registra il 93.6% di corse puntuali, il treno l'86.1% e l'autobus il 71.1%. Tra gli autobus TL, la linea 41 (96.1%) e la linea 24 (94.8%) sono le più puntuali. Le meno puntuali sono la N1 (22.4%), la 4 (47.3%) e la 7 (47.9%).",
+   "Le ore più difficili sono le 2 (30.6% puntuali, 36 corse misurate su 174 previste), l'1 (50.5%) e le 16 (51.1%).",
+   "547 corse sono state soppresse (0.8%), di cui 145 sulla linea 21 (2.9%). Il ritardo più grande raggiunge 89.9 minuti, sulla linea 8 a Montchoisi, per una corsa prevista alle ore 7:43."
+  ]
+ },
+ "en": {
+  "titre": "72.0% of departures on time in Lausanne, below the weekly average",
+  "paragraphes": [
+   "Out of 66'862 measured departures (68'355 scheduled), 72.0% are on time, meaning with less than 3 minutes of delay. The average delay is 2.5 minutes, and 9 departures out of 10 are less than 6.1 minutes late. The day before, punctuality was 70.8% (+1.2 points). The average of the previous 7 days is 75.6%, a gap of -3.6 points.",
+   "The metro shows 93.6% of departures on time, the train 86.1% and the bus 71.1%. For TL buses, line 41 (96.1%) and line 24 (94.8%) are the most punctual. The least punctual are the N1 (22.4%), the 4 (47.3%) and the 7 (47.9%).",
+   "The most difficult hours are 2:00 (30.6% on time, 36 departures measured out of 174 scheduled), 1:00 (50.5%) and 16:00 (51.1%).",
+   "547 departures were cancelled (0.8%), including 145 on line 21 (2.9%). The largest delay reaches 89.9 minutes, on line 8 at Montchoisi, for a departure scheduled at 07:43."
+  ]
+ },
+ "statut": "publie"
+}
