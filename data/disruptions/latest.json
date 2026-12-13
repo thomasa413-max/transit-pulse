@@ -1,6 +1,6 @@
 {
- "situations_suisse": 975,
- "actives_suisse": 285,
+ "situations_suisse": 943,
+ "actives_suisse": 289,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -47,6 +47,119 @@
    "lignes": [
     "16"
    ]
+  },
+  {
+   "id": "ch:1:sstid:100001:cb493cf5-0446-49ad-8403-6ca1bf7a26c1",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-10-23T10:35:36.048+02:00",
+   "titre": "Restriction Lausanne - Genève",
+   "description": "",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Restriction Lausanne - Genève",
+     "description": "",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Einschränkung Lausanne - Genève",
+     "description": "",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Limitazioni Lausanne - Genève",
+     "description": "",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Limited service: Lausanne - Genève",
+     "description": "",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-13T21:00:00+01:00",
+     "fin": "2026-12-17T06:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-20T21:00:00+01:00",
+     "fin": "2026-12-24T06:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Allaman",
+    "Brig",
+    "Chambésy",
+    "Coppet",
+    "Creux-de-Genthod",
+    "Domodossola (I)",
+    "Etoy",
+    "Genthod-Bellevue",
+    "Genève",
+    "Genève-Aéroport",
+    "Genève-Sécheron",
+    "Gland"
+   ],
+   "lignes": []
+  },
+  {
+   "id": "ch:1:sstid:100001:f8a69ad7-6b5d-4173-a08e-5ba9c5b7c0ff",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "constructionWork",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-10-23T10:42:30.385+02:00",
+   "titre": "Restriction Morges - St-Prex",
+   "description": "Concerne: lignes R 8, R 9, RE 33 et RE 34",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Restriction Morges - St-Prex",
+     "description": "Concerne: lignes R 8, R 9, RE 33 et RE 34",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Einschränkung Morges - St-Prex",
+     "description": "Betrifft: Linien R 8, R 9, RE 33 und RE 34",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Limitazioni Morges - St-Prex",
+     "description": "Interessate: linee R 8, R 9, RE 33 e RE 34",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Limited service: Morges - St-Prex",
+     "description": "Affected: lines R 8, R 9, RE 33 and RE 34",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-13T21:00:00+01:00",
+     "fin": "2026-12-17T06:00:00+01:00"
+    },
+    {
+     "debut": "2026-12-20T21:00:00+01:00",
+     "fin": "2026-12-24T06:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Allaman",
+    "Genève",
+    "Genève-Aéroport",
+    "Lausanne",
+    "Martigny",
+    "Morges",
+    "St-Prex"
+   ],
+   "lignes": []
   },
   {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
@@ -101,6 +214,6 @@
    "lignes": []
   }
  ],
- "octets": 141670580,
- "mis_a_jour": "2026-12-13T05:57:23+00:00"
+ "octets": 141324106,
+ "mis_a_jour": "2026-12-13T21:33:22+00:00"
 }
