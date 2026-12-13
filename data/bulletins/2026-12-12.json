@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-12",
+ "genere_a": "2026-12-13T19:13:23+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "76,2 % de passages à l'heure à Lausanne, fortes perturbations sur les lignes de nuit",
+  "paragraphes": [
+   "Le 12 décembre 2026, 76,2 % des passages ont été à l'heure (moins de 3 minutes de retard) à Lausanne. Le retard moyen s'établit à 2,4 minutes, et 9 passages sur 10 ont moins de 5,4 minutes de retard. La veille, le taux était de 72,0 %, soit 4,2 points de moins. La moyenne des 7 jours précédents est de 75,2 %, soit 1,0 point de moins que ce jour.",
+   "Sur 59'898 passages prévus, 58'375 ont été mesurés et 545 supprimés (0,9 %). Le métro affiche 96,8 % de passages à l'heure et le train 95,1 %, contre 75,3 % pour le bus. Le métro m1 compte 60 suppressions (3,7 % de ses passages prévus).",
+   "Parmi les lignes les moins ponctuelles, les bus de nuit TL N4 (11,4 % à l'heure, retard moyen de 37,9 minutes) et N2 (12,1 %, 31,3 minutes) arrivent en tête, suivis de la N6 (48,8 %).",
+   "À 2 h, 27,8 % des passages sont à l'heure, avec un retard moyen de 36,3 minutes et 72 passages mesurés pour 216 prévus. À 1 h, le taux est de 43,1 %, puis de 57,0 % à 17 h. Le plus gros retard relevé est de 116,3 minutes, sur la ligne N2 à St-François, pour un passage prévu à 2 h 24."
+  ]
+ },
+ "de": {
+  "titre": "76,2 % der Fahrten in Lausanne pünktlich, starke Störungen auf den Nachtlinien",
+  "paragraphes": [
+   "Am 12. Dezember 2026 kamen in Lausanne 76,2 % der Fahrten pünktlich an (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 2,4 Minuten, und 9 von 10 Fahrten hatten weniger als 5,4 Minuten Verspätung. Am Vortag lag der Anteil bei 72,0 %, also 4,2 Prozentpunkte tiefer. Der Durchschnitt der 7 vorangehenden Tage beträgt 75,2 %, das ist 1,0 Prozentpunkte weniger als an diesem Tag.",
+   "Von 59'898 geplanten Fahrten wurden 58'375 gemessen und 545 gestrichen (0,9 %). Die Metro erreicht 96,8 % pünktliche Fahrten, der Zug 95,1 %, gegenüber 75,3 % beim Bus. Die Metro m1 verzeichnet 60 Streichungen (3,7 % ihrer geplanten Fahrten).",
+   "Zu den unpünktlichsten Linien gehören die Nachtbusse TL N4 (11,4 % pünktlich, durchschnittliche Verspätung von 37,9 Minuten) und N2 (12,1 %, 31,3 Minuten), gefolgt von der N6 (48,8 %).",
+   "Um 2 Uhr waren 27,8 % der Fahrten pünktlich, mit einer durchschnittlichen Verspätung von 36,3 Minuten; gemessen wurden 72 von 216 geplanten Fahrten. Um 1 Uhr lag der Anteil bei 43,1 %, um 17 Uhr bei 57,0 %. Die grösste erfasste Verspätung beträgt 116,3 Minuten auf der Linie N2 an der Haltestelle St-François, bei einer geplanten Abfahrt um 2:24 Uhr."
+  ]
+ },
+ "it": {
+  "titre": "76,2 % di corse puntuali a Losanna, forti disagi sulle linee notturne",
+  "paragraphes": [
+   "Il 12 dicembre 2026, il 76,2 % delle corse è stato puntuale (con meno di 3 minuti di ritardo) a Losanna. Il ritardo medio si attesta a 2,4 minuti e 9 corse su 10 hanno meno di 5,4 minuti di ritardo. Il giorno prima, il tasso era del 72,0 %, ossia 4,2 punti in meno. La media dei 7 giorni precedenti è del 75,2 %, ossia 1,0 punti in meno rispetto a questo giorno.",
+   "Su 59'898 corse previste, 58'375 sono state misurate e 545 soppresse (0,9 %). Il metro registra il 96,8 % di corse puntuali e il treno il 95,1 %, contro il 75,3 % del bus. Il metro m1 conta 60 soppressioni (il 3,7 % delle sue corse previste).",
+   "Tra le linee meno puntuali, i bus notturni TL N4 (11,4 % puntuali, ritardo medio di 37,9 minuti) e N2 (12,1 %, 31,3 minuti) occupano le prime posizioni, seguiti dalla N6 (48,8 %).",
+   "Alle ore 2, il 27,8 % delle corse è puntuale, con un ritardo medio di 36,3 minuti e 72 corse misurate su 216 previste. Alle ore 1, il tasso è del 43,1 %, poi del 57,0 % alle ore 17. Il ritardo più grande rilevato è di 116,3 minuti, sulla linea N2 a St-François, per una corsa prevista alle ore 2:24."
+  ]
+ },
+ "en": {
+  "titre": "76.2% of departures on time in Lausanne, major disruptions on night lines",
+  "paragraphes": [
+   "On 12 December 2026, 76.2% of departures were on time (less than 3 minutes late) in Lausanne. The average delay was 2.4 minutes, and 9 departures out of 10 were less than 5.4 minutes late. The day before, the rate was 72.0%, i.e. 4.2 points lower. The average for the previous 7 days is 75.2%, i.e. 1.0 point lower than on this day.",
+   "Out of 59'898 scheduled departures, 58'375 were measured and 545 were cancelled (0.9%). The metro shows 96.8% of departures on time and the train 95.1%, compared with 75.3% for the bus. Metro m1 recorded 60 cancellations (3.7% of its scheduled departures).",
+   "Among the least punctual lines, the TL night buses N4 (11.4% on time, average delay of 37.9 minutes) and N2 (12.1%, 31.3 minutes) rank first, followed by the N6 (48.8%).",
+   "At 02:00, 27.8% of departures were on time, with an average delay of 36.3 minutes and 72 departures measured out of 216 scheduled. At 01:00, the rate was 43.1%, and at 17:00 it was 57.0%. The largest delay recorded was 116.3 minutes, on line N2 at St-François, for a departure scheduled at 02:24."
+  ]
+ },
+ "statut": "publie"
+}
