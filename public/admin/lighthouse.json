@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T17:38:29+00:00",
+ "at": "2026-12-14T23:33:09+00:00",
  "pages": [
   {
    "path": "/de/bulletin/",
@@ -16,42 +16,6 @@
   {
    "path": "/en/about/",
    "scores": {
-    "performance": 1,
-    "accessibility": 1,
-    "best-practices": 1,
-    "seo": 1
-   },
-   "lcp": "1.3 s",
-   "cls": "0",
-   "tbt": "0 ms"
-  },
-  {
-   "path": "/fr/",
-   "scores": {
-    "performance": 0.97,
-    "accessibility": 1,
-    "best-practices": 1,
-    "seo": 1
-   },
-   "lcp": "2.0 s",
-   "cls": "0",
-   "tbt": "10 ms"
-  },
-  {
-   "path": "/fr/carte/",
-   "scores": {
-    "performance": 0.91,
-    "accessibility": 1,
-    "best-practices": 1,
-    "seo": 1
-   },
-   "lcp": "2.3 s",
-   "cls": "0",
-   "tbt": "310 ms"
-  },
-  {
-   "path": "/it/agenti/",
-   "scores": {
     "performance": 0,
     "accessibility": 1,
     "best-practices": 0,
@@ -60,12 +24,47 @@
    "lcp": "–",
    "cls": "–",
    "tbt": "–"
+  },
+  {
+   "path": "/fr/",
+   "scores": {
+    "performance": 0.98,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 1
+   },
+   "lcp": "1.8 s",
+   "cls": "0",
+   "tbt": "0 ms"
+  },
+  {
+   "path": "/fr/carte/",
+   "scores": {
+    "performance": 0.98,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 1
+   },
+   "lcp": "2.2 s",
+   "cls": "0",
+   "tbt": "100 ms"
+  },
+  {
+   "path": "/it/agenti/",
+   "scores": {
+    "performance": 1,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 1
+   },
+   "lcp": "1.3 s",
+   "cls": "0",
+   "tbt": "0 ms"
   }
  ],
  "failures": [
-  "/fr/carte/ performance 91 < 95 ()",
-  "/it/agenti/ performance 0 < 95 ()",
-  "/it/agenti/ best-practices 0 < 95 ()"
+  "/en/about/ performance 0 < 95 ()",
+  "/en/about/ best-practices 0 < 95 ()"
  ],
  "note": "Objectifs : performance ≥ 95, accessibilité 100, bonnes pratiques ≥ 95, SEO 100 (mobile)."
 }
