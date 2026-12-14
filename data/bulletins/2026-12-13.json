@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-13",
+ "genere_a": "2026-12-14T21:05:26+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 86,4 % de passages à l'heure, bien au-dessus de la veille",
+  "paragraphes": [
+   "Le 13 décembre 2026, 86,4 % des passages mesurés à Lausanne ont été à l'heure, c'est-à-dire avec moins de 3 minutes de retard. Le retard moyen est de 1,4 minute ; 9 passages sur 10 ont moins de 3,5 minutes de retard. La veille, la ponctualité était de 76,2 %, soit 10,2 points de moins. La moyenne des 7 jours précédents s'établit à 75,6 %, soit 10,8 points de moins.",
+   "Le métro affiche 96,6 % de passages à l'heure et le train 94,8 %, contre 86,0 % pour le bus. Parmi les lignes les moins ponctuelles sur la journée entière figurent la ligne 7 des TL (71,4 %), la ligne 25 des TL (72,5 %) et le RE34 des SBB (76,6 %).",
+   "Le moment le plus difficile se situe à 4 h, avec 72,7 % de passages à l'heure (66 passages prévus), puis à 17 h (74,6 %) et à 18 h (81,6 %).",
+   "Sur la journée, 353 passages ont été supprimés, soit 0,7 % des passages prévus. Le plus gros retard atteint 55,0 minutes, sur la ligne 18 des TL à l'arrêt Recordon, pour un passage prévu à 6 h 40."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 86.4 % der Fahrten pünktlich, deutlich über dem Vortag",
+  "paragraphes": [
+   "Am 13. Dezember 2026 waren 86,4 % der gemessenen Fahrten in Lausanne pünktlich, das heisst mit weniger als 3 Minuten Verspätung. Die durchschnittliche Verspätung beträgt 1,4 Minuten; 9 von 10 Fahrten hatten weniger als 3,5 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 76,2 %, also 10,2 Prozentpunkte tiefer. Der Durchschnitt der 7 vorangegangenen Tage liegt bei 75,6 %, also 10,8 Prozentpunkte tiefer.",
+   "Die Metro erreicht 96,6 % pünktliche Fahrten, der Zug 94,8 % und der Bus 86,0 %. Zu den über den ganzen Tag gesehen am wenigsten pünktlichen Linien gehören die Linie 7 der TL (71,4 %), die Linie 25 der TL (72,5 %) und der RE34 der SBB (76,6 %).",
+   "Der schwierigste Zeitpunkt liegt um 4 Uhr, mit 72,7 % pünktlichen Fahrten (66 planmässige Fahrten), gefolgt von 17 Uhr (74,6 %) und 18 Uhr (81,6 %).",
+   "Im Tagesverlauf wurden 353 Fahrten gestrichen, das entspricht 0,7 % der planmässigen Fahrten. Die grösste Verspätung betrug 55,0 Minuten, auf der Linie 18 der TL an der Haltestelle Recordon, bei einer planmässigen Abfahrt um 6:40 Uhr."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 86,4 % di corse puntuali, ben al di sopra del giorno prima",
+  "paragraphes": [
+   "Il 13 dicembre 2026, l'86,4 % delle corse misurate a Losanna è stato puntuale, vale a dire con un ritardo inferiore a 3 minuti. Il ritardo medio è di 1,4 minuti; 9 corse su 10 hanno un ritardo inferiore a 3,5 minuti. Il giorno prima, la puntualità era del 76,2 %, ossia 10,2 punti in meno. La media dei 7 giorni precedenti si attesta al 75,6 %, ossia 10,8 punti in meno.",
+   "La metropolitana registra il 96,6 % di corse puntuali e il treno il 94,8 %, contro l'86,0 % del bus. Tra le linee meno puntuali sull'intera giornata figurano la linea 7 dei TL (71,4 %), la linea 25 dei TL (72,5 %) e il RE34 delle SBB (76,6 %).",
+   "Il momento più difficile si colloca alle ore 4, con il 72,7 % di corse puntuali (66 corse previste), seguito dalle ore 17 (74,6 %) e dalle ore 18 (81,6 %).",
+   "Nell'arco della giornata sono state soppresse 353 corse, pari allo 0,7 % delle corse previste. Il ritardo maggiore raggiunge 55,0 minuti, sulla linea 18 dei TL alla fermata Recordon, per una corsa prevista alle ore 6:40."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 86.4% of services on time, well above the previous day",
+  "paragraphes": [
+   "On 13 December 2026, 86.4% of the measured services in Lausanne were on time, meaning with less than 3 minutes of delay. The average delay was 1.4 minutes; 9 out of 10 services were delayed by less than 3.5 minutes. The day before, punctuality stood at 76.2%, that is 10.2 points less. The average of the previous 7 days was 75.6%, that is 10.8 points less.",
+   "The metro recorded 96.6% of services on time and the train 94.8%, compared with 86.0% for the bus. Among the least punctual lines over the whole day were TL line 7 (71.4%), TL line 25 (72.5%) and SBB RE34 (76.6%).",
+   "The most difficult time was at 04:00, with 72.7% of services on time (66 scheduled services), followed by 17:00 (74.6%) and 18:00 (81.6%).",
+   "Over the day, 353 services were cancelled, or 0.7% of scheduled services. The largest delay reached 55.0 minutes, on TL line 18 at the Recordon stop, for a service scheduled at 06:40."
+  ]
+ },
+ "statut": "publie"
+}
