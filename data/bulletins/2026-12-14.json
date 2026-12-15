@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-14",
+ "genere_a": "2026-12-15T05:22:02+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 2,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 81,2 % des passages à l'heure, creux à 17 h",
+  "paragraphes": [
+   "Le 14 décembre 2026, 81,2 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 1,7 minutes ; 9 passages sur 10 ont moins de 4,3 minutes de retard. La veille, la ponctualité était de 86,4 %. La moyenne des 7 jours précédents est de 76,2 %, soit 5,0 points de moins que ce jour.",
+   "Le métro affiche 97,8 % de passages à l'heure et le train 93,6 %, contre 80,5 % pour le bus. La ligne de bus TL 25 est la moins ponctuelle, avec 58,4 % à l'heure, devant la 4 (69,6 %) et la 7 (70,2 %). Côté arrêts, Hôp. ophtalmique (43,2 %) et Aubépines (45,9 %) arrivent en tête du classement.",
+   "L'heure la plus difficile est 17 h : 60,1 % à l'heure et 3,2 minutes de retard moyen. Viennent ensuite 18 h (68,3 %) et 16 h (70,1 %).",
+   "Sur la journée, 1'043 passages prévus ont été supprimés sur 66'017, soit 1,6 %. Le plus gros retard relevé concerne la ligne 64 des TL : 138,7 minutes à Praz-Collet, pour un passage prévu à 6 h 56."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 81.2 % der Fahrten pünktlich, Tiefstwert um 17 Uhr",
+  "paragraphes": [
+   "Am 14. Dezember 2026 waren 81,2 % der in Lausanne gemessenen Fahrten pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 1,7 Minuten; 9 von 10 Fahrten hatten weniger als 4,3 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 86,4 %. Der Durchschnitt der 7 vorangehenden Tage beträgt 76,2 %, das sind 5,0 Prozentpunkte weniger als an diesem Tag.",
+   "Die Metro erreicht 97,8 % pünktliche Fahrten und der Zug 93,6 %, gegenüber 80,5 % beim Bus. Die Buslinie TL 25 ist am wenigsten pünktlich, mit 58,4 % pünktlichen Fahrten, vor der 4 (69,6 %) und der 7 (70,2 %). Bei den Haltestellen liegen Hôp. ophtalmique (43,2 %) und Aubépines (45,9 %) an der Spitze der Rangliste.",
+   "Die schwierigste Stunde ist 17 Uhr: 60,1 % pünktlich und eine durchschnittliche Verspätung von 3,2 Minuten. Es folgen 18 Uhr (68,3 %) und 16 Uhr (70,1 %).",
+   "Über den Tag wurden 1'043 von 66'017 geplanten Fahrten gestrichen, das sind 1,6 %. Die grösste gemessene Verspätung betrifft die TL-Linie 64: 138,7 Minuten in Praz-Collet, für eine planmässige Abfahrt um 6:56 Uhr."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 81,2 % dei passaggi in orario, calo alle ore 17",
+  "paragraphes": [
+   "Il 14 dicembre 2026, l'81,2 % dei passaggi misurati a Losanna era in orario (con meno di 3 minuti di ritardo). Il ritardo medio è di 1,7 minuti; 9 passaggi su 10 hanno meno di 4,3 minuti di ritardo. Il giorno prima, la puntualità era dell'86,4 %. La media dei 7 giorni precedenti è del 76,2 %, ossia 5,0 punti in meno rispetto a questo giorno.",
+   "La metropolitana registra il 97,8 % di passaggi in orario e il treno il 93,6 %, contro l'80,5 % per il bus. La linea di bus TL 25 è la meno puntuale, con il 58,4 % in orario, davanti alla 4 (69,6 %) e alla 7 (70,2 %). Per quanto riguarda le fermate, Hôp. ophtalmique (43,2 %) e Aubépines (45,9 %) occupano le prime posizioni della classifica.",
+   "L'ora più difficile è quella delle ore 17: il 60,1 % in orario e un ritardo medio di 3,2 minuti. Seguono le ore 18 (68,3 %) e le ore 16 (70,1 %).",
+   "Nel corso della giornata, sono stati soppressi 1'043 passaggi previsti su 66'017, ossia l'1,6 %. Il ritardo più grave rilevato riguarda la linea 64 dei TL: 138,7 minuti a Praz-Collet, per un passaggio previsto alle ore 6:56."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 81.2% of departures on time, low point at 17:00",
+  "paragraphes": [
+   "On 14 December 2026, 81.2% of the departures measured in Lausanne were on time (less than 3 minutes late). The average delay was 1.7 minutes; 9 departures out of 10 were less than 4.3 minutes late. The day before, punctuality was 86.4%. The average for the previous 7 days is 76.2%, which is 5.0 points lower than on this day.",
+   "The metro recorded 97.8% of departures on time and the train 93.6%, compared with 80.5% for the bus. The TL 25 bus line is the least punctual, with 58.4% on time, ahead of the 4 (69.6%) and the 7 (70.2%). Among stops, Hôp. ophtalmique (43.2%) and Aubépines (45.9%) rank at the top of the list.",
+   "The most difficult hour is 17:00: 60.1% on time and an average delay of 3.2 minutes. Next come 18:00 (68.3%) and 16:00 (70.1%).",
+   "Over the day, 1'043 planned departures were cancelled out of 66'017, or 1.6%. The largest delay recorded concerns TL line 64: 138.7 minutes at Praz-Collet, for a departure planned at 06:56."
+  ]
+ },
+ "statut": "publie"
+}
