@@ -1,6 +1,6 @@
 {
- "situations_suisse": 959,
- "actives_suisse": 273,
+ "situations_suisse": 1009,
+ "actives_suisse": 276,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -46,6 +46,109 @@
    ],
    "lignes": [
     "16"
+   ]
+  },
+  {
+   "id": "ch:1:sstid:1:dd094518-fc4c-5b21-a817-da9214ead5f2",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "normal",
+   "cause": "specialEvent",
+   "source": "ski-ems-out-sx_prod",
+   "cree": "2026-12-15T18:12:24Z",
+   "titre": "Arrêt Lausanne, Riponne-M. Béjart non desservi",
+   "description": "Concerne: ligne 16",
+   "consequence": "De 17:45 à 20:15, déviée de Riponne-M.Béjart à Hermitage en direction de Grand Vennes uniquement, en raison d'une manifestation. Arrêts Lausanne, Tunnel, Lausanne, Barre, Vulliemin, Petit Château non desservis.",
+   "textes": {
+    "fr": {
+     "titre": "Arrêt Lausanne, Riponne-M. Béjart non desservi",
+     "description": "Concerne: ligne 16",
+     "consequence": "De 17:45 à 20:15, déviée de Riponne-M.Béjart à Hermitage en direction de Grand Vennes uniquement, en raison d'une manifestation. Arrêts Lausanne, Tunnel, Lausanne, Barre, Vulliemin, Petit Château non desservis."
+    },
+    "de": {
+     "titre": "Haltestelle Lausanne, Riponne-M. Béjart nicht bedient",
+     "description": "Betroffen: Linie 16",
+     "consequence": "Von 17:45 bis 20:15 Uhr wird die Linie aufgrund einer Demonstration von Riponne-M. Béjart nach Hermitage ausschließlich in Richtung Grand Vennes umgeleitet. Die Haltestellen Lausanne, Tunnel, Lausanne, Barre, Vulliemin und Petit Château werden nicht angefahren."
+    },
+    "it": {
+     "titre": "Fermata Lausanne, Riponne-M. Béjart non servita",
+     "description": "Interessata: la linea 16",
+     "consequence": "Dalle 17:45 alle 20:15, deviazione da Riponne-M. Béjart a Hermitage in direzione di Grand Vennes esclusivamente, a causa di una manifestazione. Le fermate di Losanna, Tunnel, Losanna, Barre, Vulliemin e Petit Château non saranno servite."
+    },
+    "en": {
+     "titre": "Lausanne, Riponne-M. Béjart stop is closed",
+     "description": "Affected: line 16",
+     "consequence": "From 17:45 to 20:15, the service will be diverted from Riponne-M. Béjart to Hermitage, towards Grand Vennes only, due to a demonstration. The stops at Lausanne, Tunnel, Lausanne, Barre, Vulliemin and Petit Château will not be served."
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-16T16:45:00Z",
+     "fin": "2026-12-16T19:15:00Z"
+    }
+   ],
+   "lieux": [
+    "Lausanne, Riponne-M. Béjart"
+   ],
+   "lignes": [
+    "16"
+   ]
+  },
+  {
+   "id": "ch:1:sstid:1:6bc37a8b-0879-5648-bd00-302ebc6ad72c",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "normal",
+   "cause": "undefinedAlertCause",
+   "source": "ski-ems-out-sx_prod",
+   "cree": "2026-12-16T10:45:40Z",
+   "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis.",
+   "description": "Concerne: lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis.",
+     "description": "Concerne: lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Aufgrund einer IT-Störung stehen bis auf Weiteres keine Echtzeit-Informationen für den öffentlichen Nahverkehr zur Verfügung.",
+     "description": "Betroffen: Linien 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 und M2",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "A causa di un guasto informatico, fino a nuovo avviso non sono disponibili informazioni in tempo reale per i treni.",
+     "description": "Interessate: le linee 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 e M2",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Due to a computer system failure, no real-time information is available for public transport until further notice.",
+     "description": "Affected: lines 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 and M2",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-16T10:39:00Z",
+     "fin": "2026-12-17T10:39:00Z"
+    }
+   ],
+   "lieux": [
+    "Lausanne, Blécherette"
+   ],
+   "lignes": [
+    "1",
+    "13",
+    "16",
+    "17",
+    "18",
+    "2",
+    "20",
+    "21",
+    "24",
+    "25",
+    "3",
+    "31"
    ]
   },
   {
@@ -214,6 +317,6 @@
    "lignes": []
   }
  ],
- "octets": 142300763,
- "mis_a_jour": "2026-12-16T05:56:30+00:00"
+ "octets": 143821818,
+ "mis_a_jour": "2026-12-16T17:13:33+00:00"
 }
