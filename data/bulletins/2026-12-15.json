@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-15",
+ "genere_a": "2026-12-16T03:48:42+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité à 66,2 % à Lausanne, en net recul sur la veille",
+  "paragraphes": [
+   "Le 15 décembre 2026, 66,2 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 3,0 minutes ; 9 passages sur 10 ont moins de 7,4 minutes de retard. La veille, la ponctualité atteignait 81,2 %, et 76,7 % en moyenne sur les 7 jours précédents.",
+   "Le métro m1 affiche 97,7 % de passages à l'heure et le train 88,2 %, contre 64,8 % pour le bus. Parmi les lignes de bus TL, la ligne 1 est la moins ponctuelle (28,1 % à l'heure, retard moyen de 7,0 minutes), devant la ligne 7 (50,0 %) et la ligne 8 (53,0 %). Les arrêts Lausanne, Druey (22,8 %) et Druey-Collège (26,6 %) figurent en tête du classement des moins ponctuels.",
+   "L'heure la plus difficile est 17 h, avec 46,9 % de passages à l'heure et un retard moyen de 4,6 minutes. Viennent ensuite 9 h (51,4 %) et 16 h (54,4 %).",
+   "Sur 63'937 passages prévus, 458 ont été supprimés (0,7 %). Le plus gros retard relevé est de 86,9 minutes, sur la ligne 6 à l'arrêt Bessières, pour un passage prévu à 18 h 28."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit bei 66,2 % in Lausanne, deutlicher Rückgang gegenüber dem Vortag",
+  "paragraphes": [
+   "Am 15. Dezember 2026 waren 66,2 % der gemessenen Fahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 3,0 Minuten; 9 von 10 Fahrten haben weniger als 7,4 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 81,2 %, und im Mittel der vorangegangenen 7 Tage bei 76,7 %.",
+   "Die M1 der Metro verzeichnet 97,7 % pünktliche Fahrten und der Zug 88,2 %, gegenüber 64,8 % beim Bus. Unter den Buslinien der TL ist die Linie 1 am wenigsten pünktlich (28,1 % pünktlich, durchschnittliche Verspätung von 7,0 Minuten), gefolgt von der Linie 7 (50,0 %) und der Linie 8 (53,0 %). Die Haltestellen Lausanne, Druey (22,8 %) und Druey-Collège (26,6 %) stehen an der Spitze der Rangliste der unpünktlichsten Haltestellen.",
+   "Die schwierigste Stunde ist 17 Uhr, mit 46,9 % pünktlichen Fahrten und einer durchschnittlichen Verspätung von 4,6 Minuten. Danach folgen 9 Uhr (51,4 %) und 16 Uhr (54,4 %).",
+   "Von 63'937 geplanten Fahrten wurden 458 gestrichen (0,7 %). Die größte festgestellte Verspätung beträgt 86,9 Minuten, auf der Linie 6 an der Haltestelle Bessières, bei einer Fahrt, die für 18 Uhr 28 geplant war."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità al 66,2 % a Losanna, in netto calo rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 15 dicembre 2026, il 66,2 % dei passaggi rilevati a Losanna era in orario (meno di 3 minuti di ritardo). Il ritardo medio è di 3,0 minuti; 9 passaggi su 10 hanno un ritardo inferiore a 7,4 minuti. Il giorno precedente la puntualità era dell'81,2 %, e del 76,7 % in media nei 7 giorni precedenti.",
+   "La metropolitana m1 registra il 97,7 % di passaggi in orario e il treno l'88,2 %, contro il 64,8 % dell'autobus. Tra le linee di autobus TL, la linea 1 è la meno puntuale (28,1 % in orario, ritardo medio di 7,0 minuti), davanti alla linea 7 (50,0 %) e alla linea 8 (53,0 %). Le fermate Lausanne, Druey (22,8 %) e Druey-Collège (26,6 %) occupano le prime posizioni della classifica delle meno puntuali.",
+   "L'ora più difficile è le ore 17, con il 46,9 % di passaggi in orario e un ritardo medio di 4,6 minuti. Seguono le ore 9 (51,4 %) e le ore 16 (54,4 %).",
+   "Su 63'937 passaggi previsti, 458 sono stati soppressi (0,7 %). Il ritardo più grande rilevato è di 86,9 minuti, sulla linea 6 alla fermata Bessières, per un passaggio previsto alle ore 18:28."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality at 66.2% in Lausanne, a sharp drop from the previous day",
+  "paragraphes": [
+   "On 15 December 2026, 66.2% of measured trips in Lausanne were on time (less than 3 minutes late). The average delay is 3.0 minutes; 9 out of 10 trips are less than 7.4 minutes late. The day before, punctuality reached 81.2%, and averaged 76.7% over the previous 7 days.",
+   "The m1 metro shows 97.7% of trips on time and the train 88.2%, compared with 64.8% for the bus. Among TL bus lines, line 1 is the least punctual (28.1% on time, average delay of 7.0 minutes), ahead of line 7 (50.0%) and line 8 (53.0%). The stops Lausanne, Druey (22.8%) and Druey-Collège (26.6%) top the ranking of the least punctual stops.",
+   "The most difficult hour is 17:00, with 46.9% of trips on time and an average delay of 4.6 minutes. It is followed by 09:00 (51.4%) and 16:00 (54.4%).",
+   "Out of 63'937 scheduled trips, 458 were cancelled (0.7%). The largest delay recorded is 86.9 minutes, on line 6 at the Bessières stop, for a trip scheduled at 18:28."
+  ]
+ },
+ "statut": "publie"
+}

@@ -422,5 +422,13 @@
   "suppressions": 1043,
   "passages": 66017,
   "mesures": 63871
+ },
+ {
+  "date": "2026-12-15",
+  "ponctualite_pct": 66.2,
+  "retard_moyen_min": 3.0,
+  "suppressions": 458,
+  "passages": 63937,
+  "mesures": 55368
  }
 ]
