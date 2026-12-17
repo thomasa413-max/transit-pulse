@@ -725,3 +725,4 @@
 {"job": "disruptions", "agent": "siri-sx", "status": "ok", "seconds": 7.72, "situations": 273, "lausanne": 4, "bytes": 142300763, "id": "075bb94871c7", "at": "2026-12-16T05:56:30+00:00", "trigger": "schedule", "github_run": "49730481372"}
 {"job": "disruptions", "agent": "siri-sx", "status": "ok", "seconds": 7.87, "situations": 276, "lausanne": 6, "bytes": 143821818, "id": "55673e229e13", "at": "2026-12-16T17:13:33+00:00", "trigger": "schedule", "github_run": "49856198472"}
 {"job": "disruptions", "agent": "siri-sx", "status": "ok", "seconds": 6.58, "situations": 277, "lausanne": 5, "bytes": 143840923, "id": "6b6e4b25d5b4", "at": "2026-12-17T00:03:43+00:00", "trigger": "schedule", "github_run": "49937533810"}
+{"job": "disruptions", "agent": "siri-sx", "status": "ok", "seconds": 7.42, "situations": 268, "lausanne": 3, "bytes": 143782568, "id": "292e3cdaf826", "at": "2026-12-17T05:51:13+00:00", "trigger": "schedule", "github_run": "49986959722"}
