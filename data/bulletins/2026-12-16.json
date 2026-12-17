@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-16",
+ "genere_a": "2026-12-17T11:02:39+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 3,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 74,8 % de passages à l'heure le 16 décembre, en hausse sur la veille",
+  "paragraphes": [
+   "Le 16 décembre 2026, 74,8 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 2,2 minutes et 9 passages sur 10 ont moins de 4,5 minutes de retard. La veille, la ponctualité était de 66,2 % (écart de 8,6 points). La moyenne des 7 jours précédents est de 75,8 % (écart de -1,0 point).",
+   "Le train affiche 76,8 % de passages à l'heure et le bus 73,9 %. Les lignes les plus ponctuelles sont la R9 (85,7 %), le bus 365 (85,1 %) et la R3 (85,0 %). La moins ponctuelle est le bus 362 de PAG (61,3 %), suivi de la S31 (63,4 %) et de la RE33 (68,3 %).",
+   "À 17 h, la ponctualité est la plus faible de la journée : 57,9 % à l'heure, pour un retard moyen de 3,0 minutes. Viennent ensuite 10 h (59,8 %) et 7 h (63,8 %).",
+   "Sur la journée entière, 7 passages ont été supprimés (0,3 %), tous des trains. Le plus gros retard est celui de l'EC prévu à 23 h 17 à Lausanne : 72,5 minutes. Le TGV prévu à 11 h 41 a accusé 38,0 minutes de retard."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 74,8 % Pünktlichkeit am 16. Dezember, Anstieg gegenüber Vortag",
+  "paragraphes": [
+   "Am 16. Dezember 2026 waren 74,8 % der gemessenen Fahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 2,2 Minuten, und 9 von 10 Fahrten haben weniger als 4,5 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 66,2 % (Abweichung von 8,6 Prozentpunkten). Der Durchschnitt der vorangegangenen 7 Tage beträgt 75,8 % (Abweichung von -1,0 Prozentpunkten).",
+   "Der Zug erreicht eine Pünktlichkeit von 76,8 % und der Bus von 73,9 %. Die pünktlichsten Linien sind die R9 (85,7 %), der Bus 365 (85,1 %) und die R3 (85,0 %). Am wenigsten pünktlich ist der Bus 362 von PAG (61,3 %), gefolgt von der S31 (63,4 %) und der RE33 (68,3 %).",
+   "Um 17 Uhr ist die Pünktlichkeit am niedrigsten im Tagesverlauf: 57,9 % pünktlich, bei einer durchschnittlichen Verspätung von 3,0 Minuten. Danach folgen 10 Uhr (59,8 %) und 7 Uhr (63,8 %).",
+   "Über den gesamten Tag wurden 7 Fahrten gestrichen (0,3 %), alle davon Züge. Die grösste Verspätung hatte der EC, planmässig um 23:17 Uhr in Lausanne: 72,5 Minuten. Der TGV, planmässig um 11:41 Uhr, hatte eine Verspätung von 38,0 Minuten."
+  ]
+ },
+ "it": {
+  "titre": "Lausanne: 74,8% di corse puntuali il 16 dicembre, in aumento rispetto al giorno prima",
+  "paragraphes": [
+   "Il 16 dicembre 2026, il 74,8% delle corse rilevate a Losanna era puntuale (meno di 3 minuti di ritardo). Il ritardo medio è di 2,2 minuti e 9 corse su 10 hanno meno di 4,5 minuti di ritardo. Il giorno prima, la puntualità era del 66,2% (scarto di 8,6 punti). La media dei 7 giorni precedenti è del 75,8% (scarto di -1,0 punti).",
+   "Il treno registra il 76,8% di corse puntuali e il bus il 73,9%. Le linee più puntuali sono la R9 (85,7%), il bus 365 (85,1%) e la R3 (85,0%). La meno puntuale è il bus 362 di PAG (61,3%), seguita dalla S31 (63,4%) e dalla RE33 (68,3%).",
+   "Alle ore 17 la puntualità è la più bassa della giornata: 57,9% in orario, con un ritardo medio di 3,0 minuti. Seguono le ore 10 (59,8%) e le ore 7 (63,8%).",
+   "Nell'arco dell'intera giornata, 7 corse sono state soppresse (0,3%), tutte treni. Il ritardo maggiore è quello dell'EC previsto alle ore 23:17 a Losanna: 72,5 minuti. Il TGV previsto alle ore 11:41 ha accumulato un ritardo di 38,0 minuti."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 74.8% of departures on time on 16 December, up from the previous day",
+  "paragraphes": [
+   "On 16 December 2026, 74.8% of the departures measured in Lausanne were on time (less than 3 minutes late). The average delay is 2.2 minutes, and 9 departures out of 10 were less than 4.5 minutes late. The day before, punctuality was 66.2% (a difference of 8.6 points). The average of the previous 7 days is 75.8% (a difference of -1.0 point).",
+   "Trains show 76.8% of departures on time, and buses 73.9%. The most punctual lines are the R9 (85.7%), bus 365 (85.1%) and the R3 (85.0%). The least punctual is bus 362 operated by PAG (61.3%), followed by the S31 (63.4%) and the RE33 (68.3%).",
+   "At 17:00, punctuality is the lowest of the day: 57.9% on time, with an average delay of 3.0 minutes. Next come 10:00 (59.8%) and 07:00 (63.8%).",
+   "Over the whole day, 7 departures were cancelled (0.3%), all of them trains. The largest delay was that of the EC scheduled at 23:17 in Lausanne: 72.5 minutes. The TGV scheduled at 11:41 was delayed by 38.0 minutes."
+  ]
+ },
+ "statut": "publie"
+}
