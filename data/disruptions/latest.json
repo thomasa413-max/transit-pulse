@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1009,
- "actives_suisse": 276,
+ "situations_suisse": 1013,
+ "actives_suisse": 277,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -43,52 +43,6 @@
    ],
    "lieux": [
     "Lausanne, Lac Sauvabelin"
-   ],
-   "lignes": [
-    "16"
-   ]
-  },
-  {
-   "id": "ch:1:sstid:1:dd094518-fc4c-5b21-a817-da9214ead5f2",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "normal",
-   "cause": "specialEvent",
-   "source": "ski-ems-out-sx_prod",
-   "cree": "2026-12-15T18:12:24Z",
-   "titre": "Arrêt Lausanne, Riponne-M. Béjart non desservi",
-   "description": "Concerne: ligne 16",
-   "consequence": "De 17:45 à 20:15, déviée de Riponne-M.Béjart à Hermitage en direction de Grand Vennes uniquement, en raison d'une manifestation. Arrêts Lausanne, Tunnel, Lausanne, Barre, Vulliemin, Petit Château non desservis.",
-   "textes": {
-    "fr": {
-     "titre": "Arrêt Lausanne, Riponne-M. Béjart non desservi",
-     "description": "Concerne: ligne 16",
-     "consequence": "De 17:45 à 20:15, déviée de Riponne-M.Béjart à Hermitage en direction de Grand Vennes uniquement, en raison d'une manifestation. Arrêts Lausanne, Tunnel, Lausanne, Barre, Vulliemin, Petit Château non desservis."
-    },
-    "de": {
-     "titre": "Haltestelle Lausanne, Riponne-M. Béjart nicht bedient",
-     "description": "Betroffen: Linie 16",
-     "consequence": "Von 17:45 bis 20:15 Uhr wird die Linie aufgrund einer Demonstration von Riponne-M. Béjart nach Hermitage ausschließlich in Richtung Grand Vennes umgeleitet. Die Haltestellen Lausanne, Tunnel, Lausanne, Barre, Vulliemin und Petit Château werden nicht angefahren."
-    },
-    "it": {
-     "titre": "Fermata Lausanne, Riponne-M. Béjart non servita",
-     "description": "Interessata: la linea 16",
-     "consequence": "Dalle 17:45 alle 20:15, deviazione da Riponne-M. Béjart a Hermitage in direzione di Grand Vennes esclusivamente, a causa di una manifestazione. Le fermate di Losanna, Tunnel, Losanna, Barre, Vulliemin e Petit Château non saranno servite."
-    },
-    "en": {
-     "titre": "Lausanne, Riponne-M. Béjart stop is closed",
-     "description": "Affected: line 16",
-     "consequence": "From 17:45 to 20:15, the service will be diverted from Riponne-M. Béjart to Hermitage, towards Grand Vennes only, due to a demonstration. The stops at Lausanne, Tunnel, Lausanne, Barre, Vulliemin and Petit Château will not be served."
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-16T16:45:00Z",
-     "fin": "2026-12-16T19:15:00Z"
-    }
-   ],
-   "lieux": [
-    "Lausanne, Riponne-M. Béjart"
    ],
    "lignes": [
     "16"
@@ -317,6 +271,6 @@
    "lignes": []
   }
  ],
- "octets": 143821818,
- "mis_a_jour": "2026-12-16T17:13:33+00:00"
+ "octets": 143840923,
+ "mis_a_jour": "2026-12-17T00:03:43+00:00"
 }
