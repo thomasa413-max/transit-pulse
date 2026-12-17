@@ -1,6 +1,6 @@
 {
- "situations_suisse": 1006,
- "actives_suisse": 268,
+ "situations_suisse": 1014,
+ "actives_suisse": 275,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -56,27 +56,27 @@
    "cause": "undefinedAlertCause",
    "source": "ski-ems-out-sx_prod",
    "cree": "2026-12-16T10:45:40Z",
-   "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis.",
+   "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis. | Du fait d'une panne informatique, pas d'information, en temps réel disponible pour les tl, jusqu'à nouvel avis.",
    "description": "Concerne: lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2",
    "consequence": "",
    "textes": {
     "fr": {
-     "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis.",
+     "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis. | Du fait d'une panne informatique, pas d'information, en temps réel disponible pour les tl, jusqu'à nouvel avis.",
      "description": "Concerne: lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2",
      "consequence": ""
     },
     "de": {
-     "titre": "Aufgrund einer IT-Störung stehen bis auf Weiteres keine Echtzeit-Informationen für den öffentlichen Nahverkehr zur Verfügung.",
+     "titre": "Aufgrund einer IT-Störung stehen bis auf Weiteres keine Echtzeit-Informationen für den öffentlichen Nahverkehr zur Verfügung. | Aufgrund einer IT-Störung stehen bis auf Weiteres keine Echtzeit-Informationen für die TL zur Verfügung.",
      "description": "Betroffen: Linien 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 und M2",
      "consequence": ""
     },
     "it": {
-     "titre": "A causa di un guasto informatico, fino a nuovo avviso non sono disponibili informazioni in tempo reale per i treni.",
+     "titre": "A causa di un guasto informatico, fino a nuovo avviso non sono disponibili informazioni in tempo reale per i treni. | A causa di un guasto informatico, fino a nuovo avviso non saranno disponibili informazioni in tempo reale per i tel.",
      "description": "Interessate: le linee 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 e M2",
      "consequence": ""
     },
     "en": {
-     "titre": "Due to a computer system failure, no real-time information is available for public transport until further notice.",
+     "titre": "Due to a computer system failure, no real-time information is available for public transport until further notice. | Due to a computer system failure, no real-time information is available for train services until further notice.",
      "description": "Affected: lines 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 and M2",
      "consequence": ""
     }
@@ -84,7 +84,7 @@
    "periodes": [
     {
      "debut": "2026-12-16T10:39:00Z",
-     "fin": "2026-12-17T10:39:00Z"
+     "fin": "2500-12-31T00:00:00Z"
     }
    ],
    "lieux": [
@@ -104,6 +104,97 @@
     "3",
     "31"
    ]
+  },
+  {
+   "id": "ch:1:sstid:100001:52da2d71-41ad-47ec-8e87-a516a555e1a1",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "undefinedAlertCause",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-12-17T12:36:38.528+01:00",
+   "titre": "Information",
+   "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Information",
+     "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Information",
+     "description": "Bei dieser Fahrt ist kein barrierefreier Ein- oder Ausstieg möglich.",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Informazione",
+     "description": "Su questa corsa non è possibile la salita o la discesa senza barriere.",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Information",
+     "description": "Barrier-free boarding and alighting is not possible on this journey.",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-17T11:58:29.536+01:00",
+     "fin": "2026-12-18T03:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Lausanne",
+    "Yverdon-les-Bains"
+   ],
+   "lignes": []
+  },
+  {
+   "id": "ch:1:sstid:100001:77ae543b-99e9-449d-9324-9c2b3cdee40a",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "undefinedAlertCause",
+   "source": "sbb-via-geplant_prod",
+   "cree": "2026-12-17T12:43:12.563+01:00",
+   "titre": "Information",
+   "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Information",
+     "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Information",
+     "description": "Bei dieser Fahrt ist kein barrierefreier Ein- oder Ausstieg möglich.",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Informazione",
+     "description": "Su questa corsa non è possibile la salita o la discesa senza barriere.",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Information",
+     "description": "Barrier-free boarding and alighting is not possible on this journey.",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-17T12:41:50.759+01:00",
+     "fin": "2026-12-18T03:00:00+01:00"
+    }
+   ],
+   "lieux": [
+    "Fribourg/Freiburg",
+    "Lausanne",
+    "Yverdon-les-Bains"
+   ],
+   "lignes": []
   },
   {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
@@ -158,6 +249,6 @@
    "lignes": []
   }
  ],
- "octets": 143782568,
- "mis_a_jour": "2026-12-17T05:51:13+00:00"
+ "octets": 146437176,
+ "mis_a_jour": "2026-12-17T13:01:39+00:00"
 }
