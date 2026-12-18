@@ -438,5 +438,13 @@
   "suppressions": 7,
   "passages": 2578,
   "mesures": 2009
+ },
+ {
+  "date": "2026-12-17",
+  "ponctualite_pct": 79.0,
+  "retard_moyen_min": 1.8,
+  "suppressions": 6,
+  "passages": 2550,
+  "mesures": 1977
  }
 ]

@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "genere_a": "2026-12-18T10:38:19+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 79,0 % de passages à l'heure, en hausse sur la veille",
+  "paragraphes": [
+   "Le 17 décembre 2026, 79,0 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 1,8 minutes, et 9 passages sur 10 ont moins de 4,1 minutes de retard. La veille, la ponctualité était de 74,8 %, soit 4,2 points de moins. La moyenne des 7 jours précédents est de 75,4 %, soit 3,6 points de moins.",
+   "Le train affiche 89,5 % de passages à l'heure (641 passages mesurés), contre 74,0 % pour le bus (1'336 passages mesurés). Les lignes les plus ponctuelles sont le R2 (SBB, 95,1 %) et le bus 701 (MBC Auto, 94,1 %). Les moins ponctuelles sont les bus 435 (PAG, 61,5 %) et 362 (PAG, 65,5 %). Parmi les arrêts, Lausanne, Chalet-Fontaine est le moins ponctuel, avec 59,0 % de passages à l'heure.",
+   "L'heure la plus difficile est 7 h, avec 58,0 % de passages à l'heure et un retard moyen de 2,7 minutes. Suivent 18 h (67,2 %) et 17 h (67,9 %).",
+   "Au total, 6 passages ont été supprimés, tous des trains. Le plus gros retard atteint 19,1 minutes, sur le R1 (SBB) à Lausanne, pour un passage prévu à 18 h 55."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 79,0 % Pünktlichkeit, Anstieg gegenüber dem Vortag",
+  "paragraphes": [
+   "Am 17. Dezember 2026 waren 79,0 % der in Lausanne gemessenen Fahrten pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 1,8 Minuten, und 9 von 10 Fahrten haben weniger als 4,1 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 74,8 %, also 4,2 Prozentpunkte weniger. Der Durchschnitt der 7 vorangegangenen Tage liegt bei 75,4 %, also 3,6 Prozentpunkte weniger.",
+   "Der Zug erreicht 89,5 % pünktliche Fahrten (641 gemessene Fahrten), gegenüber 74,0 % beim Bus (1'336 gemessene Fahrten). Die pünktlichsten Linien sind die R2 (SBB, 95,1 %) und der Bus 701 (MBC Auto, 94,1 %). Am wenigsten pünktlich sind die Busse 435 (PAG, 61,5 %) und 362 (PAG, 65,5 %). Unter den Haltestellen ist Lausanne, Chalet-Fontaine mit 59,0 % pünktlichen Fahrten am wenigsten pünktlich.",
+   "Die schwierigste Stunde ist 7 Uhr, mit 58,0 % pünktlichen Fahrten und einer durchschnittlichen Verspätung von 2,7 Minuten. Es folgen 18 Uhr (67,2 %) und 17 Uhr (67,9 %).",
+   "Insgesamt wurden 6 Fahrten gestrichen, alle davon Züge. Die grösste Verspätung beträgt 19,1 Minuten, bei der R1 (SBB) in Lausanne, für eine Fahrt, die für 18 Uhr 55 geplant war."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 79,0 % di corse in orario, in aumento rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 17 dicembre 2026, il 79,0 % delle corse rilevate a Losanna era in orario (con meno di 3 minuti di ritardo). Il ritardo medio è di 1,8 minuti e 9 corse su 10 hanno meno di 4,1 minuti di ritardo. Il giorno precedente la puntualità era del 74,8 %, ovvero 4,2 punti in meno. La media dei 7 giorni precedenti è del 75,4 %, ovvero 3,6 punti in meno.",
+   "Il treno registra l'89,5 % di corse in orario (641 corse rilevate), contro il 74,0 % per il bus (1'336 corse rilevate). Le linee più puntuali sono la R2 (SBB, 95,1 %) e il bus 701 (MBC Auto, 94,1 %). Le meno puntuali sono i bus 435 (PAG, 61,5 %) e 362 (PAG, 65,5 %). Tra le fermate, Lausanne, Chalet-Fontaine è la meno puntuale, con il 59,0 % di corse in orario.",
+   "L'ora più difficile è quella delle ore 7, con il 58,0 % di corse in orario e un ritardo medio di 2,7 minuti. Seguono le ore 18 (67,2 %) e le ore 17 (67,9 %).",
+   "In totale, 6 corse sono state soppresse, tutte treni. Il ritardo maggiore raggiunge 19,1 minuti, sulla R1 (SBB) a Losanna, per una corsa prevista alle ore 18:55."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 79.0% of departures on time, up on the previous day",
+  "paragraphes": [
+   "On 17 December 2026, 79.0% of the departures measured in Lausanne were on time (less than 3 minutes late). The average delay is 1.8 minutes, and 9 out of 10 departures are less than 4.1 minutes late. The previous day, punctuality was 74.8%, i.e. 4.2 points lower. The average over the previous 7 days is 75.4%, i.e. 3.6 points lower.",
+   "Trains show 89.5% of departures on time (641 departures measured), compared with 74.0% for buses (1'336 departures measured). The most punctual lines are the R2 (SBB, 95.1%) and bus 701 (MBC Auto, 94.1%). The least punctual are buses 435 (PAG, 61.5%) and 362 (PAG, 65.5%). Among stops, Lausanne, Chalet-Fontaine is the least punctual, with 59.0% of departures on time.",
+   "The most difficult hour is 07:00, with 58.0% of departures on time and an average delay of 2.7 minutes. It is followed by 18:00 (67.2%) and 17:00 (67.9%).",
+   "In total, 6 departures were cancelled, all of them trains. The largest delay reaches 19.1 minutes, on the R1 (SBB) in Lausanne, for a departure scheduled at 18:55."
+  ]
+ },
+ "statut": "publie"
+}

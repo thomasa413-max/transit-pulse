@@ -1,0 +1,823 @@
+{
+ "date": "2026-12-17",
+ "zone": "Lausanne",
+ "perimetre": "communes : Lausanne",
+ "regle_ponctualite": "à l'heure = moins de 3 minutes de retard",
+ "lignes_source_lues": 2550,
+ "total": {
+  "passages": 2550,
+  "mesures": 1977,
+  "suppressions": 6,
+  "ponctualite_pct": 79.0,
+  "retard_moyen_min": 1.8,
+  "suppressions_pct": 0.2,
+  "retard_p90_min": 4.1
+ },
+ "par_mode": [
+  {
+   "mode": "Bus",
+   "passages": 1351,
+   "mesures": 1336,
+   "suppressions": 0,
+   "ponctualite_pct": 74.0,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "mode": "Train",
+   "passages": 1199,
+   "mesures": 641,
+   "suppressions": 6,
+   "ponctualite_pct": 89.5,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.5,
+   "retard_p90_min": 3.1
+  }
+ ],
+ "par_heure": [
+  {
+   "heure": 0,
+   "passages": 58,
+   "mesures": 50,
+   "suppressions": 0,
+   "ponctualite_pct": 86.0,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.2
+  },
+  {
+   "heure": 1,
+   "passages": 4,
+   "mesures": 4,
+   "suppressions": 0,
+   "ponctualite_pct": 100.0,
+   "retard_moyen_min": 0.2,
+   "suppressions_pct": 0.0
+  },
+  {
+   "heure": 3,
+   "passages": 1,
+   "mesures": 1,
+   "suppressions": 0,
+   "ponctualite_pct": 100.0,
+   "retard_moyen_min": 0.6,
+   "suppressions_pct": 0.0
+  },
+  {
+   "heure": 4,
+   "passages": 10,
+   "mesures": 10,
+   "suppressions": 0,
+   "ponctualite_pct": 90.0,
+   "retard_moyen_min": 1.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.9
+  },
+  {
+   "heure": 5,
+   "passages": 58,
+   "mesures": 42,
+   "suppressions": 0,
+   "ponctualite_pct": 88.1,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.8
+  },
+  {
+   "heure": 6,
+   "passages": 162,
+   "mesures": 130,
+   "suppressions": 0,
+   "ponctualite_pct": 86.9,
+   "retard_moyen_min": 1.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.1
+  },
+  {
+   "heure": 7,
+   "passages": 189,
+   "mesures": 157,
+   "suppressions": 0,
+   "ponctualite_pct": 58.0,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.6
+  },
+  {
+   "heure": 8,
+   "passages": 165,
+   "mesures": 133,
+   "suppressions": 0,
+   "ponctualite_pct": 85.7,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.3
+  },
+  {
+   "heure": 9,
+   "passages": 150,
+   "mesures": 116,
+   "suppressions": 2,
+   "ponctualite_pct": 88.8,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 1.3,
+   "retard_p90_min": 3.2
+  },
+  {
+   "heure": 10,
+   "passages": 116,
+   "mesures": 83,
+   "suppressions": 1,
+   "ponctualite_pct": 84.3,
+   "retard_moyen_min": 1.5,
+   "suppressions_pct": 0.9,
+   "retard_p90_min": 3.2
+  },
+  {
+   "heure": 11,
+   "passages": 122,
+   "mesures": 90,
+   "suppressions": 0,
+   "ponctualite_pct": 87.8,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.3
+  },
+  {
+   "heure": 12,
+   "passages": 122,
+   "mesures": 89,
+   "suppressions": 1,
+   "ponctualite_pct": 80.9,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.8,
+   "retard_p90_min": 3.8
+  },
+  {
+   "heure": 13,
+   "passages": 122,
+   "mesures": 89,
+   "suppressions": 0,
+   "ponctualite_pct": 85.4,
+   "retard_moyen_min": 1.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.8
+  },
+  {
+   "heure": 14,
+   "passages": 119,
+   "mesures": 86,
+   "suppressions": 0,
+   "ponctualite_pct": 73.3,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.6
+  },
+  {
+   "heure": 15,
+   "passages": 127,
+   "mesures": 95,
+   "suppressions": 0,
+   "ponctualite_pct": 73.7,
+   "retard_moyen_min": 1.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "heure": 16,
+   "passages": 162,
+   "mesures": 126,
+   "suppressions": 0,
+   "ponctualite_pct": 73.8,
+   "retard_moyen_min": 2.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.5
+  },
+  {
+   "heure": 17,
+   "passages": 170,
+   "mesures": 137,
+   "suppressions": 0,
+   "ponctualite_pct": 67.9,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "heure": 18,
+   "passages": 165,
+   "mesures": 125,
+   "suppressions": 1,
+   "ponctualite_pct": 67.2,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 0.6,
+   "retard_p90_min": 4.6
+  },
+  {
+   "heure": 19,
+   "passages": 151,
+   "mesures": 118,
+   "suppressions": 1,
+   "ponctualite_pct": 70.3,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.7,
+   "retard_p90_min": 4.4
+  },
+  {
+   "heure": 20,
+   "passages": 114,
+   "mesures": 82,
+   "suppressions": 0,
+   "ponctualite_pct": 90.2,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.3
+  },
+  {
+   "heure": 21,
+   "passages": 94,
+   "mesures": 78,
+   "suppressions": 0,
+   "ponctualite_pct": 89.7,
+   "retard_moyen_min": 1.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.0
+  },
+  {
+   "heure": 22,
+   "passages": 86,
+   "mesures": 70,
+   "suppressions": 0,
+   "ponctualite_pct": 87.1,
+   "retard_moyen_min": 1.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.5
+  },
+  {
+   "heure": 23,
+   "passages": 83,
+   "mesures": 66,
+   "suppressions": 0,
+   "ponctualite_pct": 89.4,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.3
+  }
+ ],
+ "lignes_moins_ponctuelles": [
+  {
+   "mode": "Bus",
+   "exploitant": "PAG",
+   "ligne": "435",
+   "passages": 168,
+   "mesures": 161,
+   "suppressions": 0,
+   "ponctualite_pct": 61.5,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.5
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "PAG",
+   "ligne": "362",
+   "passages": 380,
+   "mesures": 380,
+   "suppressions": 0,
+   "ponctualite_pct": 65.5,
+   "retard_moyen_min": 2.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.6
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "PAG",
+   "ligne": "360",
+   "passages": 339,
+   "mesures": 335,
+   "suppressions": 0,
+   "ponctualite_pct": 71.3,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "RE33",
+   "passages": 63,
+   "mesures": 63,
+   "suppressions": 0,
+   "ponctualite_pct": 73.0,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "S31",
+   "passages": 41,
+   "mesures": 41,
+   "suppressions": 0,
+   "ponctualite_pct": 80.5,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R4",
+   "passages": 40,
+   "mesures": 40,
+   "suppressions": 0,
+   "ponctualite_pct": 82.5,
+   "retard_moyen_min": 1.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.2
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "PAG",
+   "ligne": "365",
+   "passages": 216,
+   "mesures": 215,
+   "suppressions": 0,
+   "ponctualite_pct": 85.1,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.9
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R1",
+   "passages": 43,
+   "mesures": 42,
+   "suppressions": 1,
+   "ponctualite_pct": 85.7,
+   "retard_moyen_min": 2.1,
+   "suppressions_pct": 2.3,
+   "retard_p90_min": 4.6
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R8",
+   "passages": 40,
+   "mesures": 40,
+   "suppressions": 0,
+   "ponctualite_pct": 90.0,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.2
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R9",
+   "passages": 42,
+   "mesures": 42,
+   "suppressions": 0,
+   "ponctualite_pct": 90.5,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.9
+  }
+ ],
+ "lignes_plus_ponctuelles": [
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R2",
+   "passages": 41,
+   "mesures": 41,
+   "suppressions": 0,
+   "ponctualite_pct": 95.1,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.7
+  },
+  {
+   "mode": "Bus",
+   "exploitant": "MBC Auto",
+   "ligne": "701",
+   "passages": 224,
+   "mesures": 221,
+   "suppressions": 0,
+   "ponctualite_pct": 94.1,
+   "retard_moyen_min": 0.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.5
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R3",
+   "passages": 40,
+   "mesures": 40,
+   "suppressions": 0,
+   "ponctualite_pct": 92.5,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.1
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R9",
+   "passages": 42,
+   "mesures": 42,
+   "suppressions": 0,
+   "ponctualite_pct": 90.5,
+   "retard_moyen_min": 1.2,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.9
+  },
+  {
+   "mode": "Train",
+   "exploitant": "SBB",
+   "ligne": "R8",
+   "passages": 40,
+   "mesures": 40,
+   "suppressions": 0,
+   "ponctualite_pct": 90.0,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.2
+  }
+ ],
+ "arrets_moins_ponctuels": [
+  {
+   "arret": "Lausanne, Chalet-Fontaine",
+   "passages": 145,
+   "mesures": 144,
+   "suppressions": 0,
+   "ponctualite_pct": 59.0,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, Vert-Bois/EHL",
+   "passages": 169,
+   "mesures": 167,
+   "suppressions": 0,
+   "ponctualite_pct": 61.7,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, Chalet-à-Gobet",
+   "passages": 145,
+   "mesures": 143,
+   "suppressions": 0,
+   "ponctualite_pct": 62.2,
+   "retard_moyen_min": 2.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "arret": "Lausanne, Ste-Catherine",
+   "passages": 103,
+   "mesures": 103,
+   "suppressions": 0,
+   "ponctualite_pct": 63.1,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, En Marin",
+   "passages": 145,
+   "mesures": 143,
+   "suppressions": 0,
+   "ponctualite_pct": 67.8,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.3
+  },
+  {
+   "arret": "Montblesson, Centenaire",
+   "passages": 105,
+   "mesures": 104,
+   "suppressions": 0,
+   "ponctualite_pct": 78.8,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Lausanne, Rovéréaz",
+   "passages": 105,
+   "mesures": 104,
+   "suppressions": 0,
+   "ponctualite_pct": 78.8,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Lausanne, Foyer",
+   "passages": 105,
+   "mesures": 104,
+   "suppressions": 0,
+   "ponctualite_pct": 84.6,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, Sallaz",
+   "passages": 105,
+   "mesures": 103,
+   "suppressions": 0,
+   "ponctualite_pct": 86.4,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.8
+  },
+  {
+   "arret": "Lausanne",
+   "passages": 647,
+   "mesures": 641,
+   "suppressions": 6,
+   "ponctualite_pct": 89.5,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.9,
+   "retard_p90_min": 3.1
+  }
+ ],
+ "plus_gros_retards": [
+  {
+   "retard_min": 19.1,
+   "ligne": "R1",
+   "mode": "Train",
+   "exploitant": "SBB",
+   "arret": "Lausanne",
+   "heure_prevue": "18:55"
+  },
+  {
+   "retard_min": 12.0,
+   "ligne": "R3",
+   "mode": "Train",
+   "exploitant": "SBB",
+   "arret": "Lausanne",
+   "heure_prevue": "19:04"
+  },
+  {
+   "retard_min": 11.1,
+   "ligne": "R1",
+   "mode": "Train",
+   "exploitant": "SBB",
+   "arret": "Lausanne",
+   "heure_prevue": "09:55"
+  },
+  {
+   "retard_min": 10.1,
+   "ligne": "R9",
+   "mode": "Train",
+   "exploitant": "SBB",
+   "arret": "Lausanne",
+   "heure_prevue": "08:57"
+  }
+ ],
+ "arrets": [
+  {
+   "arret": "Bel-Air LEB",
+   "numero": "8501170",
+   "lignes": [
+    "RR20",
+    "RR25"
+   ],
+   "passages": 138,
+   "mesures": 0,
+   "suppressions": 0,
+   "ponctualite_pct": null,
+   "retard_moyen_min": null,
+   "suppressions_pct": 0.0
+  },
+  {
+   "arret": "Lausanne",
+   "numero": "8501120",
+   "lignes": [
+    "RE33",
+    "R1",
+    "R9",
+    "R2",
+    "S31",
+    "R3",
+    "R4",
+    "R8"
+   ],
+   "passages": 647,
+   "mesures": 641,
+   "suppressions": 6,
+   "ponctualite_pct": 89.5,
+   "retard_moyen_min": 1.4,
+   "suppressions_pct": 0.9,
+   "retard_p90_min": 3.1
+  },
+  {
+   "arret": "Lausanne, Bourdonnette",
+   "numero": "8501210",
+   "lignes": [
+    "701"
+   ],
+   "passages": 224,
+   "mesures": 221,
+   "suppressions": 0,
+   "ponctualite_pct": 94.1,
+   "retard_moyen_min": 0.9,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 2.5
+  },
+  {
+   "arret": "Lausanne, Chalet-Fontaine",
+   "numero": "8592006",
+   "lignes": [
+    "362",
+    "435",
+    "360"
+   ],
+   "passages": 145,
+   "mesures": 144,
+   "suppressions": 0,
+   "ponctualite_pct": 59.0,
+   "retard_moyen_min": 2.7,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, Chalet-à-Gobet",
+   "numero": "8587929",
+   "lignes": [
+    "362",
+    "435",
+    "360"
+   ],
+   "passages": 145,
+   "mesures": 143,
+   "suppressions": 0,
+   "ponctualite_pct": 62.2,
+   "retard_moyen_min": 2.5,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.4
+  },
+  {
+   "arret": "Lausanne, En Marin",
+   "numero": "8504171",
+   "lignes": [
+    "362",
+    "435",
+    "360"
+   ],
+   "passages": 145,
+   "mesures": 143,
+   "suppressions": 0,
+   "ponctualite_pct": 67.8,
+   "retard_moyen_min": 2.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.3
+  },
+  {
+   "arret": "Lausanne, Foyer",
+   "numero": "8579245",
+   "lignes": [
+    "365",
+    "360"
+   ],
+   "passages": 105,
+   "mesures": 104,
+   "suppressions": 0,
+   "ponctualite_pct": 84.6,
+   "retard_moyen_min": 1.8,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, Rovéréaz",
+   "numero": "8579246",
+   "lignes": [
+    "365",
+    "360"
+   ],
+   "passages": 105,
+   "mesures": 104,
+   "suppressions": 0,
+   "ponctualite_pct": 78.8,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Lausanne, Sallaz",
+   "numero": "8579238",
+   "lignes": [
+    "365",
+    "360"
+   ],
+   "passages": 105,
+   "mesures": 103,
+   "suppressions": 0,
+   "ponctualite_pct": 86.4,
+   "retard_moyen_min": 1.3,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 3.8
+  },
+  {
+   "arret": "Lausanne, Ste-Catherine",
+   "numero": "8592117",
+   "lignes": [
+    "362",
+    "360"
+   ],
+   "passages": 103,
+   "mesures": 103,
+   "suppressions": 0,
+   "ponctualite_pct": 63.1,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne, Vert-Bois/EHL",
+   "numero": "8592130",
+   "lignes": [
+    "362",
+    "435",
+    "360",
+    "361"
+   ],
+   "passages": 169,
+   "mesures": 167,
+   "suppressions": 0,
+   "ponctualite_pct": 61.7,
+   "retard_moyen_min": 2.6,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 4.7
+  },
+  {
+   "arret": "Lausanne-Chauderon",
+   "numero": "8501160",
+   "lignes": [
+    "RR20",
+    "RR25"
+   ],
+   "passages": 138,
+   "mesures": 0,
+   "suppressions": 0,
+   "ponctualite_pct": null,
+   "retard_moyen_min": null,
+   "suppressions_pct": 0.0
+  },
+  {
+   "arret": "Lausanne-Flon",
+   "numero": "8501181",
+   "lignes": [
+    "RR20",
+    "RR25"
+   ],
+   "passages": 138,
+   "mesures": 0,
+   "suppressions": 0,
+   "ponctualite_pct": null,
+   "retard_moyen_min": null,
+   "suppressions_pct": 0.0
+  },
+  {
+   "arret": "Montblesson, Centenaire",
+   "numero": "8579247",
+   "lignes": [
+    "365",
+    "360"
+   ],
+   "passages": 105,
+   "mesures": 104,
+   "suppressions": 0,
+   "ponctualite_pct": 78.8,
+   "retard_moyen_min": 2.0,
+   "suppressions_pct": 0.0,
+   "retard_p90_min": 5.1
+  },
+  {
+   "arret": "Vernand-Camarès",
+   "numero": "8501168",
+   "lignes": [
+    "RR20",
+    "RR25"
+   ],
+   "passages": 138,
+   "mesures": 0,
+   "suppressions": 0,
+   "ponctualite_pct": null,
+   "retard_moyen_min": null,
+   "suppressions_pct": 0.0
+  }
+ ],
+ "nb_lignes": 27,
+ "nb_arrets": 15
+}
