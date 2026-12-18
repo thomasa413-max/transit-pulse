@@ -1,6 +1,6 @@
 {
- "situations_suisse": 999,
- "actives_suisse": 273,
+ "situations_suisse": 1009,
+ "actives_suisse": 265,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -106,13 +106,13 @@
    ]
   },
   {
-   "id": "ch:1:sstid:100001:52da2d71-41ad-47ec-8e87-a516a555e1a1",
+   "id": "ch:1:sstid:100001:204e15c3-164f-43f1-9f01-2b5ec651220a",
    "progres": "published",
    "planifie": true,
    "gravite": "",
    "cause": "undefinedAlertCause",
    "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-17T12:36:38.528+01:00",
+   "cree": "2026-12-18T06:24:32.979+01:00",
    "titre": "Information",
    "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
    "consequence": "",
@@ -140,53 +140,8 @@
    },
    "periodes": [
     {
-     "debut": "2026-12-17T11:58:29.536+01:00",
-     "fin": "2026-12-18T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Yverdon-les-Bains"
-   ],
-   "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:100001:77ae543b-99e9-449d-9324-9c2b3cdee40a",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-17T12:43:12.563+01:00",
-   "titre": "Information",
-   "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Bei dieser Fahrt ist kein barrierefreier Ein- oder Ausstieg möglich.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "Su questa corsa non è possibile la salita o la discesa senza barriere.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "Barrier-free boarding and alighting is not possible on this journey.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-17T12:41:50.759+01:00",
-     "fin": "2026-12-18T03:00:00+01:00"
+     "debut": "2026-12-18T06:23:58.492+01:00",
+     "fin": "2026-12-19T03:00:00+01:00"
     }
    ],
    "lieux": [
@@ -249,6 +204,6 @@
    "lignes": []
   }
  ],
- "octets": 146302330,
- "mis_a_jour": "2026-12-18T00:33:36+00:00"
+ "octets": 146218233,
+ "mis_a_jour": "2026-12-18T09:34:32+00:00"
 }
