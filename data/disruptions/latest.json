@@ -1,6 +1,6 @@
 {
- "situations_suisse": 969,
- "actives_suisse": 242,
+ "situations_suisse": 961,
+ "actives_suisse": 236,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -248,6 +248,6 @@
    "lignes": []
   }
  ],
- "octets": 145288034,
- "mis_a_jour": "2026-12-19T17:03:10+00:00"
+ "octets": 145208437,
+ "mis_a_jour": "2026-12-19T21:16:38+00:00"
 }
