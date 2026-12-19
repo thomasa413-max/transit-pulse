@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T21:00:18+00:00",
+ "maj": "2026-12-19T10:07:57+00:00",
  "source": "actual-date-swiss-service-point.csv",
  "canton": "VD",
  "arrets": {
@@ -2343,12 +2343,6 @@
    "Aigle, médiathèque",
    "Aigle"
   ],
-  "8504408": [
-   6.962623,
-   46.321851,
-   "Aigle, piscine",
-   "Aigle"
-  ],
   "8504427": [
    6.959906,
    46.292846,
@@ -2366,12 +2360,6 @@
    46.316831,
    "Aigle, Grand-Pré",
    "Aigle"
-  ],
-  "8504431": [
-   6.981729,
-   46.291821,
-   "St-Triphon, Monnaie",
-   "Ollon"
   ],
   "8504430": [
    6.978762,
@@ -2967,12 +2955,6 @@
    "Bettens, village",
    "Bettens"
   ],
-  "8507265": [
-   6.644218,
-   46.783666,
-   "Yverdon-les-Bains, patinoire",
-   "Yverdon-les-Bains"
-  ],
   "8507267": [
    6.633663,
    46.788537,
@@ -3008,12 +2990,6 @@
    46.530155,
    "Chavannes-R., Cèdres",
    "Chavannes-près-Renens"
-  ],
-  "8507212": [
-   6.25158,
-   46.623396,
-   "Le Rocheray, bif. gare",
-   "Le Chenit"
   ],
   "8507216": [
    6.283573,
@@ -3855,12 +3831,6 @@
    "Vallorbe, Les Revinnoz",
    "Vallorbe"
   ],
-  "8510593": [
-   7.022742,
-   46.313039,
-   "Panex, Les Planches",
-   "Ollon"
-  ],
   "8510326": [
    6.349634,
    46.702913,
@@ -3885,12 +3855,6 @@
    "Versvey, village",
    "Yvorne"
   ],
-  "8510594": [
-   7.029513,
-   46.322428,
-   "Plambuit, rte des Tailles",
-   "Ollon"
-  ],
   "8510331": [
    7.014818,
    46.230561,
@@ -3901,12 +3865,6 @@
    7.008051,
    46.232445,
    "Bex, La Pelouse",
-   "Bex"
-  ],
-  "8510332": [
-   7.012671,
-   46.247318,
-   "Bex, L'Allex",
    "Bex"
   ],
   "8510625": [
@@ -4634,12 +4592,6 @@
    46.558436,
    "Epalinges, Fontannins",
    "Epalinges"
-  ],
-  "8511443": [
-   6.237012,
-   46.614111,
-   "Le Solliat-La Golisse, bif.",
-   "Le Chenit"
   ],
   "8511467": [
    6.419175,
@@ -5714,12 +5666,6 @@
    46.544928,
    "Bremblens, bas du village",
    "Bremblens"
-  ],
-  "8570093": [
-   6.510291,
-   46.567229,
-   "Aclens, collège",
-   "Aclens"
   ],
   "8570076": [
    6.449957,
@@ -7004,12 +6950,6 @@
    46.947865,
    "Montet (Vully), village",
    "Cudrefin"
-  ],
-  "8570521": [
-   7.022594,
-   46.917571,
-   "Salavaux, poste",
-   "Vully-les-Lacs"
   ],
   "8570529": [
    7.023873,
@@ -8781,12 +8721,6 @@
    "Les Diablerets, gare",
    "Ormont-Dessus"
   ],
-  "8579130": [
-   7.036489,
-   46.295709,
-   "Chesières, cimetière",
-   "Ollon"
-  ],
   "8579140": [
    6.282543,
    46.62753,
@@ -10227,12 +10161,6 @@
    "Lausanne, Bellevaux",
    "Lausanne"
   ],
-  "8587707": [
-   6.166698,
-   46.337876,
-   "Chavannes-de-B., Champs-Blancs",
-   "Founex"
-  ],
   "8587746": [
    6.955376,
    46.329287,
@@ -10298,12 +10226,6 @@
    46.317934,
    "Commugny, centre",
    "Commugny"
-  ],
-  "8587579": [
-   6.170599,
-   46.334714,
-   "Châtaigneriaz",
-   "Founex"
   ],
   "8587581": [
    6.17342,
@@ -10545,12 +10467,6 @@
    "Prangins, hôpital",
    "Prangins"
   ],
-  "8588675": [
-   6.245202,
-   46.396079,
-   "Prangins, gare",
-   "Prangins"
-  ],
   "8588688": [
    6.272808,
    46.40982,
@@ -10573,12 +10489,6 @@
    6.245757,
    46.399496,
    "Prangins, La Tuilière",
-   "Prangins"
-  ],
-  "8588678": [
-   6.243724,
-   46.396724,
-   "Prangins, Sus-Gare",
    "Prangins"
   ],
   "8588677": [
@@ -13305,12 +13215,6 @@
    "La Faverge",
    "Ormont-Dessus"
   ],
-  "8593768": [
-   6.963605,
-   46.311996,
-   "Aigle, Vergers",
-   "Aigle"
-  ],
   "8593791": [
    6.684605,
    46.528092,
@@ -14631,12 +14535,6 @@
    "Nyon, Fontaine",
    "Nyon"
   ],
-  "8595602": [
-   6.583914,
-   46.526757,
-   "Chavannes-R., Dorigny",
-   "Chavannes-près-Renens"
-  ],
   "8595589": [
    6.254129,
    46.39301,
@@ -14743,12 +14641,6 @@
    6.231793,
    46.60847,
    "Le Sentier, temple",
-   "Le Chenit"
-  ],
-  "8595468": [
-   6.236249,
-   46.611746,
-   "Le Sentier, La Golisse",
    "Le Chenit"
   ],
   "8595482": [
@@ -15044,12 +14936,6 @@
    46.424522,
    "Gland, Lavasson",
    "Gland"
-  ],
-  "8511679": [
-   6.673561,
-   46.782975,
-   "Cheseaux-Noréaz, Le Pré",
-   "Cheseaux-Noréaz"
   ],
   "8511680": [
    6.417583,
@@ -15530,12 +15416,6 @@
    46.522196,
    "Ecublens VD, EPFL",
    "Ecublens (VD)"
-  ],
-  "8507218": [
-   6.300467,
-   46.660041,
-   "Le Séchey, bif. gare",
-   "Le Lieu"
   ],
   "8510930": [
    6.280931,
@@ -16221,12 +16101,6 @@
    "Pully, Chantemerle",
    "Pully"
   ],
-  "8512304": [
-   6.157079,
-   46.330253,
-   "Commugny, Pins/centre comm.",
-   "Commugny"
-  ],
   "8570562": [
    6.758831,
    46.48476,
@@ -16311,6 +16185,12 @@
    "Ch. du Perrex",
    "Rougemont"
   ],
+  "8504408": [
+   6.961973,
+   46.321661,
+   "Aigle, piscine",
+   "Aigle"
+  ],
   "8595223": [
    6.563782,
    46.516582,
@@ -16335,17 +16215,59 @@
    "Yverdon-les-Bains, menhirs",
    "Yverdon-les-Bains"
   ],
-  "8507214": [
-   6.259319,
-   46.630377,
-   "Les Esserts-de-Rive, gare",
+  "8507218": [
+   6.300467,
+   46.660041,
+   "Le Séchey, village",
    "Le Lieu"
   ],
   "8507220": [
    6.315995,
    46.665689,
-   "Les Charbonnières, bif. gare",
+   "Les Charbonnières, village",
    "Le Lieu"
+  ],
+  "8507214": [
+   6.259319,
+   46.630377,
+   "Le Lieu, Les Esserts de Rive",
+   "Le Lieu"
+  ],
+  "8507212": [
+   6.25158,
+   46.623396,
+   "Le Sentier, Le Rocheray",
+   "Le Chenit"
+  ],
+  "8570093": [
+   6.51137,
+   46.566847,
+   "Aclens, village",
+   "Aclens"
+  ],
+  "8595468": [
+   6.236249,
+   46.611746,
+   "Le Sentier, Les Crêtets",
+   "Le Chenit"
+  ],
+  "8511443": [
+   6.237012,
+   46.614111,
+   "Le Sentier, La Golisse",
+   "Le Chenit"
+  ],
+  "8593768": [
+   6.962958,
+   46.311839,
+   "Aigle, Grand-Chêne",
+   "Aigle"
+  ],
+  "8570665": [
+   7.011482,
+   46.219077,
+   "Lavey-Village, Route Neuve",
+   "Lavey-Morcles"
   ],
   "8593961": [
    6.873503,
@@ -16446,7 +16368,7 @@
   "8579305": [
    6.231019,
    46.383319,
-   "Nyon, CESSOUEST",
+   "Nyon, gymnase",
    "Nyon"
   ],
   "8596073": [
@@ -16473,11 +16395,35 @@
    "Prilly-Malley, gare",
    "Prilly"
   ],
+  "8512646": [
+   6.841781,
+   46.469669,
+   "Corsier-sur-Vevey, Esplanade",
+   "Corsier-sur-Vevey"
+  ],
+  "8512648": [
+   6.839556,
+   46.470987,
+   "Corseaux, Cyprès",
+   "Corseaux"
+  ],
+  "8587707": [
+   6.166698,
+   46.337876,
+   "Founex, Champs Blancs",
+   "Founex"
+  ],
   "8579316": [
    6.165193,
    46.352018,
    "Bogis-Bossey",
    "Bogis-Bossey"
+  ],
+  "8587579": [
+   6.170599,
+   46.334714,
+   "Founex, Châtaigneriaz",
+   "Founex"
   ],
   "8579310": [
    6.193359,
@@ -16497,11 +16443,41 @@
    "Vevey, Copet",
    "Vevey"
   ],
+  "8588675": [
+   6.245202,
+   46.396079,
+   "Prangins, ancienne gare",
+   "Prangins"
+  ],
+  "8588678": [
+   6.243724,
+   46.396724,
+   "Prangins, Gare/Etraz",
+   "Prangins"
+  ],
+  "8512637": [
+   7.019505,
+   46.268707,
+   "Bex, La Forêt",
+   "Bex"
+  ],
   "8501872": [
    6.319309,
    46.509566,
-   "Gimel, Le Prunier",
+   "Gimel, rte de Saubraz",
    "Gimel"
+  ],
+  "8512669": [
+   6.660519,
+   46.7733,
+   "Yverdon, Les Terrasses",
+   "Yverdon-les-Bains"
+  ],
+  "8512670": [
+   6.637931,
+   46.762982,
+   "Yverdon, Y-Parc/Innovation",
+   "Yverdon-les-Bains"
   ],
   "8511633": [
    6.454325,
@@ -16515,9 +16491,21 @@
    "La Sarraz, gare",
    "La Sarraz"
   ],
+  "8570521": [
+   7.022594,
+   46.917571,
+   "Salavaux, village",
+   "Vully-les-Lacs"
+  ],
+  "8512773": [
+   6.224164,
+   46.569299,
+   "Le Brassus, Meylande Dessus",
+   "Le Chenit"
+  ],
   "8579160": [
-   6.842002,
-   46.47019,
+   6.842317,
+   46.470166,
    "Corsier-sur-Vevey, village",
    "Corsier-sur-Vevey"
   ],
@@ -16527,11 +16515,23 @@
    "Epalinges, Croisettes",
    "Epalinges"
   ],
+  "8595602": [
+   6.583914,
+   46.526757,
+   "Chavannes-R., Campus Santé",
+   "Chavannes-près-Renens"
+  ],
   "8512699": [
    6.860252,
    46.46694,
    "Hauteville, gare",
    "Blonay - Saint-Légier"
+  ],
+  "8512786": [
+   6.962618,
+   46.321902,
+   "Aigle, Salines",
+   "Aigle"
   ],
   "8587098": [
    7.07049,
@@ -16641,17 +16641,35 @@
    "Denges, Les Oches",
    "Denges"
   ],
+  "8510332": [
+   7.012631,
+   46.247782,
+   "Bex, L'Allex",
+   "Bex"
+  ],
   "8512991": [
    6.846625,
    46.460832,
-   "Vevey, collège du Clos",
+   "Vevey, Collège du Clos",
    "Vevey"
+  ],
+  "8513115": [
+   6.563561,
+   46.524378,
+   "Ecublens VD, Raye",
+   "Ecublens (VD)"
   ],
   "8570088": [
    6.410188,
    46.503953,
    "Lavigny, hôpital",
    "Lavigny"
+  ],
+  "8579130": [
+   7.03714,
+   46.295936,
+   "Chesières, cimetière",
+   "Ollon"
   ]
  }
 }

@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "genere_a": "2026-12-19T10:08:21+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 84,6 % des passages à l'heure, en hausse sur la veille",
+  "paragraphes": [
+   "Le 18 décembre, 84,6 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 1,6 minute et 9 passages sur 10 ont moins de 3,5 minutes de retard. La veille, la ponctualité était de 79,0 % (+5,6 points) ; la moyenne des 7 jours précédents est de 76,5 % (+8,1 points).",
+   "Le train affiche 90,8 % de passages à l'heure, contre 81,7 % pour le bus. La ligne SBB R2 atteint 97,6 %. Côté bus, les lignes PAG 435 (76,7 %) et 362 (76,8 %) sont les moins ponctuelles. L'arrêt Lausanne, Vert-Bois/EHL est le moins ponctuel, avec 73,4 %.",
+   "L'heure la plus difficile est 7 h, avec 73,7 % de passages à l'heure, devant 16 h (74,6 %), où 2 passages ont été supprimés.",
+   "Sur la journée, 6 passages ont été supprimés (0,2 %). Le plus gros retard est celui de l'IC5 à Lausanne, prévu à 14 h 34, avec 23,3 minutes. Le TGV prévu à 15 h 39 a accusé 16,8 minutes de retard."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 84,6 % der Fahrten pünktlich, Anstieg gegenüber dem Vortag",
+  "paragraphes": [
+   "Am 18. Dezember waren 84,6 % der gemessenen Fahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 1,6 Minuten, und 9 von 10 Fahrten haben weniger als 3,5 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 79,0 % (+5,6 Prozentpunkte); der Durchschnitt der 7 vorangehenden Tage beträgt 76,5 % (+8,1 Prozentpunkte).",
+   "Der Zug verzeichnet 90,8 % pünktliche Fahrten, gegenüber 81,7 % beim Bus. Die Linie SBB R2 erreicht 97,6 %. Bei den Bussen sind die Linien PAG 435 (76,7 %) und 362 (76,8 %) am wenigsten pünktlich. Die Haltestelle Lausanne, Vert-Bois/EHL ist mit 73,4 % die unpünktlichste.",
+   "Die schwierigste Stunde ist 7 Uhr, mit 73,7 % pünktlichen Fahrten, vor 16 Uhr (74,6 %), wo 2 Fahrten gestrichen wurden.",
+   "Im Tagesverlauf wurden 6 Fahrten gestrichen (0,2 %). Die grösste Verspätung hatte der IC5 in Lausanne, planmässig um 14:34 Uhr, mit 23,3 Minuten. Der TGV, planmässig um 15:39 Uhr, hatte 16,8 Minuten Verspätung."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 84,6 % dei passaggi in orario, in aumento rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 18 dicembre, l'84,6 % dei passaggi rilevati a Losanna era in orario (meno di 3 minuti di ritardo). Il ritardo medio è di 1,6 minuti e 9 passaggi su 10 hanno meno di 3,5 minuti di ritardo. Il giorno precedente, la puntualità era del 79,0 % (+5,6 punti); la media dei 7 giorni precedenti è del 76,5 % (+8,1 punti).",
+   "Il treno registra il 90,8 % di passaggi in orario, contro l'81,7 % per il bus. La linea SBB R2 raggiunge il 97,6 %. Tra i bus, le linee PAG 435 (76,7 %) e 362 (76,8 %) sono le meno puntuali. La fermata Lausanne, Vert-Bois/EHL è la meno puntuale, con il 73,4 %.",
+   "L'ora più difficile è le ore 7, con il 73,7 % di passaggi in orario, davanti alle ore 16 (74,6 %), dove 2 passaggi sono stati soppressi.",
+   "Nell'arco della giornata, 6 passaggi sono stati soppressi (0,2 %). Il ritardo maggiore è quello dell'IC5 a Losanna, previsto alle ore 14:34, con 23,3 minuti. Il TGV previsto alle ore 15:39 ha accumulato 16,8 minuti di ritardo."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 84.6% of services on time, up on the previous day",
+  "paragraphes": [
+   "On 18 December, 84.6% of services measured in Lausanne were on time (less than 3 minutes late). The average delay is 1.6 minutes, and 9 out of 10 services were less than 3.5 minutes late. The day before, punctuality was 79.0% (+5.6 points); the average of the previous 7 days is 76.5% (+8.1 points).",
+   "Trains show 90.8% of services on time, compared with 81.7% for buses. The SBB R2 line reaches 97.6%. Among buses, the PAG 435 (76.7%) and 362 (76.8%) lines are the least punctual. The stop Lausanne, Vert-Bois/EHL is the least punctual, with 73.4%.",
+   "The most difficult hour is 07:00, with 73.7% of services on time, ahead of 16:00 (74.6%), when 2 services were cancelled.",
+   "Over the day, 6 services were cancelled (0.2%). The largest delay was that of the IC5 in Lausanne, scheduled at 14:34, with 23.3 minutes. The TGV scheduled at 15:39 was 16.8 minutes late."
+  ]
+ },
+ "statut": "publie"
+}
