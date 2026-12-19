@@ -1,6 +1,6 @@
 {
- "situations_suisse": 993,
- "actives_suisse": 245,
+ "situations_suisse": 958,
+ "actives_suisse": 226,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -106,52 +106,6 @@
    ]
   },
   {
-   "id": "ch:1:sstid:100001:204e15c3-164f-43f1-9f01-2b5ec651220a",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-18T06:24:32.979+01:00",
-   "titre": "Information",
-   "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Sur ce trajet, aucun embarquement ou débarquement accessible aux personnes à mobilité réduite n’est possible.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Bei dieser Fahrt ist kein barrierefreier Ein- oder Ausstieg möglich.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "Su questa corsa non è possibile la salita o la discesa senza barriere.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "Barrier-free boarding and alighting is not possible on this journey.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-18T06:23:58.492+01:00",
-     "fin": "2026-12-19T03:00:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Fribourg/Freiburg",
-    "Lausanne",
-    "Yverdon-les-Bains"
-   ],
-   "lignes": []
-  },
-  {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
    "progres": "published",
    "planifie": true,
@@ -204,6 +158,6 @@
    "lignes": []
   }
  ],
- "octets": 146147159,
- "mis_a_jour": "2026-12-18T21:58:49+00:00"
+ "octets": 144854815,
+ "mis_a_jour": "2026-12-19T05:10:29+00:00"
 }
