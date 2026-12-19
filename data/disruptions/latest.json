@@ -1,6 +1,6 @@
 {
- "situations_suisse": 961,
- "actives_suisse": 236,
+ "situations_suisse": 952,
+ "actives_suisse": 230,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -106,96 +106,6 @@
    ]
   },
   {
-   "id": "ch:1:sstid:100001:591e74d8-6011-4c56-bb39-aff5cadf71b3",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-19T14:54:58.688+01:00",
-   "titre": "Information",
-   "description": "Cette relation est supprimée. Une modification de la planification des véhicules en est la cause. Comme alternative, nous recommandons aux voyageurs à partir de Lausanne à Paris Gare de Lyon d'utiliser l'IR 15 en direction de Genève, départ à 16:20 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Cette relation est supprimée. Une modification de la planification des véhicules en est la cause. Comme alternative, nous recommandons aux voyageurs à partir de Lausanne à Paris Gare de Lyon d'utiliser l'IR 15 en direction de Genève, départ à 16:20 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Diese Verbindung fällt aus. Der Grund dafür ist eine Änderung im Fahrzeugeinsatz. Reisenden ab Lausanne nach Paris Gare de Lyon empfehlen wir als Alternative, den IR 15 Richtung Genève um 16:20 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "Questo collegamento è stato soppresso. La causa è una modifica nell'impiego dei veicoli. In alternativa, si consiglia ai viaggiatori da Lausanne per Paris Gare de Lyon di utilizzare l'IR 15 nella direzione di Genève alle ore 16:20.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "This connection has been cancelled. This is due to a change in vehicle rotation. Passengers travelling from Lausanne to Paris Gare de Lyon are advised to use the IR 15 to Genève at 16:20.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-19T14:47:09.436+01:00",
-     "fin": "2026-12-19T23:59:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Paris Gare de Lyon"
-   ],
-   "lignes": []
-  },
-  {
-   "id": "ch:1:sstid:100001:0f63a2da-0c6f-470f-959e-f5e87041318c",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "undefinedAlertCause",
-   "source": "sbb-via-geplant_prod",
-   "cree": "2026-12-19T15:42:07.998+01:00",
-   "titre": "Information",
-   "description": "Comme alternative, nous recommandons aux voyageurs à partir de Lausanne à Dijon d'utiliser le R 24348 en direction de Vallorbe, départ à 15:57 heures.",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Information",
-     "description": "Comme alternative, nous recommandons aux voyageurs à partir de Lausanne à Dijon d'utiliser le R 24348 en direction de Vallorbe, départ à 15:57 heures.",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Information",
-     "description": "Reisenden ab Lausanne nach Dijon empfehlen wir als Alternative, den R 24348 Richtung Vallorbe um 15:57 Uhr zu benützen.",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Informazione",
-     "description": "In alternativa, si consiglia ai viaggiatori da Lausanne per Dijon di utilizzare il R 24348 nella direzione di Vallorbe alle ore 15:57.",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Information",
-     "description": "Passengers travelling from Lausanne to Dijon are advised to use the R 24348 to Vallorbe at 15:57.",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-19T15:38:50.437+01:00",
-     "fin": "2026-12-19T23:59:00+01:00"
-    }
-   ],
-   "lieux": [
-    "Lausanne",
-    "Paris Gare de Lyon"
-   ],
-   "lignes": []
-  },
-  {
    "id": "ch:1:sstid:100001:02fdb099-46f9-4970-8c44-9d5e22bbed65",
    "progres": "published",
    "planifie": true,
@@ -248,6 +158,6 @@
    "lignes": []
   }
  ],
- "octets": 145208437,
- "mis_a_jour": "2026-12-19T21:16:38+00:00"
+ "octets": 145136852,
+ "mis_a_jour": "2026-12-19T23:54:41+00:00"
 }
