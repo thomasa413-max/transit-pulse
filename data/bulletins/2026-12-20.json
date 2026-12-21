@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-20",
+ "genere_a": "2026-12-21T11:57:50+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 91,6 % des passages à l'heure, en hausse sur la veille",
+  "paragraphes": [
+   "Le 20 décembre, 91,6 % des passages mesurés à Lausanne sont arrivés à l'heure, c'est-à-dire avec moins de 3 minutes de retard. Le retard moyen s'établit à 1,4 minutes, et 9 passages sur 10 ont moins de 2,8 minutes de retard. La veille, la ponctualité était de 88,6 % (+3,0 points). La moyenne des 7 jours précédents est de 80,1 % (+11,5 points).",
+   "Le bus affiche 92,9 % de passages à l'heure (retard moyen de 1,3 minutes), contre 90,0 % pour le train (1,5 minutes). Les 21 passages supprimés concernent tous le train (2,1 % des passages prévus). Parmi les lignes, la S31 (87,8 %) et la RE34 (89,1 %) sont les moins ponctuelles. La R1 (97,6 %) et la R8 (97,5 %) sont les plus ponctuelles.",
+   "L'heure la plus difficile est 10 h : 82,2 % de passages à l'heure et 6 passages supprimés sur 95 prévus. Viennent ensuite 11 h (84,3 %) et 15 h (87,2 %).",
+   "Le plus gros retard de la journée est de 31,9 minutes, pour l'IR15 de SBB à Lausanne, prévu à 10 h 23. Suivent la REN1 (24,8 minutes, prévue à 3 h 30) et l'EC (23,8 minutes, prévu à 23 h 17)."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 91,6 % der Fahrten pünktlich, Anstieg gegenüber Vortag",
+  "paragraphes": [
+   "Am 20. Dezember sind 91,6 % der gemessenen Fahrten in Lausanne pünktlich eingetroffen, das heisst mit weniger als 3 Minuten Verspätung. Die durchschnittliche Verspätung beträgt 1,4 Minuten, und 9 von 10 Fahrten haben weniger als 2,8 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 88,6 % (+3,0 Prozentpunkte). Der Durchschnitt der vorangehenden 7 Tage beträgt 80,1 % (+11,5 Prozentpunkte).",
+   "Der Bus weist 92,9 % pünktliche Fahrten auf (durchschnittliche Verspätung von 1,3 Minuten), gegenüber 90,0 % beim Zug (1,5 Minuten). Die 21 gestrichenen Fahrten betreffen alle den Zug (2,1 % der geplanten Fahrten). Unter den Linien sind die S31 (87,8 %) und die RE34 (89,1 %) am wenigsten pünktlich. Die R1 (97,6 %) und die R8 (97,5 %) sind am pünktlichsten.",
+   "Die schwierigste Stunde ist 10 Uhr: 82,2 % der Fahrten sind pünktlich, und 6 von 95 geplanten Fahrten wurden gestrichen. Danach folgen 11 Uhr (84,3 %) und 15 Uhr (87,2 %).",
+   "Die grösste Verspätung des Tages beträgt 31,9 Minuten, betroffen ist der IR15 der SBB in Lausanne, planmässig um 10 Uhr 23. Es folgen die REN1 (24,8 Minuten, planmässig um 3 Uhr 30) und der EC (23,8 Minuten, planmässig um 23 Uhr 17)."
+  ]
+ },
+ "it": {
+  "titre": "Lausanne: 91,6% delle corse puntuali, in aumento rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 20 dicembre, il 91,6% delle corse rilevate a Losanna è arrivato in orario, ossia con meno di 3 minuti di ritardo. Il ritardo medio si attesta a 1,4 minuti e 9 corse su 10 hanno meno di 2,8 minuti di ritardo. Il giorno precedente la puntualità era dell'88,6% (+3,0 punti). La media dei 7 giorni precedenti è dell'80,1% (+11,5 punti).",
+   "Il bus registra il 92,9% di corse in orario (ritardo medio di 1,3 minuti), contro il 90,0% del treno (1,5 minuti). Le 21 corse soppresse riguardano tutte il treno (il 2,1% delle corse previste). Tra le linee, la S31 (87,8%) e la RE34 (89,1%) sono le meno puntuali. La R1 (97,6%) e la R8 (97,5%) sono le più puntuali.",
+   "L'ora più difficile è stata le ore 10: l'82,2% delle corse è arrivato in orario e 6 corse su 95 previste sono state soppresse. Seguono le ore 11 (84,3%) e le ore 15 (87,2%).",
+   "Il ritardo maggiore della giornata è di 31,9 minuti, per l'IR15 di SBB a Losanna, prevista alle ore 10:23. Seguono la REN1 (24,8 minuti, prevista alle ore 3:30) e l'EC (23,8 minuti, prevista alle ore 23:17)."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 91.6% of services on time, up on the previous day",
+  "paragraphes": [
+   "On 20 December, 91.6% of the services measured in Lausanne arrived on time, that is to say with less than 3 minutes of delay. The average delay stood at 1.4 minutes, and 9 out of 10 services were less than 2.8 minutes late. The day before, punctuality was 88.6% (+3.0 points). The average of the previous 7 days is 80.1% (+11.5 points).",
+   "Buses recorded 92.9% of services on time (average delay of 1.3 minutes), compared with 90.0% for trains (1.5 minutes). The 21 cancelled services all concerned trains (2.1% of scheduled services). Among the lines, the S31 (87.8%) and the RE34 (89.1%) were the least punctual. The R1 (97.6%) and the R8 (97.5%) were the most punctual.",
+   "The most difficult hour was 10:00: 82.2% of services were on time and 6 services were cancelled out of 95 scheduled. They were followed by 11:00 (84.3%) and 15:00 (87.2%).",
+   "The longest delay of the day was 31.9 minutes, for IR15 of SBB in Lausanne, scheduled at 10:23. It was followed by REN1 (24.8 minutes, scheduled at 03:30) and EC (23.8 minutes, scheduled at 23:17)."
+  ]
+ },
+ "statut": "publie"
+}
