@@ -1,6 +1,6 @@
 {
- "situations_suisse": 942,
- "actives_suisse": 211,
+ "situations_suisse": 934,
+ "actives_suisse": 201,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -46,63 +46,6 @@
    ],
    "lignes": [
     "16"
-   ]
-  },
-  {
-   "id": "ch:1:sstid:1:6bc37a8b-0879-5648-bd00-302ebc6ad72c",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "normal",
-   "cause": "undefinedAlertCause",
-   "source": "ski-ems-out-sx_prod",
-   "cree": "2026-12-16T10:45:40Z",
-   "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis. | Du fait d'une panne informatique, pas d'information, en temps réel disponible pour les tl, jusqu'à nouvel avis.",
-   "description": "Concerne: lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis. | Du fait d'une panne informatique, pas d'information, en temps réel disponible pour les tl, jusqu'à nouvel avis.",
-     "description": "Concerne: lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Aufgrund einer IT-Störung stehen bis auf Weiteres keine Echtzeit-Informationen für den öffentlichen Nahverkehr zur Verfügung. | Aufgrund einer IT-Störung stehen bis auf Weiteres keine Echtzeit-Informationen für die TL zur Verfügung.",
-     "description": "Betroffen: Linien 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 und M2",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "A causa di un guasto informatico, fino a nuovo avviso non sono disponibili informazioni in tempo reale per i treni. | A causa di un guasto informatico, fino a nuovo avviso non saranno disponibili informazioni in tempo reale per i tel.",
-     "description": "Interessate: le linee 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 e M2",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Due to a computer system failure, no real-time information is available for public transport until further notice. | Due to a computer system failure, no real-time information is available for train services until further notice.",
-     "description": "Affected: lines 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 and M2",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-16T10:39:00Z",
-     "fin": "2500-12-31T00:00:00Z"
-    }
-   ],
-   "lieux": [
-    "Lausanne, Blécherette"
-   ],
-   "lignes": [
-    "1",
-    "13",
-    "16",
-    "17",
-    "18",
-    "2",
-    "20",
-    "21",
-    "24",
-    "25",
-    "3",
-    "31"
    ]
   },
   {
@@ -271,6 +214,6 @@
    "lignes": []
   }
  ],
- "octets": 142476153,
- "mis_a_jour": "2026-12-21T22:39:43+00:00"
+ "octets": 141779534,
+ "mis_a_jour": "2026-12-22T06:43:16+00:00"
 }
