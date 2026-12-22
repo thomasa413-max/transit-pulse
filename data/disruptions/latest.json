@@ -1,6 +1,6 @@
 {
- "situations_suisse": 934,
- "actives_suisse": 201,
+ "situations_suisse": 993,
+ "actives_suisse": 215,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -46,6 +46,97 @@
    ],
    "lignes": [
     "16"
+   ]
+  },
+  {
+   "id": "ch:1:sstid:100602:prod:6b2a9da42ab79c06b9455112",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "",
+   "cause": "vehicleFailure",
+   "source": "pag-out-sx_prod",
+   "cree": "2026-12-22T16:56:20.61+01:00",
+   "titre": "Course annulée ligne 360 direction Mézières VD, station départ à 17:12 de Lausanne, Sallaz",
+   "description": "",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "Course annulée ligne 360 direction Mézières VD, station départ à 17:12 de Lausanne, Sallaz",
+     "description": "",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Kursausfall: Linie 360 Richtung Mézières VD, station Abfahrt um 17:12 ab Lausanne, Sallaz",
+     "description": "",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "Linea 360 direzione Mézières VD, station, la corsa delle 17:12 da Lausanne, Sallaz è cancellata",
+     "description": "",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Route line 360 towards Mézières VD, station departing at 17:12 from Lausanne, Sallaz is cancelled",
+     "description": "",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-22T17:12:00+01:00",
+     "fin": "2026-12-22T17:50:00+01:00"
+    }
+   ],
+   "lieux": [],
+   "lignes": [
+    "360"
+   ]
+  },
+  {
+   "id": "ch:1:sstid:1:535755a0-a70d-50da-a394-c41e756bb8e8",
+   "progres": "published",
+   "planifie": true,
+   "gravite": "normal",
+   "cause": "undefinedAlertCause",
+   "source": "ski-ems-out-sx_prod",
+   "cree": "2026-12-22T13:12:26Z",
+   "titre": "En raison d'une panne internet, les informations en temps réel ne sont pas disponibles pour les lignes R20 et R25, jusqu'à nouvel avis.",
+   "description": "",
+   "consequence": "",
+   "textes": {
+    "fr": {
+     "titre": "En raison d'une panne internet, les informations en temps réel ne sont pas disponibles pour les lignes R20 et R25, jusqu'à nouvel avis.",
+     "description": "",
+     "consequence": ""
+    },
+    "de": {
+     "titre": "Aufgrund eines Internetversagens sind die Echtzeitinformationen für die Leitungen R20 und R25 bis auf Weiteres nicht verfügbar.",
+     "description": "",
+     "consequence": ""
+    },
+    "it": {
+     "titre": "A causa di un guasto della connessione Internet, le informazioni in tempo reale non sono disponibili per le linee R20 e R25 fino a nuovo avviso.",
+     "description": "",
+     "consequence": ""
+    },
+    "en": {
+     "titre": "Due to an internet outage, real-time information is not available for lines R20 and R25 until further notice.",
+     "description": "",
+     "consequence": ""
+    }
+   },
+   "periodes": [
+    {
+     "debut": "2026-12-22T13:10:00Z",
+     "fin": "2030-12-31T00:00:00Z"
+    }
+   ],
+   "lieux": [
+    "Lausanne-Flon"
+   ],
+   "lignes": [
+    "R20",
+    "R25"
    ]
   },
   {
@@ -214,6 +305,6 @@
    "lignes": []
   }
  ],
- "octets": 141779534,
- "mis_a_jour": "2026-12-22T06:43:16+00:00"
+ "octets": 143567694,
+ "mis_a_jour": "2026-12-22T16:45:02+00:00"
 }
