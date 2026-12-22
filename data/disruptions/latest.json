@@ -1,6 +1,6 @@
 {
- "situations_suisse": 993,
- "actives_suisse": 215,
+ "situations_suisse": 979,
+ "actives_suisse": 200,
  "lausanne": [
   {
    "id": "ch:1:sstid:1:abcce049-6013-5f9b-9976-19d129056331",
@@ -46,50 +46,6 @@
    ],
    "lignes": [
     "16"
-   ]
-  },
-  {
-   "id": "ch:1:sstid:100602:prod:6b2a9da42ab79c06b9455112",
-   "progres": "published",
-   "planifie": true,
-   "gravite": "",
-   "cause": "vehicleFailure",
-   "source": "pag-out-sx_prod",
-   "cree": "2026-12-22T16:56:20.61+01:00",
-   "titre": "Course annulée ligne 360 direction Mézières VD, station départ à 17:12 de Lausanne, Sallaz",
-   "description": "",
-   "consequence": "",
-   "textes": {
-    "fr": {
-     "titre": "Course annulée ligne 360 direction Mézières VD, station départ à 17:12 de Lausanne, Sallaz",
-     "description": "",
-     "consequence": ""
-    },
-    "de": {
-     "titre": "Kursausfall: Linie 360 Richtung Mézières VD, station Abfahrt um 17:12 ab Lausanne, Sallaz",
-     "description": "",
-     "consequence": ""
-    },
-    "it": {
-     "titre": "Linea 360 direzione Mézières VD, station, la corsa delle 17:12 da Lausanne, Sallaz è cancellata",
-     "description": "",
-     "consequence": ""
-    },
-    "en": {
-     "titre": "Route line 360 towards Mézières VD, station departing at 17:12 from Lausanne, Sallaz is cancelled",
-     "description": "",
-     "consequence": ""
-    }
-   },
-   "periodes": [
-    {
-     "debut": "2026-12-22T17:12:00+01:00",
-     "fin": "2026-12-22T17:50:00+01:00"
-    }
-   ],
-   "lieux": [],
-   "lignes": [
-    "360"
    ]
   },
   {
@@ -305,6 +261,6 @@
    "lignes": []
   }
  ],
- "octets": 143567694,
- "mis_a_jour": "2026-12-22T16:45:02+00:00"
+ "octets": 143433021,
+ "mis_a_jour": "2026-12-22T23:05:14+00:00"
 }
