@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-21",
+ "genere_a": "2026-12-22T11:44:58+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 2,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 83,9 % des passages à l'heure, en baisse par rapport à la veille",
+  "paragraphes": [
+   "Le 21 décembre 2026, 83,9 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard), contre 91,6 % la veille. La moyenne des 7 jours précédents était de 80,9 %. Le retard moyen s'est établi à 1,6 minute et 9 passages sur 10 ont moins de 4,0 minutes de retard. Sur 30'707 passages prévus, 196 ont été supprimés (0,6 %).",
+   "Le métro m1 affiche 99,2 % de passages à l'heure, le train 94,4 % et le bus 83,2 %. Parmi les bus, la ligne 7 (TL) est la moins ponctuelle, avec 56,0 % à l'heure et un retard moyen de 4,1 minutes. Elle est suivie des lignes 435 (PAG) à 72,0 % et 60 (TL) à 72,5 %.",
+   "À 7 h, 65,4 % des passages étaient à l'heure. À 17 h, le taux était de 69,4 %, avec 61 passages supprimés. À 15 h, il atteignait 71,5 %.",
+   "Le plus gros retard est de 45,8 minutes, sur la ligne 33 (TL) à Lausanne, Malley, pour un passage prévu à 15 h 33. La ligne 7 a aussi enregistré 36,3 minutes de retard à Halle Sébeillon, pour un passage prévu à 18 h 23."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 83,9 % der Fahrten pünktlich, Rückgang gegenüber dem Vortag",
+  "paragraphes": [
+   "Am 21. Dezember 2026 waren 83,9 % der in Lausanne gemessenen Fahrten pünktlich (weniger als 3 Minuten Verspätung), gegenüber 91,6 % am Vortag. Der Durchschnitt der vorangehenden 7 Tage lag bei 80,9 %. Die durchschnittliche Verspätung betrug 1,6 Minuten, und 9 von 10 Fahrten hatten weniger als 4,0 Minuten Verspätung. Von 30'707 geplanten Fahrten wurden 196 gestrichen (0,6 %).",
+   "Die Metro m1 verzeichnet 99,2 % pünktliche Fahrten, der Zug 94,4 % und der Bus 83,2 %. Unter den Bussen ist die Linie 7 (TL) am wenigsten pünktlich, mit 56,0 % pünktlichen Fahrten und einer durchschnittlichen Verspätung von 4,1 Minuten. Es folgen die Linien 435 (PAG) mit 72,0 % und 60 (TL) mit 72,5 %.",
+   "Um 7 Uhr waren 65,4 % der Fahrten pünktlich. Um 17 Uhr betrug der Anteil 69,4 %, wobei 61 Fahrten gestrichen wurden. Um 15 Uhr erreichte er 71,5 %.",
+   "Die größte Verspätung beträgt 45,8 Minuten auf der Linie 33 (TL) in Lausanne, Malley, bei einer Fahrt, die für 15:33 Uhr geplant war. Auch die Linie 7 verzeichnete an der Haltestelle Halle Sébeillon eine Verspätung von 36,3 Minuten bei einer Fahrt, die für 18:23 Uhr geplant war."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 83,9% dei passaggi in orario, in calo rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 21 dicembre 2026, l'83,9% dei passaggi misurati a Losanna era in orario (meno di 3 minuti di ritardo), contro il 91,6% del giorno precedente. La media dei 7 giorni precedenti era dell'80,9%. Il ritardo medio si è attestato a 1,6 minuti e 9 passaggi su 10 hanno meno di 4,0 minuti di ritardo. Su 30'707 passaggi previsti, 196 sono stati soppressi (0,6%).",
+   "La metro m1 registra il 99,2% di passaggi in orario, il treno il 94,4% e il bus l'83,2%. Tra i bus, la linea 7 (TL) è la meno puntuale, con il 56,0% in orario e un ritardo medio di 4,1 minuti. Seguono le linee 435 (PAG) al 72,0% e 60 (TL) al 72,5%.",
+   "Alle ore 7, il 65,4% dei passaggi era in orario. Alle ore 17, la percentuale era del 69,4%, con 61 passaggi soppressi. Alle ore 15, raggiungeva il 71,5%.",
+   "Il ritardo maggiore è di 45,8 minuti, sulla linea 33 (TL) a Losanna, Malley, per un passaggio previsto alle ore 15:33. Anche la linea 7 ha registrato un ritardo di 36,3 minuti a Halle Sébeillon, per un passaggio previsto alle ore 18:23."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 83.9% of departures on time, down from the previous day",
+  "paragraphes": [
+   "On 21 December 2026, 83.9% of the departures measured in Lausanne were on time (less than 3 minutes late), compared with 91.6% the day before. The average for the previous 7 days was 80.9%. The average delay was 1.6 minutes, and 9 out of 10 departures were less than 4.0 minutes late. Out of 30'707 scheduled departures, 196 were cancelled (0.6%).",
+   "Metro M1 shows 99.2% of departures on time, the train 94.4% and the bus 83.2%. Among buses, line 7 (TL) is the least punctual, with 56.0% on time and an average delay of 4.1 minutes. It is followed by line 435 (PAG) at 72.0% and line 60 (TL) at 72.5%.",
+   "At 07:00, 65.4% of departures were on time. At 17:00, the rate was 69.4%, with 61 departures cancelled. At 15:00, it reached 71.5%.",
+   "The longest delay was 45.8 minutes, on line 33 (TL) at Lausanne, Malley, for a departure scheduled at 15:33. Line 7 also recorded a delay of 36.3 minutes at Halle Sébeillon, for a departure scheduled at 18:23."
+  ]
+ },
+ "statut": "publie"
+}
