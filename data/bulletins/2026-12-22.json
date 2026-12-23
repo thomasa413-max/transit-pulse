@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-22",
+ "genere_a": "2026-12-23T11:37:10+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Ponctualité en net recul à Lausanne : 70,8 % des passages à l'heure",
+  "paragraphes": [
+   "Le 22 décembre, 70,8 % des passages étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 2,7 minutes et 9 passages sur 10 ont moins de 7,5 minutes de retard. La veille, la ponctualité atteignait 83,9 % ; la moyenne des 7 jours précédents est de 81,2 %. Sur 65'600 passages prévus, 62'858 ont été mesurés et 615 supprimés (0,9 %).",
+   "Le bus affiche 70,0 % de passages à l'heure, contre 97,4 % pour le métro et 92,5 % pour le train. Parmi les lignes TL, la ligne 7 est la moins ponctuelle (43,0 %, retard moyen de 5,6 minutes), devant la ligne 1 (57,8 %) et la ligne 8 (58,4 %). La ligne 1 compte 167 passages supprimés (2,4 %). Les lignes de train R4 et R8 sont à 100,0 % à l'heure.",
+   "Les heures les plus difficiles sont 16 h (39,4 % à l'heure, retard moyen de 5,9 minutes), 17 h (41,0 %) et 18 h (45,7 %).",
+   "Les plus gros retards concernent la ligne 20 des TL en soirée : 51,0 minutes à Lausanne, Cécil (passage prévu à 19 h 06), 49,0 minutes à Villard (19 h 05) et 48,4 minutes à Lausanne, gare (19 h 02)."
+  ]
+ },
+ "de": {
+  "titre": "Pünktlichkeit in Lausanne deutlich rückläufig: 70,8 % der Fahrten pünktlich",
+  "paragraphes": [
+   "Am 22. Dezember waren 70,8 % der Fahrten pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 2,7 Minuten, und 9 von 10 Fahrten hatten weniger als 7,5 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 83,9 %; der Durchschnitt der 7 vorangehenden Tage beträgt 81,2 %. Von 65'600 planmässigen Fahrten wurden 62'858 gemessen und 615 gestrichen (0,9 %).",
+   "Der Bus erreicht 70,0 % pünktliche Fahrten, gegenüber 97,4 % bei der Metro und 92,5 % bei der Bahn. Unter den Linien der TL ist die Linie 7 am wenigsten pünktlich (43,0 %, durchschnittliche Verspätung von 5,6 Minuten), vor der Linie 1 (57,8 %) und der Linie 8 (58,4 %). Die Linie 1 weist 167 gestrichene Fahrten (2,4 %) auf. Die Bahnlinien R4 und R8 sind zu 100,0 % pünktlich.",
+   "Die schwierigsten Zeiten sind 16 Uhr (39,4 % pünktlich, durchschnittliche Verspätung von 5,9 Minuten), 17 Uhr (41,0 %) und 18 Uhr (45,7 %).",
+   "Die grössten Verspätungen betreffen am Abend die Linie 20 der TL: 51,0 Minuten in Lausanne, Cécil (planmässige Abfahrt um 19:06 Uhr), 49,0 Minuten in Villard (19:05 Uhr) und 48,4 Minuten in Lausanne, gare (19:02 Uhr)."
+  ]
+ },
+ "it": {
+  "titre": "Puntualità in forte calo a Losanna: il 70,8 % dei passaggi è in orario",
+  "paragraphes": [
+   "Il 22 dicembre, il 70,8 % dei passaggi era in orario (meno di 3 minuti di ritardo). Il ritardo medio è di 2,7 minuti e 9 passaggi su 10 hanno meno di 7,5 minuti di ritardo. La sera prima, la puntualità raggiungeva l'83,9 %; la media dei 7 giorni precedenti è dell'81,2 %. Su 65'600 passaggi previsti, 62'858 sono stati misurati e 615 soppressi (0,9 %).",
+   "Il bus registra il 70,0 % di passaggi in orario, contro il 97,4 % per il metro e il 92,5 % per il treno. Tra le linee TL, la linea 7 è la meno puntuale (43,0 %, ritardo medio di 5,6 minuti), seguita dalla linea 1 (57,8 %) e dalla linea 8 (58,4 %). La linea 1 conta 167 passaggi soppressi (2,4 %). Le linee ferroviarie R4 e R8 sono al 100,0 % in orario.",
+   "Le ore più difficili sono le 16 (39,4 % in orario, ritardo medio di 5,9 minuti), le 17 (41,0 %) e le 18 (45,7 %).",
+   "I ritardi più consistenti riguardano la linea 20 dei TL in serata: 51,0 minuti a Losanna, Cécil (passaggio previsto alle ore 19:06), 49,0 minuti a Villard (ore 19:05) e 48,4 minuti a Losanna, stazione (ore 19:02)."
+  ]
+ },
+ "en": {
+  "titre": "Punctuality sharply down in Lausanne: 70.8% of services on time",
+  "paragraphes": [
+   "On 22 December, 70.8% of services were on time (less than 3 minutes late). The average delay was 2.7 minutes, and 9 services out of 10 were less than 7.5 minutes late. The day before, punctuality reached 83.9%; the average for the previous 7 days was 81.2%. Out of 65'600 scheduled services, 62'858 were measured and 615 were cancelled (0.9%).",
+   "Buses recorded 70.0% of services on time, compared with 97.4% for the metro and 92.5% for the train. Among TL lines, line 7 was the least punctual (43.0%, average delay of 5.6 minutes), ahead of line 1 (57.8%) and line 8 (58.4%). Line 1 had 167 cancelled services (2.4%). The train lines R4 and R8 were at 100.0% on time.",
+   "The most difficult hours were 16:00 (39.4% on time, average delay of 5.9 minutes), 17:00 (41.0%) and 18:00 (45.7%).",
+   "The largest delays affected TL line 20 in the evening: 51.0 minutes at Lausanne, Cécil (scheduled departure at 19:06), 49.0 minutes at Villard (19:05) and 48.4 minutes at Lausanne, gare (19:02)."
+  ]
+ },
+ "statut": "publie"
+}
