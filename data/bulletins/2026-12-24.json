@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-24",
+ "genere_a": "2026-12-25T11:38:07+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 84,7 % des passages à l'heure le 24 décembre",
+  "paragraphes": [
+   "Sur les 62'789 passages prévus, 61'365 ont été mesurés et 126 supprimés (0,2 %). 84,7 % des passages mesurés étaient à l'heure, avec un retard moyen de 1,5 minutes. 9 passages sur 10 ont moins de 3,8 minutes de retard. La veille, le taux était de 67,5 % (17,2 points de plus aujourd'hui). La moyenne des 7 jours précédents est de 80,9 % (écart de 3,8 points).",
+   "Le métro m1 affiche 99,8 % à l'heure, pour un retard moyen de 0,9 minute. Le train atteint 91,5 %, avec 14 passages supprimés (1,1 %). Le bus est à 84,2 %. Parmi les lignes de bus, la 7 est la moins ponctuelle (62,2 %), devant la N1 (69,0 %) et la 18 (75,0 %). Côté arrêts, Fauconnières (62,4 %), Lausanne, Barre (64,0 %) et César-Roux (64,5 %) ressortent.",
+   "L'heure la plus difficile est 15 h, avec 68,2 % à l'heure et un retard moyen de 2,5 minutes. Viennent ensuite 2 h (71,1 %) et 16 h (72,2 %).",
+   "Le plus gros retard mesuré concerne la ligne 2 de bus (TL) à Bel-Air : 68,9 minutes pour un passage prévu à 14 h 36."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 84,7 % der Fahrten am 24. Dezember pünktlich",
+  "paragraphes": [
+   "Von den 62'789 geplanten Fahrten wurden 61'365 gemessen und 126 gestrichen (0,2 %). 84,7 % der gemessenen Fahrten waren pünktlich, bei einer durchschnittlichen Verspätung von 1,5 Minuten. 9 von 10 Fahrten hatten weniger als 3,8 Minuten Verspätung. Am Vortag lag der Anteil bei 67,5 % (17,2 Prozentpunkte weniger als heute). Der Durchschnitt der vorangehenden 7 Tage beträgt 80,9 % (Abweichung von 3,8 Prozentpunkten).",
+   "Die Metro m1 erreicht 99,8 % Pünktlichkeit, bei einer durchschnittlichen Verspätung von 0,9 Minuten. Der Zug kommt auf 91,5 %, mit 14 gestrichenen Fahrten (1,1 %). Der Bus liegt bei 84,2 %. Unter den Buslinien ist die 7 am wenigsten pünktlich (62,2 %), vor der N1 (69,0 %) und der 18 (75,0 %). Bei den Haltestellen fallen Fauconnières (62,4 %), Lausanne, Barre (64,0 %) und César-Roux (64,5 %) auf.",
+   "Die schwierigste Stunde ist 15 Uhr, mit 68,2 % Pünktlichkeit und einer durchschnittlichen Verspätung von 2,5 Minuten. Danach folgen 2 Uhr (71,1 %) und 16 Uhr (72,2 %).",
+   "Die größte gemessene Verspätung betrifft die Buslinie 2 (TL) in Bel-Air: 68,9 Minuten bei einer geplanten Abfahrt um 14:36 Uhr."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: l'84,7 % dei passaggi in orario il 24 dicembre",
+  "paragraphes": [
+   "Dei 62'789 passaggi previsti, 61'365 sono stati rilevati e 126 soppressi (0,2 %). L'84,7 % dei passaggi rilevati era in orario, con un ritardo medio di 1,5 minuti. 9 passaggi su 10 hanno meno di 3,8 minuti di ritardo. Il giorno prima il tasso era del 67,5 % (17,2 punti in meno rispetto a oggi). La media dei 7 giorni precedenti è dell'80,9 % (scarto di 3,8 punti).",
+   "La metropolitana m1 registra il 99,8 % in orario, con un ritardo medio di 0,9 minuti. Il treno raggiunge il 91,5 %, con 14 passaggi soppressi (1,1 %). Il bus è all'84,2 %. Tra le linee di bus, la 7 è la meno puntuale (62,2 %), davanti alla N1 (69,0 %) e alla 18 (75,0 %). Tra le fermate si distinguono Fauconnières (62,4 %), Lausanne, Barre (64,0 %) e César-Roux (64,5 %).",
+   "L'ora più difficile è stata le ore 15, con il 68,2 % in orario e un ritardo medio di 2,5 minuti. Seguono le ore 2 (71,1 %) e le ore 16 (72,2 %).",
+   "Il ritardo maggiore rilevato riguarda la linea di bus 2 (TL) a Bel-Air: 68,9 minuti per un passaggio previsto alle ore 14:36."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 84.7% of departures on time on 24 December",
+  "paragraphes": [
+   "Of the 62'789 scheduled departures, 61'365 were measured and 126 were cancelled (0.2%). 84.7% of the measured departures were on time, with an average delay of 1.5 minutes. 9 departures out of 10 are less than 3.8 minutes late. The day before, the rate was 67.5% (17.2 points more today). The average of the previous 7 days is 80.9% (a gap of 3.8 points).",
+   "The m1 metro is at 99.8% on time, with an average delay of 0.9 minute. The train reaches 91.5%, with 14 departures cancelled (1.1%). The bus is at 84.2%. Among the bus lines, the 7 is the least punctual (62.2%), ahead of the N1 (69.0%) and the 18 (75.0%). Among the stops, Fauconnières (62.4%), Lausanne, Barre (64.0%) and César-Roux (64.5%) stand out.",
+   "The most difficult hour is 15:00, with 68.2% on time and an average delay of 2.5 minutes. Next come 02:00 (71.1%) and 16:00 (72.2%).",
+   "The largest measured delay concerns bus line 2 (TL) at Bel-Air: 68.9 minutes for a departure scheduled at 14:36."
+  ]
+ },
+ "statut": "publie"
+}
