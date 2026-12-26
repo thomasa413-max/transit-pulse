@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-25",
+ "genere_a": "2026-12-26T11:04:05+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 89,3 % des passages à l'heure, en hausse sur la veille",
+  "paragraphes": [
+   "Le 25 décembre, 89,3 % des passages étaient à l'heure (moins de 3 minutes de retard), pour un retard moyen de 1,3 minute. 9 passages sur 10 ont moins de 3,1 minutes de retard. La veille, le taux était de 84,7 % ; la moyenne des 7 jours précédents est de 81,7 %.",
+   "Le métro atteint 97,7 % à l'heure et le train 97,2 %, contre 89,0 % pour le bus. Parmi les lignes les moins ponctuelles figurent la N4 (47,7 %, avec 44 passages mesurés sur 88 prévus), la 2 (78,4 %) et la N5 (80,6 %, retard moyen de 5,9 minutes).",
+   "Les heures les plus difficiles sont 3 h (83,1 %), 2 h (83,9 %) et 19 h (84,4 %). À 19 h, 36 passages ont été supprimés sur 3'075 prévus.",
+   "Sur la journée, 404 passages ont été supprimés (0,7 %), dont 396 en bus. Le plus gros retard atteint 80,7 minutes, sur la ligne 2 des TL à Beau-Rivage, pour un passage prévu à 15 h 19. Beau-Rivage est aussi l'arrêt le moins ponctuel, avec 74,2 % à l'heure."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 89,3 % der Abfahrten pünktlich, Anstieg gegenüber dem Vortag",
+  "paragraphes": [
+   "Am 25. Dezember waren 89,3 % der Fahrten pünktlich (weniger als 3 Minuten Verspätung), bei einer durchschnittlichen Verspätung von 1,3 Minuten. 9 von 10 Fahrten hatten weniger als 3,1 Minuten Verspätung. Am Vortag lag die Quote bei 84,7 %; der Durchschnitt der 7 vorangehenden Tage beträgt 81,7 %.",
+   "Die Metro erreichte 97,7 % pünktliche Fahrten und der Zug 97,2 %, gegenüber 89,0 % beim Bus. Zu den am wenigsten pünktlichen Linien gehören die N4 (47,7 %, mit 44 gemessenen von 88 geplanten Fahrten), die 2 (78,4 %) und die N5 (80,6 %, durchschnittliche Verspätung von 5,9 Minuten).",
+   "Die schwierigsten Zeiten sind 3 Uhr (83,1 %), 2 Uhr (83,9 %) und 19 Uhr (84,4 %). Um 19 Uhr wurden 36 von 3'075 geplanten Fahrten gestrichen.",
+   "Über den Tag wurden 404 Fahrten gestrichen (0,7 %), davon 396 beim Bus. Die größte Verspätung betrug 80,7 Minuten auf der Linie 2 der TL in Beau-Rivage, bei einer Fahrt, die für 15 Uhr 19 geplant war. Beau-Rivage ist außerdem die am wenigsten pünktliche Haltestelle, mit 74,2 % pünktlichen Fahrten."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 89,3 % dei passaggi in orario, in aumento rispetto al giorno precedente",
+  "paragraphes": [
+   "Il 25 dicembre, l'89,3 % dei passaggi era in orario (meno di 3 minuti di ritardo), con un ritardo medio di 1,3 minuti. 9 passaggi su 10 hanno meno di 3,1 minuti di ritardo. Il giorno prima, il tasso era dell'84,7 %; la media dei 7 giorni precedenti è dell'81,7 %.",
+   "La metropolitana raggiunge il 97,7 % in orario e il treno il 97,2 %, contro l'89,0 % dell'autobus. Tra le linee meno puntuali figurano la N4 (47,7 %, con 44 passaggi misurati su 88 previsti), la 2 (78,4 %) e la N5 (80,6 %, con un ritardo medio di 5,9 minuti).",
+   "Le ore più difficili sono le ore 3 (83,1 %), le ore 2 (83,9 %) e le ore 19 (84,4 %). Alle ore 19, 36 passaggi sono stati soppressi su 3'075 previsti.",
+   "Nel corso della giornata, 404 passaggi sono stati soppressi (0,7 %), di cui 396 con l'autobus. Il ritardo più grave raggiunge 80,7 minuti, sulla linea 2 dei TL a Beau-Rivage, per un passaggio previsto alle ore 15:19. Beau-Rivage è anche la fermata meno puntuale, con il 74,2 % in orario."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 89.3% of departures on time, up from the previous day",
+  "paragraphes": [
+   "On 25 December, 89.3% of departures were on time (less than 3 minutes late), with an average delay of 1.3 minutes. 9 departures out of 10 were less than 3.1 minutes late. The day before, the rate was 84.7%; the average for the previous 7 days is 81.7%.",
+   "The metro reached 97.7% on time and the train 97.2%, compared with 89.0% for the bus. Among the least punctual lines were the N4 (47.7%, with 44 departures measured out of 88 scheduled), the 2 (78.4%) and the N5 (80.6%, with an average delay of 5.9 minutes).",
+   "The most difficult hours were 03:00 (83.1%), 02:00 (83.9%) and 19:00 (84.4%). At 19:00, 36 departures were cancelled out of 3'075 scheduled.",
+   "Over the day, 404 departures were cancelled (0.7%), including 396 by bus. The largest delay reached 80.7 minutes, on the TL line 2 at Beau-Rivage, for a departure scheduled at 15:19. Beau-Rivage is also the least punctual stop, with 74.2% on time."
+  ]
+ },
+ "statut": "publie"
+}
