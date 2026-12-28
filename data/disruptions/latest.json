@@ -1,5 +1,5 @@
 {
- "situations_suisse": 994,
+ "situations_suisse": 1010,
  "actives_suisse": 197,
  "lausanne": [
   {
@@ -148,6 +148,6 @@
    "lignes": []
   }
  ],
- "octets": 145321837,
- "mis_a_jour": "2026-12-28T11:28:19+00:00"
+ "octets": 145227357,
+ "mis_a_jour": "2026-12-28T22:27:05+00:00"
 }
