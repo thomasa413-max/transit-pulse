@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-27",
+ "genere_a": "2026-12-28T13:20:08+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 92,5 % des passages à l'heure le 27 décembre",
+  "paragraphes": [
+   "Le 27 décembre, 92,5 % des passages mesurés à Lausanne étaient à l'heure, soit avec moins de 3 minutes de retard. Le retard moyen est de 1,1 minute, et 9 passages sur 10 ont moins de 2,6 minutes de retard. La veille, la ponctualité était de 89,3 % (+3,2 points). La moyenne des 7 jours précédents était de 82,3 % (+10,2 points).",
+   "Le métro affiche 98,6 % de passages à l'heure, le train 94,6 % et le bus 92,3 %. Parmi les lignes, la N1 des TL est la moins ponctuelle, avec 50,0 % à l'heure et 3,3 minutes de retard moyen. Suivent la ligne 25 (84,1 %) et la ligne 7 (85,5 %).",
+   "Les heures les moins ponctuelles sont 3 h (81,9 % à l'heure), 4 h (83,5 %) et 22 h (84,6 %).",
+   "Sur 53'584 passages prévus, 588 ont été supprimés (1,1 %), dont 585 en bus. Le plus gros retard atteint 88,2 minutes, sur la ligne 2 des TL à St-François, pour un passage prévu à 16 h 36."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 92,5 % der Fahrten am 27. Dezember pünktlich",
+  "paragraphes": [
+   "Am 27. Dezember waren 92,5 % der in Lausanne gemessenen Fahrten pünktlich, also mit weniger als 3 Minuten Verspätung. Die durchschnittliche Verspätung beträgt 1,1 Minuten, und 9 von 10 Fahrten hatten weniger als 2,6 Minuten Verspätung. Am Vortag lag die Pünktlichkeit bei 89,3 % (+3,2 Prozentpunkte). Der Durchschnitt der 7 vorangehenden Tage betrug 82,3 % (+10,2 Prozentpunkte).",
+   "Die Metro erreicht 98,6 % pünktliche Fahrten, der Zug 94,6 % und der Bus 92,3 %. Unter den Linien ist die N1 der TL am wenigsten pünktlich, mit 50,0 % pünktlichen Fahrten und einer durchschnittlichen Verspätung von 3,3 Minuten. Es folgen die Linie 25 (84,1 %) und die Linie 7 (85,5 %).",
+   "Die unpünktlichsten Stunden sind 3 Uhr (81,9 % pünktlich), 4 Uhr (83,5 %) und 22 Uhr (84,6 %).",
+   "Von 53'584 geplanten Fahrten wurden 588 gestrichen (1,1 %), davon 585 im Bus. Die grösste Verspätung betrug 88,2 Minuten auf der Linie 2 der TL bei St-François, für eine Fahrt, die für 16 Uhr 36 geplant war."
+  ]
+ },
+ "it": {
+  "titre": "Lausanne: 92,5 % delle corse in orario il 27 dicembre",
+  "paragraphes": [
+   "Il 27 dicembre, il 92,5 % delle corse rilevate a Losanna era in orario, ossia con meno di 3 minuti di ritardo. Il ritardo medio è di 1,1 minuti e 9 corse su 10 hanno meno di 2,6 minuti di ritardo. Il giorno prima, la puntualità era del 89,3 % (+3,2 punti). La media dei 7 giorni precedenti era dell'82,3 % (+10,2 punti).",
+   "La metropolitana registra il 98,6 % di corse in orario, il treno il 94,6 % e il bus il 92,3 %. Tra le linee, la N1 dei TL è la meno puntuale, con il 50,0 % in orario e un ritardo medio di 3,3 minuti. Seguono la linea 25 (84,1 %) e la linea 7 (85,5 %).",
+   "Le ore meno puntuali sono le 3 (81,9 % in orario), le 4 (83,5 %) e le 22 (84,6 %).",
+   "Su 53'584 corse previste, 588 sono state soppresse (1,1 %), di cui 585 con bus. Il ritardo maggiore raggiunge 88,2 minuti, sulla linea 2 dei TL a St-François, per una corsa prevista alle ore 16:36."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 92.5% of departures on time on 27 December",
+  "paragraphes": [
+   "On 27 December, 92.5% of the departures measured in Lausanne were on time, meaning with less than 3 minutes of delay. The average delay was 1.1 minutes, and 9 out of 10 departures were less than 2.6 minutes late. The day before, punctuality was 89.3% (+3.2 points). The average of the previous 7 days was 82.3% (+10.2 points).",
+   "Metro recorded 98.6% of departures on time, trains 94.6% and buses 92.3%. Among the lines, TL's N1 was the least punctual, with 50.0% on time and an average delay of 3.3 minutes. It was followed by line 25 (84.1%) and line 7 (85.5%).",
+   "The least punctual hours were 03:00 (81.9% on time), 04:00 (83.5%) and 22:00 (84.6%).",
+   "Out of 53'584 scheduled departures, 588 were cancelled (1.1%), including 585 by bus. The longest delay reached 88.2 minutes, on TL's line 2 at St-François, for a departure scheduled at 16:36."
+  ]
+ },
+ "statut": "publie"
+}
