@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-29",
+ "genere_a": "2026-12-30T11:58:56+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 90,3 % des passages à l'heure le 29 décembre",
+  "paragraphes": [
+   "Le 29 décembre 2026, 90,3 % des passages ont été à l'heure (moins de 3 minutes de retard) à Lausanne, avec un retard moyen de 1,2 minutes. 9 passages sur 10 ont moins de 3,0 minutes de retard. Sur 62'081 passages prévus, 61'154 ont été mesurés et 125 ont été supprimés (0,2 %). La veille, la ponctualité était de 89,4 % ; la moyenne des 7 jours précédents est de 82,6 %.",
+   "Le métro affiche 96,6 % de passages à l'heure et le train 94,5 %, contre 90,0 % pour le bus. Parmi les lignes TL, la 9 (81,5 %), la 7 (81,9 %) et la 25 (84,5 %) sont les moins ponctuelles. La ligne 45 est la plus ponctuelle, avec 100,0 %. À l'arrêt Valency, 79,0 % des passages sont à l'heure.",
+   "L'heure la plus difficile est 14 h, avec 82,8 % de passages à l'heure, suivie de 15 h (84,7 %) et de 16 h (87,2 %).",
+   "Le plus gros retard concerne la ligne 3 des TL : 52,1 minutes à l'arrêt Mont-Blanc pour un passage prévu à 5 h 45, puis 52,0 minutes à St-Roch (5 h 48)."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: il 90,3% dei passaggi puntuali il 29 dicembre",
+  "paragraphes": [
+   "Il 29 dicembre 2026, il 90,3% dei passaggi è stato puntuale (meno di 3 minuti di ritardo) a Losanna, con un ritardo medio di 1,2 minuti. 9 passaggi su 10 hanno un ritardo inferiore a 3,0 minuti. Su 62'081 passaggi previsti, 61'154 sono stati misurati e 125 sono stati soppressi (0,2%). Il giorno precedente la puntualità era dell'89,4%; la media dei 7 giorni precedenti è dell'82,6%.",
+   "La metropolitana registra il 96,6% di passaggi puntuali e il treno il 94,5%, contro il 90,0% del bus. Tra le linee TL, la 9 (81,5%), la 7 (81,9%) e la 25 (84,5%) sono le meno puntuali. La linea 45 è la più puntuale, con il 100,0%. Alla fermata Valency, il 79,0% dei passaggi è puntuale.",
+   "L'ora più difficile è stata le ore 14, con l'82,8% di passaggi puntuali, seguita dalle ore 15 (84,7%) e dalle ore 16 (87,2%).",
+   "Il ritardo più grande riguarda la linea 3 dei TL: 52,1 minuti alla fermata Mont-Blanc per un passaggio previsto alle ore 5:45, poi 52,0 minuti a St-Roch (ore 5:48)."
+  ]
+ },
+ "statut": "publie"
+}
