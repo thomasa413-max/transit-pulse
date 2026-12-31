@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-30",
+ "genere_a": "2026-12-31T12:27:43+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "89,2 % des passages à l'heure, creux à 16 h",
+  "paragraphes": [
+   "Le 30 décembre 2026, 89,2 % des passages ont été à l'heure à Lausanne (moins de 3 minutes de retard). Le retard moyen est de 1,4 minutes, et 9 passages sur 10 ont moins de 3,1 minutes de retard. La veille, le taux était de 90,3 %, soit un écart de -1,1 point. La moyenne des 7 jours précédents est de 83,5 %, soit 5,7 points de moins que ce jour.",
+   "Le métro m1 affiche 99,2 % de passages à l'heure et le train 95,2 %, contre 88,9 % pour le bus. Parmi les lignes, la ligne 1 des TL est la moins ponctuelle (79,2 %), devant la ligne 8 (82,1 %) et la ligne 9 (82,7 %).",
+   "Le créneau de 16 h est le plus difficile : 66,4 % de passages à l'heure et un retard moyen de 4,1 minutes. 9 passages sur 10 ont moins de 11,8 minutes de retard. À 17 h, le taux est de 79,3 %.",
+   "Sur 61'580 passages prévus, 393 ont été supprimés (0,6 %). Les plus gros retards atteignent 58,5 minutes pour la ligne 20 à Mont-Blanc (passage prévu à 15 h 37) et 58,4 minutes pour la ligne 7 à Lausanne, Tunnel (15 h 42)."
+  ]
+ },
+ "de": {
+  "titre": "89,2 % der Abfahrten pünktlich, Tiefstwert um 16 Uhr",
+  "paragraphes": [
+   "Am 30. Dezember 2026 waren 89,2 % der Abfahrten in Lausanne pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 1,4 Minuten, und 9 von 10 Abfahrten hatten weniger als 3,1 Minuten Verspätung. Am Vortag lag der Anteil bei 90,3 %, was einer Differenz von -1,1 Punkten entspricht. Der Durchschnitt der 7 vorangehenden Tage liegt bei 83,5 %, also 5,7 Punkte tiefer als an diesem Tag.",
+   "Die Metrolinie m1 weist 99,2 % pünktliche Abfahrten auf, die Bahn 95,2 % und der Bus 88,9 %. Unter den Linien ist die Linie 1 der TL am wenigsten pünktlich (79,2 %), vor der Linie 8 (82,1 %) und der Linie 9 (82,7 %).",
+   "Das Zeitfenster um 16 Uhr ist das schwierigste: 66,4 % der Abfahrten waren pünktlich, und die durchschnittliche Verspätung betrug 4,1 Minuten. 9 von 10 Abfahrten hatten weniger als 11,8 Minuten Verspätung. Um 17 Uhr liegt der Anteil bei 79,3 %.",
+   "Von 61'580 geplanten Abfahrten wurden 393 gestrichen (0,6 %). Die grössten Verspätungen erreichten 58,5 Minuten auf der Linie 20 in Mont-Blanc (geplante Abfahrt um 15:37 Uhr) und 58,4 Minuten auf der Linie 7 in Lausanne, Tunnel (15:42 Uhr)."
+  ]
+ },
+ "it": {
+  "titre": "89,2 % dei passaggi in orario, punta minima alle ore 16",
+  "paragraphes": [
+   "Il 30 dicembre 2026, l'89,2 % dei passaggi è stato in orario a Losanna (con meno di 3 minuti di ritardo). Il ritardo medio è di 1,4 minuti e 9 passaggi su 10 hanno meno di 3,1 minuti di ritardo. Il giorno precedente la percentuale era del 90,3 %, con uno scarto di -1,1 punti. La media dei 7 giorni precedenti è dell'83,5 %, cioè 5,7 punti in meno rispetto a questo giorno.",
+   "La metropolitana m1 registra il 99,2 % di passaggi in orario e il treno il 95,2 %, contro l'88,9 % del bus. Tra le linee, la linea 1 dei TL è la meno puntuale (79,2 %), seguita dalla linea 8 (82,1 %) e dalla linea 9 (82,7 %).",
+   "La fascia delle ore 16 è la più critica: il 66,4 % dei passaggi è in orario e il ritardo medio è di 4,1 minuti. 9 passaggi su 10 hanno meno di 11,8 minuti di ritardo. Alle ore 17 la percentuale è del 79,3 %.",
+   "Su 61'580 passaggi previsti, 393 sono stati soppressi (0,6 %). I ritardi maggiori raggiungono 58,5 minuti per la linea 20 a Mont-Blanc (passaggio previsto alle ore 15:37) e 58,4 minuti per la linea 7 a Losanna, Tunnel (ore 15:42)."
+  ]
+ },
+ "en": {
+  "titre": "89.2% of departures on time, low point at 16:00",
+  "paragraphes": [
+   "On 30 December 2026, 89.2% of departures in Lausanne were on time (less than 3 minutes late). The average delay was 1.4 minutes, and 9 out of 10 departures were less than 3.1 minutes late. The previous day, the rate was 90.3%, a difference of -1.1 points. The average over the previous 7 days was 83.5%, which is 5.7 points lower than on this day.",
+   "The m1 metro recorded 99.2% of departures on time and the train 95.2%, compared with 88.9% for the bus. Among the lines, TL line 1 was the least punctual (79.2%), ahead of line 8 (82.1%) and line 9 (82.7%).",
+   "The 16:00 time slot was the most difficult: 66.4% of departures were on time, with an average delay of 4.1 minutes. 9 out of 10 departures were less than 11.8 minutes late. At 17:00, the rate was 79.3%.",
+   "Out of 61'580 scheduled departures, 393 were cancelled (0.6%). The largest delays reached 58.5 minutes for line 20 at Mont-Blanc (scheduled departure at 15:37) and 58.4 minutes for line 7 at Lausanne, Tunnel (15:42)."
+  ]
+ },
+ "statut": "publie"
+}
