@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-31",
+ "genere_a": "2027-01-01T12:55:59+00:00",
+ "modele": "claude-sonnet-5-5",
+ "modele_traduction": "claude-haiku-5-5",
+ "modele_controle": "claude-sonnet-5-5",
+ "prompt_version": "v2",
+ "tentatives": 1,
+ "controle": {
+  "passed": true,
+  "problems": [],
+  "unknown_numbers": []
+ },
+ "fr": {
+  "titre": "Lausanne : 91,0 % des passages à l'heure le 31 décembre",
+  "paragraphes": [
+   "Le 31 décembre, 91,0 % des passages mesurés à Lausanne étaient à l'heure (moins de 3 minutes de retard). Le retard moyen est de 1,1 minute et 9 passages sur 10 ont moins de 2,9 minutes de retard. La veille, le taux était de 89,2 % (+1,8 point). La moyenne des 7 jours précédents est de 86,1 % (+4,9 points).",
+   "Le métro affiche 96,7 % de passages à l'heure, contre 90,8 % pour le bus et 90,2 % pour le train. Les lignes TL 42 (99,9 %), 41 (99,8 %) et 13 (98,4 %) sont les plus ponctuelles. Les moins ponctuelles sont les lignes N3 (33,3 %) et N1 (38,5 %) des TL, puis la ligne 435 de PAG (67,6 %).",
+   "L'heure la plus difficile est 1 h, avec 46,0 % de passages à l'heure et un retard moyen de 3,6 minutes. Viennent ensuite 0 h (84,4 %) et 23 h (86,2 %).",
+   "Sur la journée, 198 passages ont été supprimés sur 62'870 prévus (0,3 %). Sur la ligne 42, 64 passages sont supprimés (5,4 %). Le plus gros retard atteint 51,4 minutes, sur la ligne 18 à Bellevaux (passage prévu à 21 h 21). Un train EC affiche 44,2 minutes de retard à Lausanne (14 h 10)."
+  ]
+ },
+ "de": {
+  "titre": "Lausanne: 91,0 % der Fahrten am 31. Dezember pünktlich",
+  "paragraphes": [
+   "Am 31. Dezember waren 91,0 % der in Lausanne gemessenen Fahrten pünktlich (weniger als 3 Minuten Verspätung). Die durchschnittliche Verspätung beträgt 1,1 Minuten, und 9 von 10 Fahrten haben weniger als 2,9 Minuten Verspätung. Am Vortag lag der Anteil bei 89,2 % (+1,8 Prozentpunkte). Der Durchschnitt der 7 vorangegangenen Tage beträgt 86,1 % (+4,9 Prozentpunkte).",
+   "Die Metro erreicht 96,7 % pünktliche Fahrten, gegenüber 90,8 % beim Bus und 90,2 % beim Zug. Die Linien TL 42 (99,9 %), 41 (99,8 %) und 13 (98,4 %) sind am pünktlichsten. Am wenigsten pünktlich sind die Linien N3 (33,3 %) und N1 (38,5 %) der TL, gefolgt von der Linie 435 der PAG (67,6 %).",
+   "Die schwierigste Stunde ist 1 Uhr, mit 46,0 % pünktlichen Fahrten und einer durchschnittlichen Verspätung von 3,6 Minuten. Es folgen 0 Uhr (84,4 %) und 23 Uhr (86,2 %).",
+   "Im Tagesverlauf wurden 198 von 62'870 geplanten Fahrten gestrichen (0,3 %). Auf der Linie 42 fielen 64 Fahrten aus (5,4 %). Die grösste Verspätung betrug 51,4 Minuten auf der Linie 18 in Bellevaux (planmässige Abfahrt um 21 Uhr 21). Ein EC-Zug hat in Lausanne (14 Uhr 10) 44,2 Minuten Verspätung."
+  ]
+ },
+ "it": {
+  "titre": "Losanna: 91,0 % delle corse puntuali il 31 dicembre",
+  "paragraphes": [
+   "Il 31 dicembre, il 91,0 % delle corse rilevate a Losanna era puntuale (ritardo inferiore a 3 minuti). Il ritardo medio è di 1,1 minuti e 9 corse su 10 hanno un ritardo inferiore a 2,9 minuti. Il giorno prima, il tasso era dell'89,2 % (+1,8 punti). La media dei 7 giorni precedenti è dell'86,1 % (+4,9 punti).",
+   "La metropolitana registra il 96,7 % di corse puntuali, contro il 90,8 % per il bus e il 90,2 % per il treno. Le linee TL 42 (99,9 %), 41 (99,8 %) e 13 (98,4 %) sono le più puntuali. Le meno puntuali sono le linee N3 (33,3 %) e N1 (38,5 %) dei TL, seguite dalla linea 435 di PAG (67,6 %).",
+   "L'ora più difficile è l'1, con il 46,0 % di corse puntuali e un ritardo medio di 3,6 minuti. Seguono le 0 (84,4 %) e le ore 23 (86,2 %).",
+   "Nel corso della giornata, 198 corse sono state soppresse su 62'870 previste (0,3 %). Sulla linea 42, 64 corse sono soppresse (5,4 %). Il ritardo maggiore raggiunge 51,4 minuti, sulla linea 18 a Bellevaux (corsa prevista alle ore 21:21). Un treno EC registra 44,2 minuti di ritardo a Losanna (ore 14:10)."
+  ]
+ },
+ "en": {
+  "titre": "Lausanne: 91.0% of departures on time on 31 December",
+  "paragraphes": [
+   "On 31 December, 91.0% of the measured departures in Lausanne were on time (less than 3 minutes late). The average delay was 1.1 minutes, and 9 out of 10 departures were less than 2.9 minutes late. The day before, the rate was 89.2% (+1.8 points). The average of the previous 7 days is 86.1% (+4.9 points).",
+   "The metro recorded 96.7% of departures on time, compared with 90.8% for buses and 90.2% for trains. The TL lines 42 (99.9%), 41 (99.8%) and 13 (98.4%) were the most punctual. The least punctual were the TL lines N3 (33.3%) and N1 (38.5%), followed by PAG line 435 (67.6%).",
+   "The most difficult hour was 01:00, with 46.0% of departures on time and an average delay of 3.6 minutes. It was followed by 00:00 (84.4%) and 23:00 (86.2%).",
+   "Over the day, 198 departures were cancelled out of 62'870 scheduled (0.3%). On line 42, 64 departures were cancelled (5.4%). The longest delay reached 51.4 minutes, on line 18 at Bellevaux (scheduled departure at 21:21). An EC train showed a delay of 44.2 minutes in Lausanne (14:10)."
+  ]
+ },
+ "statut": "publie"
+}
